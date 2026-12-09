@@ -89,6 +89,14 @@ def test_exclude_list():
     assert E.pick(sc, cfg) == ["S9", "S8", "S7"]
 
 
+def test_max_price_filter():
+    px = make_prices()
+    px["S10"] *= 1000            # S10 becomes very expensive
+    cfg = E.Config(top_n=3, buffer=0, above_200dma=False, max_price=10_000)
+    sc = E.score_table(E.momentum_table(px, px.index[-1]), cfg)
+    assert E.pick(sc, cfg) == ["S9", "S8", "S7"]
+
+
 def test_buffer_keeps_holding():
     px = make_prices()
     cfg = E.Config(top_n=3, buffer=6, above_200dma=False)

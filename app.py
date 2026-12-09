@@ -74,6 +74,9 @@ buffer = st.sidebar.slider("Keep a holding while its rank is within", 0, 60, 0 i
 above_dma = st.sidebar.checkbox("Only buy above the 200-day average", value=not is_etf)
 abs_mom = st.sidebar.checkbox("Only hold if 12-month return beats cash", value=is_etf,
                               help="'Absolute momentum' (Antonacci). Moves to cash when nothing is rising.")
+max_px = st.sidebar.number_input("Maximum share price (₹, 0 = no limit)", 0, 1_000_000, 0, 1000,
+                                 help="Skip very expensive shares (e.g. Bosch, MRF) so each position can buy whole shares. "
+                                      "A good limit is your capital divided by the number of holdings.")
 min_tv = st.sidebar.number_input("Minimum daily traded value (₹ crore)", 0.0, 500.0, 0.0 if is_etf else 5.0, 1.0)
 
 st.sidebar.markdown("**3. Market trend rule**")
@@ -106,7 +109,7 @@ close, volume, split_fixes = get_prices(tuple(uni["Ticker"]), data_start)
 bench = get_bench(BENCH_TICKERS[bench_name], data_start).reindex(close.index).ffill()
 
 cfg = E.Config(top_n=top_n, score=score, risk_adjusted=risk_adj, rebalance=rebal, buffer=buffer,
-               above_200dma=above_dma, min_traded_value_cr=min_tv, abs_momentum=abs_mom,
+               above_200dma=above_dma, min_traded_value_cr=min_tv, max_price=max_px, abs_momentum=abs_mom,
                trend_rule=trend_rule, trend_check_daily=trend_daily, cost_per_side=cost,
                cash_rate=cash_rate, exclude=frozenset(flagged_here["Ticker"]))
 

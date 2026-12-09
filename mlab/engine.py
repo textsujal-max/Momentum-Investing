@@ -26,6 +26,7 @@ class Config:
     buffer: int = 30                   # keep a holding while its rank <= buffer (0 = off)
     above_200dma: bool = True          # only buy stocks above their 200-day average
     min_traded_value_cr: float = 0.0   # median daily traded value, Rs crore (0 = off)
+    max_price: float = 0.0             # skip shares costing more than this, Rs (0 = off)
     abs_momentum: bool = False         # only hold if 12M return beats the cash rate
     trend_rule: str = "none"           # none | half | full  (cash when market < 200-day avg)
     trend_ma: int = 200
@@ -105,6 +106,8 @@ def score_table(tab: pd.DataFrame, cfg: Config) -> pd.DataFrame:
         ok &= tab["above_200dma"]
     if cfg.abs_momentum:
         ok &= tab["beats_cash_12m"]
+    if cfg.max_price > 0:
+        ok &= tab["price"] <= cfg.max_price
     if cfg.min_traded_value_cr > 0 and "traded_value_cr" in tab:
         ok &= tab["traded_value_cr"].fillna(0) >= cfg.min_traded_value_cr
     tab["eligible"] = ok
