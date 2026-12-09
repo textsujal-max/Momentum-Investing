@@ -63,6 +63,8 @@ if uni_name == "Paste my own symbols":
 
 st.sidebar.markdown("**2. Strategy rules**")
 top_n = st.sidebar.slider("Number of holdings", 2, 30, 3 if is_etf else 15)
+weighting = st.sidebar.selectbox("How to split money across holdings", list(E.WEIGHT_SCHEMES),
+                                 help="Schemes are written for 12 holdings; with a different number they are cut or stretched.")
 score = st.sidebar.selectbox("Momentum measure", ["blend", "12-1", "6M", "3M"],
                              help="blend = average rank of 12-1 month, 6 month and 3 month returns")
 risk_adj = st.sidebar.checkbox("Risk-adjusted (return ÷ volatility)", value=False,
@@ -109,7 +111,7 @@ close, volume, split_fixes = get_prices(tuple(uni["Ticker"]), data_start)
 bench = get_bench(BENCH_TICKERS[bench_name], data_start).reindex(close.index).ffill()
 
 cfg = E.Config(top_n=top_n, score=score, risk_adjusted=risk_adj, rebalance=rebal, buffer=buffer,
-               above_200dma=above_dma, min_traded_value_cr=min_tv, max_price=max_px, abs_momentum=abs_mom,
+               above_200dma=above_dma, min_traded_value_cr=min_tv, max_price=max_px, rank_weights=E.WEIGHT_SCHEMES[weighting], abs_momentum=abs_mom,
                trend_rule=trend_rule, trend_check_daily=trend_daily, cost_per_side=cost,
                cash_rate=cash_rate, exclude=frozenset(flagged_here["Ticker"]))
 
@@ -214,7 +216,7 @@ with tab_bt:
 
 # ------------------------------------------------------------------ portfolio
 with tab_pf:
-    picks = E.pick(scored, cfg)
+    picks = sorted(E.pick(scored, cfg), key=lambda p: scored.at[p, "rank"])
     st.subheader(f"Today's model portfolio for {rupees(capital)}")
     if not uptrend_now and trend_rule != "none":
         st.error(f"Market is in a downtrend, so your rule puts only {exposure_now:.0%} in stocks.")
@@ -226,7 +228,7 @@ with tab_pf:
         if len(parts) == 2 and parts[1].isdigit():
             current[parts[0].upper().replace(".NS", "") + ".NS"] = int(parts[1])
     prices_now = close.ffill().iloc[-1]
-    orders = E.build_orders(picks, prices_now, capital, exposure_now, current)
+    orders = E.build_orders(picks, prices_now, capital, exposure_now, current, cfg.rank_weights)
     if orders.empty:
         st.info("No names pass the filters right now. The rules say: stay in cash.")
     else:
