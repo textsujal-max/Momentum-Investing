@@ -1,0 +1,24 @@
+Symbol,Name,Category
+NIFTYBEES,Nippon Nifty 50 BeES,India large cap
+JUNIORBEES,Nippon Nifty Next 50 BeES,India large cap
+MOM100,Motilal Oswal Midcap 100 ETF,India mid cap
+BANKBEES,Nippon Bank BeES,Sector: banks
+PSUBNKBEES,Nippon PSU Bank BeES,Sector: PSU banks
+PVTBANIETF,ICICI Pru Private Banks ETF,Sector: private banks
+ITBEES,Nippon IT BeES,Sector: IT
+PHARMABEES,Nippon Pharma BeES,Sector: pharma
+HEALTHIETF,ICICI Pru Healthcare ETF,Sector: healthcare
+FMCGIETF,ICICI Pru FMCG ETF,Sector: FMCG
+CONSUMBEES,Nippon Consumption ETF,Sector: consumption
+AUTOBEES,Nippon Auto ETF,Sector: auto
+INFRABEES,Nippon Infra BeES,Sector: infrastructure
+CPSEETF,Nippon CPSE ETF,Sector: PSU companies
+METALIETF,ICICI Pru Metal ETF,Sector: metals
+MODEFENCE,Motilal Oswal Defence ETF,Sector: defence
+ALPHA,Kotak Nifty Alpha 50 ETF,Factor: alpha
+MOM30IETF,ICICI Pru Nifty 200 Momentum 30 ETF,Factor: momentum
+GOLDBEES,Nippon Gold BeES,Commodity: gold
+SILVERBEES,Nippon Silver ETF,Commodity: silver
+MON100,Motilal Oswal Nasdaq 100 ETF,Global: US tech
+MAFANG,Mirae NYSE FANG+ ETF,Global: US tech
+HNGSNGBEES,Nippon Hang Seng BeES,Global: Hong Kong
