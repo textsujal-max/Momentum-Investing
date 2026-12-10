@@ -45,4 +45,7 @@ The tests compare the engine against answers worked out by hand: CAGR, drawdown,
 | `mlab/data.py` | Downloads prices, repairs missed splits, data checks |
 | `mlab/engine.py` | Scores, picks, backtest, statistics, orders |
 | `tests/test_engine.py` | The tests |
+| `mlab/dual_momentum.py` | Dual Momentum (Antonacci) engine: India / US / gold / liquid fund, costs, Indian tax |
+| `tests/test_dual_momentum.py` | Dual Momentum tests |
+| `research/dual_momentum_backtest.py` | Dual Momentum backtest and benchmarks; results in `research/DUAL_MOMENTUM.md` |
 | `HOW_IT_WORKS.md` | Plain-English explanation (also shown in the app) |
