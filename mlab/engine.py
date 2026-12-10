@@ -26,6 +26,7 @@ class Config:
     buffer: int = 30                   # keep a holding while its rank <= buffer (0 = off)
     above_200dma: bool = True          # only buy stocks above their 200-day average
     min_traded_value_cr: float = 0.0   # median daily traded value, Rs crore (0 = off)
+    max_price: float = 0.0             # skip shares costing more than this, Rs (0 = off)
     abs_momentum: bool = False         # only hold if 12M return beats the cash rate
     trend_rule: str = "none"           # none | half | full  (cash when market < 200-day avg)
     trend_ma: int = 200
@@ -33,6 +34,27 @@ class Config:
     cost_per_side: float = 0.0025      # 0.25% each buy and each sell
     cash_rate: float = 0.065           # yearly return on idle cash
     exclude: frozenset = field(default_factory=frozenset)  # tickers never allowed
+    rank_weights: tuple = ()           # weight per rank slot (rank 1 first); empty = equal weight
+
+
+# Ready-made weighting schemes for 12 holdings (each adds up to 100%)
+WEIGHT_SCHEMES = {
+    "Equal weight": (),
+    "Top 5 get 50%, next 7 get 50%": (0.5 / 5,) * 5 + (0.5 / 7,) * 7,
+    "Top 3 get 40%, next 9 get 60%": (0.4 / 3,) * 3 + (0.6 / 9,) * 9,
+    "Contrarian: last 5 get 50%, first 7 get 50%": (0.5 / 7,) * 7 + (0.5 / 5,) * 5,
+}
+
+
+def slot_weights(n: int, rank_weights: tuple = ()) -> np.ndarray:
+    """Weights for n holdings sorted best rank first. Uses rank_weights when given
+    (cut or padded to n, then rescaled to add up to 1), else equal weight."""
+    if n == 0:
+        return np.zeros(0)
+    if not rank_weights:
+        return np.full(n, 1 / n)
+    w = np.array(list(rank_weights[:n]) + [rank_weights[-1]] * max(0, n - len(rank_weights)), float)
+    return w / w.sum()
 
 
 # ------------------------------------------------------------------ calendars
@@ -105,6 +127,8 @@ def score_table(tab: pd.DataFrame, cfg: Config) -> pd.DataFrame:
         ok &= tab["above_200dma"]
     if cfg.abs_momentum:
         ok &= tab["beats_cash_12m"]
+    if cfg.max_price > 0:
+        ok &= tab["price"] <= cfg.max_price
     if cfg.min_traded_value_cr > 0 and "traded_value_cr" in tab:
         ok &= tab["traded_value_cr"].fillna(0) >= cfg.min_traded_value_cr
     tab["eligible"] = ok
@@ -197,10 +221,12 @@ def backtest(close: pd.DataFrame, bench: pd.Series, cfg: Config, start: str | No
             t = exec_at[d]
             scored = score_table(momentum_table(close, t, volume, cfg.cash_rate), cfg)
             picks = pick(scored, cfg, picks)
+            picks = sorted(picks, key=lambda p: scored.at[p, "rank"])   # best rank first
             expo = exposure_for(bool(trend.iloc[d - 1]), cfg.trend_rule)
+            sw = slot_weights(len(picks), cfg.rank_weights)
             w = np.zeros(len(cols))
             if picks:
-                w[[col_i[p] for p in picks]] = expo / len(picks)
+                w[[col_i[p] for p in picks]] = expo * sw
             turn = trade_to(w)
             log.append({"signal_date": t, "trade_date": idx[d], "exposure": expo,
                         "picks": picks, "n": len(picks), "turnover": turn})
@@ -209,7 +235,7 @@ def backtest(close: pd.DataFrame, bench: pd.Series, cfg: Config, start: str | No
             if new != expo:
                 expo = new
                 w = np.zeros(len(cols))
-                w[[col_i[p] for p in picks]] = expo / len(picks)
+                w[[col_i[p] for p in picks]] = expo * sw
                 trade_to(w)
         total = hold.sum() + cash
         eq.append(total)
@@ -281,19 +307,20 @@ def yearly_returns(curves: dict[str, pd.Series]) -> pd.DataFrame:
 
 # ------------------------------------------------------------------ portfolio
 def build_orders(picks: list[str], prices: pd.Series, capital: float, exposure: float = 1.0,
-                 current: dict[str, int] | None = None) -> pd.DataFrame:
-    """Equal-weight whole-share portfolio for the given capital, and the trades to get there."""
+                 current: dict[str, int] | None = None, rank_weights: tuple = ()) -> pd.DataFrame:
+    """Whole-share portfolio for the given capital (picks in rank order), and the trades to get there."""
     current = current or {}
     n = len(picks)
     budget = capital * exposure
+    alloc = dict(zip(picks, slot_weights(n, rank_weights) * budget))
     tgt = {}
     for p in picks:
-        tgt[p] = int((budget / n) // prices[p]) if n else 0
+        tgt[p] = int(alloc[p] // prices[p])
     # use leftover cash: add one share at a time to the most under-weight name that fits
     spent = sum(tgt[p] * prices[p] for p in picks)
     left = budget - spent
     while picks:
-        gap = {p: budget / n - tgt[p] * prices[p] for p in picks if prices[p] <= left}
+        gap = {p: alloc[p] - tgt[p] * prices[p] for p in picks if prices[p] <= left}
         if not gap:
             break
         best = max(gap, key=gap.get)

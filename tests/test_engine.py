@@ -89,6 +89,14 @@ def test_exclude_list():
     assert E.pick(sc, cfg) == ["S9", "S8", "S7"]
 
 
+def test_max_price_filter():
+    px = make_prices()
+    px["S10"] *= 1000            # S10 becomes very expensive
+    cfg = E.Config(top_n=3, buffer=0, above_200dma=False, max_price=10_000)
+    sc = E.score_table(E.momentum_table(px, px.index[-1]), cfg)
+    assert E.pick(sc, cfg) == ["S9", "S8", "S7"]
+
+
 def test_buffer_keeps_holding():
     px = make_prices()
     cfg = E.Config(top_n=3, buffer=6, above_200dma=False)
@@ -206,3 +214,39 @@ def test_split_repair_leaves_normal_moves_alone():
     raw = pd.DataFrame({"X": [100, 70, 95, 60, 100.0]}, bdays(5))  # big but real moves
     fixed, fixes = repair_splits(raw)
     assert list(fixed["X"]) == [100, 70, 95, 60, 100] and not fixes
+
+
+# ---------------------------------------------------------------- weighting
+def test_weight_schemes_add_up_and_match_description():
+    for name, w in E.WEIGHT_SCHEMES.items():
+        if w:
+            assert len(w) == 12 and sum(w) == pytest.approx(1.0)
+    w = E.WEIGHT_SCHEMES["Top 5 get 50%, next 7 get 50%"]
+    assert sum(w[:5]) == pytest.approx(0.5) and sum(w[5:]) == pytest.approx(0.5)
+    w = E.WEIGHT_SCHEMES["Top 3 get 40%, next 9 get 60%"]
+    assert sum(w[:3]) == pytest.approx(0.4)
+    w = E.WEIGHT_SCHEMES["Contrarian: last 5 get 50%, first 7 get 50%"]
+    assert sum(w[-5:]) == pytest.approx(0.5) and w[-1] > w[0]
+
+
+def test_slot_weights_rescale_when_fewer_picks():
+    w = E.slot_weights(3, (0.5, 0.3, 0.1, 0.1))
+    assert w == pytest.approx([0.5 / 0.9, 0.3 / 0.9, 0.1 / 0.9])
+    assert E.slot_weights(4) == pytest.approx([0.25] * 4)
+
+
+def test_backtest_uses_rank_weights():
+    """Two stocks: rank 1 grows 1%/day, rank 2 is flat. With 75/25 weights and no costs,
+    day-one growth after the trade must be 0.75%."""
+    n = 300
+    idx = bdays(n)
+    px = pd.DataFrame({"A": growth(n, 0.01, idx=idx), "B": pd.Series(100.0, idx) * np.linspace(1, 1.0001, n)})
+    cfg = E.Config(top_n=2, buffer=0, above_200dma=False, cost_per_side=0.0, rank_weights=(0.75, 0.25))
+    res = E.backtest(px, px["A"], cfg, capital=100.0)
+    assert res.equity.iloc[1] / res.equity.iloc[0] - 1 == pytest.approx(0.75 * 0.01 + 0.25 * (px["B"].pct_change().iloc[-1]), rel=1e-3)
+
+
+def test_orders_follow_rank_weights():
+    prices = pd.Series({"A": 10.0, "B": 10.0})
+    df = E.build_orders(["A", "B"], prices, capital=1000, rank_weights=(0.7, 0.3)).set_index("Ticker")
+    assert df.at["A", "Target qty"] == 70 and df.at["B", "Target qty"] == 30
