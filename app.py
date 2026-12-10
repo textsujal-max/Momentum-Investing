@@ -13,6 +13,7 @@ import yfinance as yf
 from mlab import data as D
 from mlab import engine as E
 from mlab import universe as U
+import extra_tabs as X
 
 st.set_page_config(page_title="Momentum Lab", page_icon="📈", layout="wide")
 BENCH_TICKERS = {"Nifty 500": "^CRSLDX", "Nifty 50": "^NSEI", "Nifty 50 ETF (NIFTYBEES)": "NIFTYBEES.NS"}
@@ -126,8 +127,9 @@ st.caption(f"{uni_name}: {len(uni)} names · prices up to {today:%d %b %Y} · "
            f"{len(flagged_here)} flagged names excluded · market trend: "
            f"{'🟢 UP (index above 200-day average)' if uptrend_now else '🔴 DOWN (index below 200-day average)'}")
 
-tab_scr, tab_bt, tab_pf, tab_mkt, tab_data, tab_how = st.tabs(
-    ["🔎 Screener", "🧪 Backtest", "💼 Portfolio", "🌡️ Market trend", "🩺 Data health", "📘 How it works"])
+tab_scr, tab_bt, tab_honest, tab_dm, tab_pf, tab_mkt, tab_data, tab_how = st.tabs(
+    ["🔎 Screener", "🧪 Backtest", "✅ Honest backtest", "🔁 Dual Momentum", "💼 Portfolio",
+     "🌡️ Market trend", "🩺 Data health", "📘 How it works"])
 
 # ------------------------------------------------------------------ screener
 with tab_scr:
@@ -157,7 +159,8 @@ with tab_scr:
 with tab_bt:
     st.warning("**Survivorship bias:** the backtest uses *today's* index members for every past year. "
                "Stocks that crashed out of the index are missing, so results look better than reality. "
-               "Compare against 'All names, equal weight' below to see how big this effect is.", icon="⚠️")
+               "Compare against 'All names, equal weight' below, and see the **✅ Honest backtest** tab for the "
+               "corrected result.", icon="⚠️")
     run = st.button("▶ Run backtest", type="primary")
     if run or "bt" in st.session_state:
         if run:
@@ -281,6 +284,12 @@ with tab_data:
     st.dataframe(rep, width="stretch")
     st.subheader("Excluded because flagged")
     st.dataframe(flagged_here, width="stretch", hide_index=True)
+
+# ------------------------------------------------------------------ extra tabs
+with tab_honest:
+    X.render_honest_backtest()
+with tab_dm:
+    X.render_dual_momentum(capital)
 
 # ------------------------------------------------------------------ explainer
 with tab_how:
