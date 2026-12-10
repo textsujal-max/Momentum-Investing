@@ -1,0 +1,782 @@
+symbol,first_trade,last_trade,last_close,last_series,high_1y,fall_from_high,exit_day,treatment,reason,was_in_universe
+3IINFO-RE,2025-10-07,2025-10-20,1.28,BE,2.61,-0.5095785440613027,2025-10-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+3IINFOTECH,2012-09-03,2021-08-27,8.45,BE,11.0,-0.23181818181818192,2021-08-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+5PAISA-RE,2026-03-27,2026-04-07,0.33,BE,0.33,0.0,2026-04-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AARTI-RE,2023-01-25,2023-01-27,26.8,BE,26.8,0.0,2023-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ABCIL,2012-09-03,2016-01-13,225.25,EQ,239.65,-0.0600876277905279,2016-01-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ABFRL-RE,2020-07-08,2020-07-17,10.15,BE,23.15,-0.5615550755939525,2020-07-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ABGSHIP,2012-09-03,2019-05-15,1.2,BZ,7.75,-0.8451612903225807,2019-05-16,zero (-100%),NSE list: Delisting - Liquidation,True
+ABHISHEK,2012-09-03,2013-06-04,4.5,EQ,7.55,-0.4039735099337748,2013-06-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ABIN-RE1,2025-04-07,2025-04-15,36.04,BE,41.2,-0.12524271844660206,2025-04-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ABIRLANUVO,2012-09-03,2017-07-04,1887.05,EQ,1920.95,-0.01764751815507959,2017-07-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ABMINTLTD,2016-06-29,2021-07-26,103.35,EQ,108.75,-0.049655172413793136,2021-07-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ACLGATI,2012-09-03,2025-11-11,66.05,EQ,100.98,-0.34591008120419886,2025-11-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ACROPETAL,2012-09-03,2017-05-02,1.7,BZ,3.0,-0.43333333333333335,2017-05-03,zero (-100%),NSE list: Compulsory Delisting,False
+ADANI-RE,2025-11-25,2025-12-05,430.65,BE,514.3,-0.16264825977056185,2025-12-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ADHUNIK,2012-09-03,2019-11-29,0.5,BZ,3.35,-0.8507462686567164,2019-12-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ADRO-RE,2024-02-07,2024-02-12,1.4,BE,4.3,-0.6744186046511629,2024-02-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ADVANTA,2012-09-03,2016-07-29,643.5,EQ,655.95,-0.018980105190944507,2016-08-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+AFL-RE,2021-03-04,2021-03-12,18.5,BE,46.25,-0.6,2021-03-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AFTEK,2012-09-03,2015-11-30,1.9,BZ,7.4,-0.7432432432432432,2015-12-01,zero (-100%),NSE list: Compulsory Delisting,False
+AGLSL,2017-07-20,2019-10-23,49.45,EQ,79.75,-0.37993730407523507,2019-10-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AGRODUTCH,2012-09-03,2017-04-03,1.65,BZ,2.95,-0.44067796610169496,2017-04-05,zero (-100%),NSE list: Compulsory Delisting,False
+AICHAMP,2012-09-06,2018-10-08,12.45,BE,39.0,-0.6807692307692308,2018-10-09,sold at last price,NSE list: Voluntary Delisting,False
+AIFL,2015-12-02,2020-01-27,1.55,BZ,24.25,-0.9360824742268041,2020-01-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+AIRTEL-RE,2021-10-05,2021-10-14,204.05,BE,208.75,-0.022514970059880235,2021-10-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AJOONI-RE,2022-12-07,2022-12-09,0.4,BE,0.95,-0.5789473684210527,2022-12-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AJOONI-RE1,2024-05-21,2024-05-27,0.3,BE,0.9,-0.6666666666666667,2024-05-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AJRINFRA,2012-09-03,2023-10-03,0.7,BZ,1.7,-0.5882352941176471,2023-10-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+AKG-RE,2022-12-29,2023-01-19,18.75,BE,18.75,0.0,2023-01-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AKSH-RE,2024-09-09,2024-09-24,0.13,BE,0.46,-0.7173913043478262,2024-09-25,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+ALBK,2012-09-03,2020-03-19,7.6,EQ,57.85,-0.8686257562662058,2020-03-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ALCHEM,2012-09-03,2021-08-30,3.15,BZ,10.95,-0.7123287671232876,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ALPINEHOU,2012-09-04,2015-01-28,19.0,BE,28.0,-0.3214285714285714,2015-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ALPSINDUS,2012-09-03,2026-01-01,3.43,BE,3.84,-0.10677083333333326,2026-01-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AMAR,2012-09-03,2013-12-09,5.8,BE,45.95,-0.8737758433079434,2013-12-10,zero (-100%),NSE list: Delisting - Liquidation,False
+AMLSTEEL,2012-09-03,2015-01-29,6.8,BE,9.65,-0.2953367875647669,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AMTEKAUTO,2012-09-03,2019-04-01,2.75,BZ,23.45,-0.8827292110874201,2019-04-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+AMTL,2012-09-03,2017-04-21,23.9,EQ,36.15,-0.338865836791148,2017-04-24,sold at last price,NSE list: Voluntary Delisting,False
+ANDHRABANK,2012-09-03,2020-03-19,9.1,EQ,32.2,-0.7173913043478262,2020-03-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ANDHRACEMT,2012-09-03,2023-03-02,4.95,EQ,15.2,-0.6743421052631579,2023-03-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ANGIND,2012-09-03,2019-06-04,0.75,BZ,4.0,-0.8125,2019-06-06,zero (-100%),NSE list: Delisting - Liquidation,False
+ANKURDRUGS,2012-09-03,2013-09-10,3.65,BE,19.3,-0.810880829015544,2013-09-11,zero (-100%),NSE list: Delisting - Liquidation,False
+ANSALHSG,2012-09-03,2022-10-12,5.25,EQ,13.75,-0.6181818181818182,2022-10-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+APCL-RE,2022-12-30,2023-01-13,3.75,BE,9.1,-0.5879120879120878,2023-01-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+APLAB,2012-09-05,2015-01-29,31.0,BE,49.8,-0.3775100401606425,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AQUA,2012-09-03,2013-12-09,1.4,EQ,15.9,-0.9119496855345912,2013-12-10,zero (-100%),NSE list: Delisting - Liquidation,False
+ARCOTECH,2014-04-16,2021-08-30,2.2,BZ,3.05,-0.2786885245901638,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ARROWTEX,2012-09-03,2020-02-05,9.0,BE,20.15,-0.5533498759305211,2020-02-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ARSSINFRA,2012-09-03,2025-09-03,54.27,BE,60.33,-0.10044753853804067,2025-09-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ARVINDF-RE,2020-06-29,2020-07-13,38.15,BE,67.65,-0.4360679970436069,2020-07-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ARVINDREM,2012-09-03,2016-06-13,4.65,BZ,19.85,-0.7657430730478589,2016-06-14,zero (-100%),NSE list: Compulsory Delisting,False
+ASHCONIUL,2012-09-04,2013-09-16,0.25,BE,1.55,-0.8387096774193549,2013-09-17,zero (-100%),NSE list: Delisting - Liquidation,False
+ASIAN-RE,2021-09-23,2021-10-01,40.9,BE,40.9,0.0,2021-10-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ASIAN-RE1,2022-04-25,2022-05-05,1.4,BE,11.85,-0.8818565400843882,2022-05-06,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+ASIANELEC,2013-06-17,2014-12-08,2.65,BZ,3.1,-0.14516129032258074,2014-12-09,zero (-100%),NSE list: Delisting - Liquidation,False
+ASIL,2012-09-03,2017-08-02,0.7,EQ,1.1,-0.36363636363636376,2017-08-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ASSAMCO,2012-09-03,2019-10-29,0.6,BE,2.8,-0.7857142857142857,2019-10-30,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+ASTEC-RE,2025-07-14,2025-07-22,27.15,BE,27.15,0.0,2025-07-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ATAL-RE,2024-09-02,2024-09-04,0.16,BE,0.39,-0.5897435897435898,2024-09-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ATL-RE,2025-11-24,2025-12-03,6.83,BE,7.44,-0.081989247311828,2025-12-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ATNINTER,2012-09-03,2022-05-02,0.2,BE,0.2,0.0,2022-05-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AURIGROW,2020-12-24,2026-07-07,0.28,EQ,0.96,-0.7083333333333333,2026-07-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AURUM-RE,2022-04-26,2022-05-05,13.35,BE,20.75,-0.3566265060240964,2022-05-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AUSTRAL,2012-09-03,2018-07-16,0.15,BZ,0.5,-0.7,2018-07-17,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+AUTOLITIND,2012-09-03,2021-10-04,15.5,BZ,41.25,-0.6242424242424243,2021-10-05,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+AVAILFC,2026-04-20,2026-06-03,157.73,EQ,159.92,-0.013694347173586752,2026-06-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AVANTEL-RE,2025-05-15,2025-05-23,86.07,BE,90.37,-0.04758216222197642,2025-05-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AVANTI,2012-09-03,2015-01-29,1801.45,EQ,1971.4,-0.08620777112711775,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AVG-RE,2026-06-01,2026-06-04,3.48,BE,6.24,-0.4423076923076923,2026-06-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+AVON-RE,2024-12-23,2024-12-30,5.97,BE,6.84,-0.1271929824561404,2024-12-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BAFNAPHARM,2012-11-12,2019-08-23,3.55,BE,21.3,-0.8333333333333334,2019-08-26,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+BAIDFIN-RE,2025-11-25,2025-11-28,0.15,BE,0.24,-0.375,2025-12-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BALKRI-RE,2024-04-02,2024-04-08,4.15,BE,4.25,-0.0235294117647058,2024-04-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BALLARPUR,2012-09-03,2023-06-22,0.85,BZ,1.45,-0.4137931034482759,2023-06-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+BARTRONICS,2012-09-03,2022-11-17,4.25,BZ,10.5,-0.5952380952380952,2022-11-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BASML-RE,2021-09-20,2021-09-28,23.35,BE,25.8,-0.09496124031007747,2021-09-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BASML-RE1,2025-05-13,2025-05-19,3.85,BE,4.01,-0.03990024937655856,2025-05-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BCIL-RE,2022-04-19,2022-04-28,549.9,BE,549.9,0.0,2022-04-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BCP,2019-08-19,2023-04-28,4.45,EQ,6.15,-0.27642276422764234,2023-05-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BEARD-RE,2021-12-31,2022-01-10,24.15,BE,24.15,0.0,2022-01-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BECREL,2012-09-03,2014-11-28,3.45,BE,7.55,-0.5430463576158939,2014-12-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BGEAR-RE,2021-11-22,2021-12-02,103.25,BE,172.05,-0.3998837547224644,2021-12-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BHAGYAPROP,2017-07-20,2022-12-09,42.15,EQ,44.05,-0.04313280363223604,2022-12-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BHAGYNAGAR,2012-09-03,2017-03-09,24.35,EQ,25.25,-0.035643564356435564,2017-03-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BHANDA-RE,2023-10-03,2023-10-09,1.3,BE,2.6,-0.5,2023-10-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BHANDA-RE1,2024-07-08,2024-07-15,0.63,BE,0.99,-0.36363636363636365,2024-07-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BHANDA-RE2,2026-03-06,2026-03-16,0.02,BE,0.11,-0.8181818181818181,2026-03-17,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+BHARATFIN,2012-09-03,2019-07-02,898.0,EQ,1228.1,-0.2687891865483266,2019-07-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+BHARATIDIL,2012-09-03,2019-01-31,1.95,BZ,8.05,-0.7577639751552795,2019-02-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BILENERGY,2012-09-03,2021-08-02,0.6,BZ,1.1,-0.4545454545454546,2021-08-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BILPOWER,2012-09-03,2019-05-13,0.55,BZ,1.4,-0.6071428571428571,2019-05-14,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BIRLACOT,2012-09-03,2017-03-08,0.05,EQ,0.15,-0.6666666666666666,2017-03-09,sold at last price,NSE list: Voluntary Delisting,False
+BIRLAPOWER,2012-09-03,2015-03-16,0.05,BZ,0.2,-0.75,2015-03-17,zero (-100%),NSE list: Delisting - Liquidation,False
+BIRLATYRE,2020-02-10,2023-10-23,5.3,BE,5.8,-0.08620689655172409,2023-10-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BKMINDST,2015-03-30,2024-11-25,1.8,BZ,2.4,-0.25,2024-11-26,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BLUEBLENDS,2015-04-22,2020-10-26,0.8,BZ,1.0,-0.19999999999999996,2020-10-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BLUESTINFO,2012-09-03,2016-06-01,289.95,EQ,304.35,-0.04731394775751607,2016-06-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BODHTREE,2012-09-03,2015-01-23,13.8,BE,34.2,-0.5964912280701755,2015-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BRANDHOUSE,2012-09-03,2015-12-21,0.45,BZ,1.8,-0.75,2015-12-22,zero (-100%),NSE list: Delisting - Liquidation,False
+BRFL,2012-09-03,2022-12-12,2.0,BZ,9.75,-0.7948717948717949,2022-12-13,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+BROADCAST,2012-09-03,2016-12-26,2.8,BZ,4.55,-0.3846153846153846,2016-12-27,zero (-100%),NSE list: Compulsory Delisting,False
+BROOKS-RE,2023-08-07,2023-08-17,26.05,BE,31.0,-0.1596774193548387,2023-08-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BSELINFRA,2012-09-03,2021-07-12,1.4,EQ,1.9,-0.26315789473684215,2021-07-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+BSLIMITED,2012-09-03,2018-11-26,0.3,BZ,1.85,-0.8378378378378378,2018-11-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+BTML-RE1,2025-04-15,2025-04-22,0.13,BE,0.5,-0.74,2025-04-23,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+CAIRN,2012-09-03,2017-04-25,285.35,EQ,309.15,-0.07698528222545675,2017-04-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+CALSOFT-RE,2025-01-24,2025-01-28,1.02,BE,2.77,-0.631768953068592,2025-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CAMLIN-RE,2025-01-17,2025-01-21,17.49,BE,22.14,-0.2100271002710028,2025-01-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CANDC,2012-09-03,2022-10-27,2.35,BZ,8.45,-0.7218934911242603,2022-10-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+CAPF,2012-09-03,2018-12-27,587.2,EQ,845.6,-0.30558183538315986,2018-12-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+CAPTRU-RE,2025-06-25,2025-07-18,0.39,BE,0.39,0.0,2025-07-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CAPTRU-RE1,2025-10-20,2025-11-07,4.42,BE,8.87,-0.5016910935738443,2025-11-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CASTEXTECH,2012-09-03,2021-07-20,0.8,BE,0.85,-0.05882352941176461,2021-07-22,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+CELESTIAL,2012-09-03,2020-03-11,1.75,BZ,6.35,-0.7244094488188977,2020-03-12,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+CENTEXT-RE,2026-09-23,2026-10-08,2.95,BE,3.62,-0.18508287292817682,2026-10-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CGCL-RE,2023-02-27,2023-03-06,145.95,BE,184.45,-0.20872865275142316,2023-03-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CHEMFALKAL,2012-09-03,2017-05-24,262.6,EQ,347.15,-0.24355465936914866,2017-05-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CHESLINTEX,2012-09-04,2015-05-20,11.05,EQ,11.5,-0.03913043478260858,2015-05-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CHETTINAD,2012-09-03,2013-05-30,709.25,EQ,998.4,-0.2896133814102564,2013-05-31,sold at last price,NSE list: Voluntary Delisting,False
+CHROMATIC,2012-09-03,2021-08-30,0.9,BZ,1.25,-0.28,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+CIGNITITEC,2014-10-13,2026-05-14,1260.3,EQ,1910.0,-0.3401570680628272,2026-05-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CILNOVA,2012-09-03,2013-12-04,10.0,EQ,21.5,-0.5348837209302326,2013-12-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CIMMCO,2012-09-03,2020-10-21,21.8,EQ,28.4,-0.232394366197183,2020-10-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CINEMAXIN,2012-10-18,2014-03-06,284.5,EQ,326.05,-0.127434442570158,2014-03-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CKFSL,2019-04-11,2021-03-22,0.35,BZ,1.3,-0.7307692307692308,2021-03-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+CLASSIC,2012-09-03,2016-01-25,1.05,BZ,2.25,-0.5333333333333333,2016-01-27,zero (-100%),NSE list: Delisting - Liquidation,False
+CLUTCHAUTO,2012-09-03,2016-02-01,10.65,BZ,21.8,-0.5114678899082569,2016-02-02,zero (-100%),NSE list: Delisting - Liquidation,False
+CMAHENDRA,2012-09-03,2016-06-13,1.65,BZ,7.15,-0.7692307692307693,2016-06-14,zero (-100%),NSE list: Compulsory Delisting,False
+CMC,2012-09-03,2015-09-29,2032.25,EQ,2355.75,-0.1373235699883264,2015-09-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+CNOVAPETRO,2014-02-03,2021-04-05,16.05,BE,18.7,-0.14171122994652396,2021-04-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+COAST-RE,2022-09-13,2022-09-21,99.2,BE,134.4,-0.26190476190476186,2022-09-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+COMP-RE,2022-11-23,2022-11-29,2.8,BE,2.8,0.0,2022-11-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+COMPINFO,2016-07-07,2026-11-19,0.92,BZ,2.35,-0.6085106382978723,2026-11-20,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+COMPUAGE,2012-09-03,2015-01-29,143.5,EQ,190.2,-0.24553101997896942,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+COREEDUTEC,2012-09-03,2016-06-13,1.75,BZ,7.5,-0.7666666666666666,2016-06-14,zero (-100%),NSE list: Delisting - Liquidation,True
+COROENGG,2012-09-06,2015-01-29,45.15,EQ,67.0,-0.3261194029850747,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CORPBANK,2012-09-03,2020-03-19,9.8,EQ,30.0,-0.6733333333333333,2020-03-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+COX&KINGS,2012-09-03,2022-02-10,1.75,BZ,3.0,-0.41666666666666663,2022-02-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+CRESTANI,2012-09-03,2015-03-02,1.9,BZ,5.0,-0.62,2015-03-03,zero (-100%),NSE list: Compulsory Delisting,False
+CREWBOS,2012-09-03,2013-09-16,5.2,EQ,27.8,-0.8129496402877698,2013-09-17,zero (-100%),NSE list: Delisting - Liquidation,False
+CURATECH,2012-09-03,2021-04-12,1.6,BE,1.65,-0.030303030303030165,2021-04-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+CYBER-RE,2025-08-18,2025-08-19,0.91,BE,0.91,0.0,2025-08-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DALMIABHA,2012-09-03,2018-11-28,2372.9,EQ,3278.6,-0.2762459586408833,2018-11-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+DALMIAREF,2012-09-05,2015-01-29,112.5,EQ,160.95,-0.3010251630941285,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DAVAN-RE1,2025-08-14,2025-08-25,0.16,BE,0.16,0.0,2025-08-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DCHL,2012-09-03,2013-01-22,5.65,BE,14.5,-0.6103448275862069,2013-01-23,zero (-100%),NSE list: Compulsory Delisting,False
+DECOLIGHT,2012-09-03,2015-04-23,1.3,EQ,3.7,-0.6486486486486487,2015-04-24,zero (-100%),NSE list: Delisting - Liquidation,False
+DEEPAK-RE,2020-09-28,2020-10-07,13.55,BE,22.75,-0.4043956043956044,2020-10-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DEEPENR,2012-09-03,2024-09-24,312.25,BE,333.49,-0.06369006566913549,2024-09-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DELPH-RE,2025-10-27,2025-11-03,8.85,BE,30.75,-0.7121951219512195,2025-11-04,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+DENABANK,2012-09-03,2019-03-07,12.65,EQ,20.6,-0.38592233009708743,2019-03-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+DENSO,2012-09-03,2013-10-28,142.75,EQ,142.75,0.0,2013-10-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DFMFOODS,2016-12-29,2023-03-27,461.7,EQ,461.7,0.0,2023-03-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DHAN-RE,2025-01-08,2025-01-23,2.63,BE,4.85,-0.4577319587628865,2025-01-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DHANI,2012-09-03,2025-10-27,51.06,EQ,108.29,-0.5284883184042848,2025-10-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+DHANUS,2012-09-03,2013-09-16,0.1,BE,2.05,-0.9512195121951219,2013-09-17,zero (-100%),NSE list: Delisting - Liquidation,False
+DHARSUGAR,2012-09-03,2023-06-30,8.55,BZ,13.2,-0.3522727272727272,2023-07-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DHFL,2012-09-03,2021-06-11,16.7,EQ,41.7,-0.5995203836930456,2021-06-14,zero (-100%),"manual: insolvency (IBC): equity extinguished under Piramal resolution plan, 2021",True
+DIAPOWER,2012-09-03,2022-09-12,1.95,BZ,1.95,0.0,2022-09-13,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DIGJAM,2012-09-03,2016-03-29,12.8,EQ,18.1,-0.2928176795580111,2016-03-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DIGJAMLTD,2016-07-13,2021-03-02,4.85,BZ,5.25,-0.07619047619047625,2021-03-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DIL,2022-03-31,2026-08-31,0.65,BZ,2.32,-0.7198275862068966,2026-09-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DIL-RE,2023-06-13,2023-06-21,1.2,BE,2.0,-0.4,2023-06-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DISHMAN,2012-09-03,2017-05-29,301.2,EQ,340.8,-0.11619718309859162,2017-05-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+DOLPHINOFF,2012-09-03,2020-05-26,3.8,BZ,44.3,-0.9142212189616252,2020-05-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DQE,2012-09-03,2021-09-06,0.85,BZ,1.6,-0.46875,2021-09-07,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+DRAGARWQ,2026-04-20,2026-11-17,5834.0,EQ,6087.5,-0.0416427104722793,2026-11-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DRDATSONS,2012-09-03,2015-05-21,6.4,EQ,22.55,-0.7161862527716186,2015-05-22,zero (-100%),NSE list: Delisting - Liquidation,True
+DUCON-RE,2024-09-12,2024-09-19,0.84,BE,2.15,-0.6093023255813954,2024-09-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DUCON-RE1,2026-09-03,2026-09-07,0.43,BE,0.65,-0.3384615384615385,2026-09-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DUNCANSIND,2012-09-03,2013-05-22,9.25,EQ,12.65,-0.26877470355731226,2013-05-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+DUNCANSLTD,2013-07-05,2016-08-08,11.2,BZ,16.9,-0.3372781065088757,2016-08-09,zero (-100%),NSE list: Compulsory Delisting,False
+DYNPRO-RE,2022-05-25,2022-06-03,17.0,BE,36.2,-0.5303867403314917,2022-06-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+EASUNREYRL,2012-09-03,2022-10-06,2.4,BZ,4.45,-0.4606741573033708,2022-10-07,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ECEIND,2012-09-03,2019-05-09,231.9,EQ,484.85,-0.521707744663298,2019-05-10,sold at last price,NSE list: Voluntary Delisting,False
+EDL,2012-09-03,2020-07-16,4.6,BZ,7.55,-0.39072847682119205,2020-07-17,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+EDSERV,2012-09-03,2013-12-09,2.45,EQ,17.4,-0.8591954022988506,2013-12-10,zero (-100%),NSE list: Delisting - Liquidation,False
+EFCIL-RE,2026-05-13,2026-05-18,16.8,BE,18.05,-0.06925207756232687,2026-05-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+EIH-RE,2020-09-29,2020-10-08,8.0,BE,17.1,-0.5321637426900585,2020-10-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ELAND,2012-09-03,2019-09-23,4.7,EQ,7.85,-0.4012738853503184,2019-09-24,sold at last price,NSE list: Voluntary Delisting,False
+ELCIDIN,2026-04-20,2026-10-29,99995.0,EQ,133779.5,-0.2525386924005546,2026-10-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ELDERPHARM,2012-09-03,2016-09-12,38.0,BZ,114.1,-0.6669588080631026,2016-09-14,zero (-100%),NSE list: Delisting - Liquidation,True
+ELECTROSL,2012-09-03,2018-12-12,31.0,BE,44.25,-0.2994350282485876,2018-12-13,sold at last price,NSE list: Voluntary Delisting,False
+ELFORGE,2012-09-03,2015-01-27,6.65,BE,10.15,-0.3448275862068966,2015-01-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ELNET,2012-09-03,2014-09-24,66.85,EQ,78.2,-0.1451406649616369,2014-09-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ELPROINTL,2026-04-20,2026-11-17,176.06,EQ,180.06,-0.022214817283127797,2026-11-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+EMCO,2012-09-03,2021-10-26,1.95,BZ,3.3,-0.40909090909090906,2021-10-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+EMPEESUG,2012-09-03,2014-11-03,3.95,EQ,8.65,-0.5433526011560694,2014-11-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ENTEGRA,2012-09-03,2016-10-13,2.8,BZ,4.05,-0.308641975308642,2016-10-14,zero (-100%),NSE list: Compulsory Delisting,False
+EON,2012-09-03,2020-10-26,6.4,BZ,20.6,-0.6893203883495146,2020-10-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+EQUITAS,2016-04-21,2023-02-02,120.3,EQ,131.95,-0.08829101932550198,2023-02-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ERAINFRA,2012-09-03,2016-09-12,1.5,BZ,4.4,-0.6590909090909092,2016-09-14,zero (-100%),NSE list: Compulsory Delisting,True
+EROSMEDIA,2012-09-03,2025-06-30,7.81,BZ,22.79,-0.6573058358929356,2025-07-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ESSAROIL,2012-09-03,2016-02-09,262.9,EQ,263.0,-0.00038022813688221024,2016-02-10,sold at last price,NSE list: Voluntary Delisting,True
+ESSARPORTS,2012-09-03,2015-12-23,130.7,EQ,137.05,-0.046333454943451424,2015-12-24,sold at last price,NSE list: Voluntary Delisting,False
+ESSDEE,2012-09-03,2020-01-20,1.95,BZ,20.5,-0.9048780487804878,2020-01-21,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ESSEN-RE,2022-05-16,2022-06-08,0.1,BE,0.2,-0.5,2022-06-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ESSEN-RE1,2022-12-01,2022-12-08,0.7,BE,3.1,-0.7741935483870968,2022-12-09,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+ESSEN-RE2,2024-06-11,2024-06-20,1.87,BE,1.87,0.0,2024-06-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ESSEN-RE3,2026-05-29,2026-06-05,0.03,BE,0.09,-0.6666666666666667,2026-06-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ETHOS-RE,2025-06-20,2025-06-30,793.6,BE,815.0,-0.026257668711656468,2025-07-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+EUROCERA,2012-09-03,2021-04-13,1.05,BZ,3.0,-0.6499999999999999,2021-04-15,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+EUROMULTI,2012-09-03,2021-08-30,1.45,BZ,2.6,-0.4423076923076923,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+EVERONN,2012-09-03,2016-11-03,12.15,EQ,35.35,-0.6562942008486563,2016-11-04,zero (-100%),NSE list: Delisting - Liquidation,False
+EXCELCROP,2012-09-03,2019-08-28,3194.2,EQ,4608.65,-0.30691200243021277,2019-08-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+EXICOM-RE,2025-07-15,2025-07-25,15.36,BE,28.04,-0.4522111269614836,2025-07-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+FAME,2012-09-03,2013-06-26,35.6,EQ,55.5,-0.35855855855855856,2013-06-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+FARMAXIND,2012-09-03,2018-07-02,0.05,BZ,0.1,-0.5,2018-07-03,zero (-100%),NSE list: Compulsory Delisting,False
+FCONSUMER,2012-09-03,2026-08-31,0.22,BZ,0.5,-0.56,2026-09-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+FEDDERELEC,2012-09-03,2019-06-17,4.6,BZ,56.7,-0.9188712522045855,2019-06-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+FIRSTLEASE,2012-09-03,2014-12-08,12.15,BZ,13.2,-0.07954545454545447,2014-12-09,zero (-100%),NSE list: Delisting - Liquidation,False
+FIRSTWIN,2012-09-03,2018-07-12,1.5,BZ,3.6,-0.5833333333333334,2018-07-13,zero (-100%),NSE list: Compulsory Delisting,False
+FKONCO,2012-09-03,2014-01-02,132.5,EQ,146.4,-0.09494535519125691,2014-01-03,sold at last price,NSE list: Voluntary Delisting,True
+FRETAIL,2016-08-29,2024-08-01,2.28,BZ,3.75,-0.392,2024-08-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+FSC,2017-12-18,2025-10-27,2.75,BZ,2.91,-0.054982817869415834,2025-10-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+FUSI-RE,2025-04-15,2025-04-21,15.84,BE,15.84,0.0,2025-04-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GACMDVR-RE,2024-07-31,2024-08-08,0.42,BE,0.85,-0.5058823529411764,2024-08-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GAL-RE,2023-01-02,2023-01-09,0.2,BE,0.45,-0.5555555555555556,2023-01-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GALLISPAT,2012-09-03,2022-06-03,64.15,EQ,73.05,-0.12183436002737835,2022-06-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GAMMONIND,2012-09-03,2018-09-10,1.65,BZ,9.3,-0.8225806451612904,2018-09-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+GANGAFO-RE,2026-07-10,2026-07-15,0.09,BE,0.3,-0.7,2026-07-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GANGOTRI,2012-09-03,2025-09-08,0.61,BZ,1.4,-0.5642857142857143,2025-09-09,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+GARDENSILK,2012-09-03,2021-01-25,7.6,EQ,16.2,-0.5308641975308642,2021-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GATDVR-RE,2025-05-06,2025-05-27,0.17,BE,0.17,0.0,2025-05-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GATECH-RE,2024-07-31,2024-08-08,0.05,BE,0.11,-0.5454545454545454,2024-08-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GATECH-RE1,2025-05-06,2025-05-27,0.17,BE,0.17,0.0,2025-05-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GBGLOBAL,2019-06-07,2021-05-31,9.3,BE,9.9,-0.06060606060606055,2021-06-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GDL,2012-09-03,2022-01-04,280.35,EQ,319.1,-0.12143528674396742,2022-01-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GDL-RE,2020-07-30,2020-08-07,17.3,BE,30.35,-0.4299835255354201,2020-08-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GEINDSYS,2012-09-03,2017-05-02,4.4,BZ,8.35,-0.4730538922155688,2017-05-03,zero (-100%),NSE list: Compulsory Delisting,False
+GEMINI,2012-09-03,2019-04-12,0.2,BZ,1.15,-0.8260869565217391,2019-04-15,zero (-100%),NSE list: Delisting - Liquidation,False
+GENESYS-RE,2026-08-14,2026-08-18,123.6,BE,123.6,0.0,2026-08-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GEODESIC,2012-09-03,2013-12-09,4.45,EQ,41.9,-0.8937947494033412,2013-12-10,zero (-100%),NSE list: Delisting - Liquidation,True
+GEOJIT-RE,2024-10-15,2024-10-17,88.71,BE,88.71,0.0,2024-10-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GEOMETRIC,2012-09-03,2017-03-10,262.1,EQ,266.55,-0.016694803976739725,2017-03-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GISO-RE,2023-04-27,2023-05-03,1.3,BE,4.4,-0.7045454545454546,2023-05-04,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+GITANJALI,2012-09-03,2019-04-01,1.05,BZ,9.6,-0.890625,2019-04-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+GLOBE-RE,2024-03-06,2024-03-12,0.2,BE,0.8,-0.75,2024-03-13,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+GLOBE-RE1,2025-01-24,2025-01-31,0.69,BE,0.94,-0.26595744680851063,2025-02-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GLOBOFFS,2012-09-03,2021-03-12,7.85,EQ,10.85,-0.2764976958525346,2021-03-15,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+GLODYNE,2012-09-03,2015-11-09,0.75,BZ,4.45,-0.8314606741573034,2015-11-10,zero (-100%),NSE list: Delisting - Liquidation,False
+GLORY,2012-09-03,2014-05-16,0.5,EQ,1.8,-0.7222222222222222,2014-05-19,zero (-100%),NSE list: Delisting - Liquidation,False
+GODHA-RE,2023-05-25,2023-06-02,0.1,BE,0.35,-0.7142857142857142,2023-06-05,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+GOENKA,2012-09-03,2025-12-15,0.82,BZ,1.44,-0.4305555555555556,2025-12-16,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+GOKUL-RE,2023-03-16,2023-03-17,25.9,BE,25.9,0.0,2023-03-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GRASIM-RE,2024-01-17,2024-01-23,316.8,BE,345.65,-0.08346593374801092,2024-01-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GREEN-RE,2023-08-28,2023-09-11,3.75,BE,3.75,0.0,2023-09-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GREEN-RE1,2024-08-27,2024-09-09,6.18,BE,7.23,-0.1452282157676349,2024-09-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GRUH,2012-09-03,2019-10-15,317.7,EQ,330.05,-0.03741857294349349,2019-10-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GSCLCEMENT,2013-05-15,2023-04-20,33.1,EQ,48.15,-0.3125649013499481,2023-04-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GSKCONS,2012-09-03,2020-04-15,10732.6,EQ,10732.6,0.0,2020-04-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GSLNOVA,2012-09-03,2015-04-13,1.55,EQ,1.8,-0.13888888888888884,2015-04-15,sold at last price,NSE list: Voluntary Delisting,False
+GSPL,2012-09-03,2026-05-11,268.35,EQ,351.35,-0.23623167781414545,2026-05-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GTNIND,2012-09-03,2021-03-12,11.95,EQ,14.5,-0.17586206896551726,2021-03-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GTNTEX,2012-09-03,2022-01-11,19.5,BE,19.5,0.0,2022-01-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GTOFFSHORE,2012-09-03,2017-07-18,10.05,BE,44.5,-0.7741573033707865,2017-07-19,zero (-100%),NSE list: Delisting - Liquidation,True
+GUJNRECOKE,2012-09-03,2018-02-09,0.9,EQ,3.1,-0.7096774193548387,2018-02-12,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+GUJRATGAS,2012-09-03,2015-05-26,743.1,EQ,849.5,-0.12525014714537963,2015-05-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+GUJSIDHCEM,2012-09-03,2013-02-21,7.85,EQ,16.2,-0.5154320987654322,2013-02-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+GVPTECH-RE,2025-07-14,2025-07-18,0.22,BE,0.96,-0.7708333333333333,2025-07-21,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+HANUNG,2012-09-03,2018-10-11,0.8,BE,5.35,-0.8504672897196262,2018-10-12,zero (-100%),NSE list: Delisting - Liquidation,False
+HARITASEAT,2012-09-03,2021-04-09,766.55,EQ,782.5,-0.020383386581469654,2021-04-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HATSUN-RE,2022-12-19,2023-01-03,472.05,BE,472.05,0.0,2023-01-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HBSTOCK,2012-09-03,2018-03-08,33.3,EQ,56.25,-0.40800000000000003,2018-03-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HCC-RE,2024-03-26,2024-04-02,12.1,BE,12.15,-0.004115226337448652,2024-04-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HCC-RE1,2025-12-12,2025-12-17,3.98,BE,4.65,-0.14408602150537642,2025-12-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HCG-RE,2026-03-11,2026-03-20,18.15,BE,45.55,-0.6015367727771679,2026-03-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HDFC,2012-09-03,2023-07-12,2724.3,EQ,2884.85,-0.055652806905038266,2023-07-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+HELIOSMATH,2012-09-03,2016-02-15,10.05,BZ,66.0,-0.8477272727272727,2016-02-16,zero (-100%),NSE list: Delisting - Liquidation,False
+HERCULES,2012-09-03,2026-01-01,159.32,EQ,228.69,-0.3033363942454852,2026-01-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HERIT-RE,2023-01-30,2023-02-08,138.05,BE,141.75,-0.026102292768959368,2023-02-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HEXAWARE,2012-09-03,2020-10-30,470.8,EQ,471.0,-0.000424628450106157,2020-11-02,sold at last price,NSE list: Voluntary Delisting,True
+HIGHGROUND,2016-11-24,2020-05-26,0.3,BZ,6.5,-0.9538461538461539,2020-05-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+HILTON-RE,2022-11-03,2022-11-04,14.55,BE,14.55,0.0,2022-11-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HILTON-RE1,2026-01-05,2026-01-07,2.56,BE,4.49,-0.4298440979955457,2026-01-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HILTON-RE2,2026-03-06,2026-03-10,0.12,BE,0.22,-0.4545454545454546,2026-03-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HINDDORROL,2012-09-03,2018-07-17,1.25,BE,10.0,-0.875,2018-07-18,zero (-100%),NSE list: Delisting - Liquidation,False
+HINDMOTORS,2012-09-03,2025-10-01,20.47,EQ,34.01,-0.39811820052925606,2025-10-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HINDNATGLS,2012-09-03,2025-09-02,8.84,EQ,31.03,-0.7151144054141154,2025-09-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HINDSYNTEX,2012-09-13,2020-03-11,1.45,BZ,5.0,-0.71,2020-03-12,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+HINDUJAFO,2012-09-03,2017-06-05,37.2,EQ,60.4,-0.3841059602649006,2017-06-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HINDWAR-RE,2024-11-07,2024-11-18,24.0,BE,60.5,-0.6033057851239669,2024-11-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HIRAFERRO,2012-09-03,2014-08-01,31.85,EQ,36.65,-0.13096862210095495,2014-08-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+HOCL,2012-09-03,2017-08-16,19.9,EQ,33.55,-0.40685543964232485,2017-08-17,sold at last price,NSE list: Voluntary Delisting,False
+HYDROS&S,2012-09-03,2015-01-29,271.1,EQ,277.65,-0.023590851791824075,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IBUL-RE,2024-02-07,2024-02-08,46.5,BE,46.5,0.0,2024-02-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ICSA,2012-09-03,2020-03-09,0.2,BZ,1.7,-0.8823529411764706,2020-03-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+IDFC,2012-09-03,2024-10-09,107.97,EQ,127.5,-0.15317647058823536,2024-10-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+IEL,2022-12-27,2025-10-27,18.99,EQ,25.38,-0.25177304964539016,2025-10-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IFGLREFRAC,2012-09-03,2017-09-13,279.25,EQ,323.4,-0.13651824366110077,2017-09-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IHCL-RE,2021-11-24,2021-12-02,33.85,BE,56.0,-0.3955357142857142,2021-12-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IIFL-RE,2024-04-30,2024-05-08,79.2,BE,95.65,-0.17198118139048613,2024-05-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDIABULLS,2012-09-03,2013-03-18,271.8,EQ,332.95,-0.1836612103919507,2013-03-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDLMETER,2012-09-03,2023-12-28,5.6,BZ,7.45,-0.2483221476510068,2023-12-29,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+INDO-RE,2023-01-27,2023-02-06,0.4,BE,1.1,-0.6363636363636364,2023-02-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDO-RE1,2024-07-26,2024-07-31,3.16,BE,5.09,-0.37917485265225925,2024-08-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDO-RE2,2025-12-01,2025-12-04,0.69,BE,1.54,-0.551948051948052,2025-12-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDSWFTLTD,2012-09-03,2025-08-13,15.76,EQ,33.25,-0.5260150375939849,2025-08-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INDUSFILA,2012-09-03,2015-11-30,2.35,BZ,4.3,-0.4534883720930232,2015-12-01,zero (-100%),NSE list: Compulsory Delisting,False
+INFIBE-RE,2025-07-03,2025-07-07,4.59,BE,4.59,0.0,2025-07-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INFINITE,2012-09-03,2018-12-13,473.75,EQ,507.85,-0.06714581077089699,2018-12-14,sold at last price,NSE list: Voluntary Delisting,True
+INFODRIVE,2012-09-03,2015-01-29,0.65,EQ,9.5,-0.9315789473684211,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INGVYSYABK,2012-09-03,2015-04-15,1027.0,EQ,1031.8,-0.004652064353556806,2015-04-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+INNOIND,2012-09-03,2016-06-13,5.6,BZ,12.8,-0.5625,2016-06-14,zero (-100%),NSE list: Delisting - Liquidation,True
+INOXLEISUR,2012-09-03,2023-02-16,508.85,EQ,603.1,-0.15627590780965017,2023-02-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+INOXWI-RE,2025-08-06,2025-08-14,16.59,BE,27.15,-0.38895027624309386,2025-08-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+INVENT-RE,2024-07-15,2024-08-07,0.48,BE,0.9,-0.4666666666666667,2024-08-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IOLN,2012-09-03,2013-01-22,2.25,EQ,5.75,-0.6086956521739131,2013-01-23,zero (-100%),NSE list: Delisting - Liquidation,False
+IRIS-RE,2025-03-27,2025-04-09,7.31,BE,7.92,-0.0770202020202021,2025-04-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ISEC,2018-04-04,2025-03-21,896.2,EQ,898.15,-0.002171129544062733,2025-03-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ISMTLTD,2012-09-03,2024-08-05,120.19,EQ,149.07,-0.19373448715368613,2024-08-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+IVRCLINFRA,2012-09-03,2019-08-30,0.4,BE,1.45,-0.7241379310344828,2019-09-03,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),True
+IWEL,2021-06-11,2025-06-19,10293.0,EQ,13788.45,-0.2535056514691645,2025-06-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JAIHINDPRO,2012-09-03,2021-01-25,2.4,BZ,2.5,-0.040000000000000036,2021-01-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JAINSTUDIO,2012-09-03,2022-07-26,2.4,BZ,3.75,-0.36,2022-07-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JAYKAY-RE1,2026-09-07,2026-09-15,83.54,BE,89.89,-0.07064189565023915,2026-09-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JBCHEPHARM,2012-09-03,2026-07-16,2408.9,EQ,2506.0,-0.03874700718276136,2026-07-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+JBFIND,2012-09-03,2023-10-03,4.3,BZ,12.2,-0.6475409836065573,2023-10-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+JCTEL,2012-09-03,2016-05-19,0.2,EQ,0.55,-0.6363636363636364,2016-05-20,zero (-100%),NSE list: Delisting - Liquidation,False
+JDORGOCHEM,2012-09-04,2014-07-09,3.4,BE,4.4,-0.2272727272727274,2014-07-10,sold at last price,NSE list: Voluntary Delisting,False
+JENSONICOL,2012-09-03,2018-03-16,3.2,BE,16.05,-0.8006230529595015,2018-03-19,zero (-100%),NSE list: Delisting - Liquidation,False
+JETAIRWAYS,2012-09-03,2024-11-07,34.16,BZ,63.75,-0.46415686274509804,2024-11-08,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+JETFRE-RE,2023-01-20,2023-01-25,0.95,BE,3.1,-0.6935483870967742,2023-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JEYPORE,2012-09-10,2015-01-29,88.35,BE,128.25,-0.3111111111111111,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JIKIND,2012-09-03,2023-02-27,0.65,BZ,1.1,-0.40909090909090917,2023-02-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JINDCOT,2012-09-03,2022-11-28,2.5,BZ,4.7,-0.46808510638297873,2022-11-29,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JIYAECO,2019-08-19,2022-02-28,3.5,BZ,7.15,-0.5104895104895105,2022-03-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JMCPROJECT,2012-09-03,2023-01-10,118.85,EQ,139.1,-0.14557872034507546,2023-01-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JMTAUTOLTD,2012-09-03,2022-06-27,1.45,BZ,3.5,-0.5857142857142857,2022-06-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+JPASSOCIAT,2012-09-03,2026-03-17,2.42,BE,4.54,-0.46696035242290745,2026-03-18,zero (-100%),manual: insolvency (IBC): delisted under resolution plan; treated as zero (conservative),True
+JPINFRATEC,2012-09-03,2023-03-06,1.25,BE,3.4,-0.6323529411764706,2023-03-08,zero (-100%),"manual: insolvency (IBC): equity extinguished under Suraksha resolution plan, 2023",True
+JSLHISAR,2016-01-28,2023-03-08,562.8,EQ,562.8,0.0,2023-03-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+JSWISPAT,2012-09-03,2013-06-10,9.95,EQ,11.55,-0.1385281385281386,2013-06-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+JSWISPL,2012-09-03,2023-08-09,39.0,EQ,39.0,0.0,2023-08-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+JTEKT-RE,2025-08-04,2025-08-07,16.22,BE,16.22,0.0,2025-08-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JUBLINDS,2012-09-03,2024-10-25,1633.5,EQ,1898.95,-0.1397877774559625,2024-10-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JUMBO,2012-09-04,2015-01-23,4.35,BZ,7.8,-0.4423076923076923,2015-01-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JUPITER,2012-09-03,2013-01-11,4.15,BE,6.5,-0.3615384615384615,2013-01-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JVLAGRO,2012-09-03,2020-09-08,0.65,BZ,1.4,-0.5357142857142856,2020-09-09,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+JYOTI-RE,2024-04-15,2024-04-24,7.55,BE,8.2,-0.07926829268292679,2024-04-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+JYOTI-RE1,2025-02-17,2025-02-25,0.53,BE,1.99,-0.7336683417085428,2025-02-27,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+KALINDEE,2012-09-03,2017-02-08,102.7,EQ,148.4,-0.3079514824797843,2017-02-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KALYANI,2022-03-02,2026-08-28,144.99,BE,144.99,0.0,2026-08-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KANDAGIRI,2012-09-03,2015-01-23,70.2,EQ,89.75,-0.21782729805013923,2015-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KARURKCP,2012-09-03,2015-01-29,64.75,EQ,70.0,-0.07499999999999996,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KBIL,2012-09-03,2015-07-08,4433.8,EQ,4566.55,-0.029070085732117223,2015-07-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KDDL-RE,2021-04-09,2021-05-03,168.35,BE,306.6,-0.4509132420091325,2021-05-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KEEPLN-RE,2024-05-29,2024-06-03,1.85,BE,1.85,0.0,2024-06-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KEMROCK,2012-09-03,2017-03-14,9.35,BZ,13.75,-0.32000000000000006,2017-03-15,zero (-100%),NSE list: Compulsory Delisting,True
+KESARENT,2012-09-03,2019-12-30,32.1,EQ,59.4,-0.45959595959595956,2019-12-31,sold at last price,NSE list: Voluntary Delisting,False
+KFA,2012-09-03,2015-06-22,1.3,BZ,3.75,-0.6533333333333333,2015-06-23,zero (-100%),NSE list: Compulsory Delisting,False
+KGL,2012-09-03,2021-04-12,0.2,BZ,0.7,-0.7142857142857142,2021-04-13,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+KHAITANELE,2012-09-03,2019-09-16,1.35,BZ,17.6,-0.9232954545454546,2019-09-17,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+KIL-RE,2021-09-27,2021-10-06,13.25,BE,14.95,-0.11371237458193972,2021-10-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KILITC-RE,2025-07-23,2025-08-18,62.43,BE,92.7,-0.326537216828479,2025-08-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KINETICMOT,2012-09-03,2013-03-21,7.1,EQ,12.1,-0.41322314049586784,2013-03-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KITPLYIND,2012-09-03,2015-03-16,1.3,BZ,1.65,-0.21212121212121204,2015-03-17,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+KLGSYSTEL,2012-09-03,2013-12-09,4.1,BE,22.4,-0.8169642857142857,2013-12-10,zero (-100%),NSE list: Compulsory Delisting,False
+KLRF,2012-09-04,2015-01-28,36.5,EQ,36.5,0.0,2015-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KOPDRUGS,2012-09-03,2013-12-05,2.1,BE,3.7,-0.43243243243243246,2013-12-06,zero (-100%),NSE list: Compulsory Delisting,False
+KOUTONS,2012-09-03,2013-09-16,2.45,EQ,10.35,-0.7632850241545893,2013-09-17,zero (-100%),NSE list: Delisting - Liquidation,False
+KRISHFL-RE,2025-12-26,2025-12-31,23.2,BE,35.5,-0.3464788732394366,2026-01-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KRISHNAENG,2012-09-03,2015-05-21,1.7,BZ,1.7,0.0,2015-05-22,zero (-100%),NSE list: Compulsory Delisting,False
+KRITIIND,2012-09-04,2015-01-29,8.15,EQ,11.75,-0.30638297872340425,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KSERASERA,2012-09-03,2021-06-14,0.15,BZ,0.5,-0.7,2021-06-15,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+KSHITI-RE,2024-06-25,2024-07-03,0.79,BE,1.2,-0.34166666666666656,2024-07-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KSHITIJ-RE,2026-08-27,2026-09-04,0.08,BE,0.08,0.0,2026-09-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+KSK,2012-09-03,2021-01-15,0.55,BZ,0.85,-0.3529411764705882,2021-01-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+KSOILS,2012-09-03,2013-06-20,1.45,EQ,5.15,-0.7184466019417476,2013-06-21,zero (-100%),NSE list: Compulsory Delisting,True
+KTIL,2012-09-03,2019-12-30,35.45,EQ,70.25,-0.49537366548042705,2019-12-31,sold at last price,NSE list: Voluntary Delisting,False
+KWALITY,2012-09-03,2021-02-23,2.2,EQ,5.35,-0.5887850467289719,2021-02-24,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+L&TFH-RE,2021-02-01,2021-02-10,24.6,BE,27.9,-0.11827956989247301,2021-02-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LAKSHMIEFL,2012-09-03,2019-06-17,2.5,BZ,15.5,-0.8387096774193549,2019-06-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+LAKSHMIFIN,2012-09-03,2015-01-29,23.5,BE,30.0,-0.21666666666666667,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LAKSHVILAS,2012-09-03,2020-11-25,7.65,EQ,24.25,-0.6845360824742268,2020-11-26,zero (-100%),"manual: bank amalgamated into DBS Bank India; shareholders received nothing, 2020",True
+LEEL,2012-09-03,2020-03-09,2.5,BZ,26.25,-0.9047619047619048,2020-03-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+LGBFORGE,2012-09-03,2024-07-29,11.92,BE,14.5,-0.1779310344827586,2024-07-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LIBAS-RE,2022-09-27,2022-10-03,1.5,BE,1.95,-0.23076923076923073,2022-10-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LITL,2012-09-03,2018-09-12,0.3,EQ,2.1,-0.8571428571428572,2018-09-14,zero (-100%),NSE list: Delisting - Liquidation,True
+LLOYDFIN,2012-09-03,2014-06-16,0.75,BE,0.9,-0.16666666666666674,2014-06-17,zero (-100%),NSE list: Delisting - Liquidation,False
+LLOYDS-RE,2023-12-26,2024-01-05,24.95,BE,27.0,-0.07592592592592595,2024-01-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LLOYDS-RE1,2025-05-15,2025-05-27,16.22,BE,18.01,-0.09938922820655205,2025-05-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LLOYDSE-RE,2025-08-25,2025-09-02,25.99,BE,29.87,-0.1298962169400737,2025-09-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+LML,2012-09-03,2018-05-14,3.75,EQ,13.1,-0.7137404580152671,2018-05-15,zero (-100%),NSE list: Delisting - Liquidation,False
+LUMAXAUTO,2012-09-03,2017-05-02,12.9,BZ,43.35,-0.7024221453287197,2017-05-03,zero (-100%),NSE list: Compulsory Delisting,False
+M&MFIN-RE,2020-07-28,2020-08-07,79.85,BE,79.85,0.0,2020-08-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+M&MFIN-RE1,2025-05-22,2025-06-03,69.5,BE,69.85,-0.005010737294201761,2025-06-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAGNUM-RE,2024-02-07,2024-02-16,9.0,BE,9.4,-0.042553191489361764,2024-02-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAHAPE-RE,2026-04-02,2026-04-24,38.94,BE,40.51,-0.03875586274993825,2026-04-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAHINDUGIN,2012-09-03,2014-12-22,573.95,EQ,620.55,-0.07509467407944548,2014-12-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAHLIFE-RE,2025-06-02,2025-06-12,74.3,BE,76.5,-0.02875816993464053,2025-06-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAHLOG-RE,2025-07-31,2025-08-11,40.94,BE,47.1,-0.13078556263269647,2025-08-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAKE,2014-07-01,2015-05-25,1547.05,EQ,2277.6,-0.32075430277485073,2015-05-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MALWACOTT,2012-09-03,2018-03-26,4.75,BZ,9.5,-0.5,2018-03-27,zero (-100%),NSE list: Compulsory Delisting,False
+MANDHANA,2012-09-03,2019-02-13,2.35,EQ,8.2,-0.7134146341463414,2019-02-14,zero (-100%),"manual: insolvency (IBC): delisted under resolution, no payout to shareholders",True
+MANGCHEFER,2012-09-03,2025-10-30,308.75,EQ,364.2,-0.1522515101592531,2025-10-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+MANGTIMBER,2012-09-03,2022-01-04,17.35,EQ,19.3,-0.10103626943005173,2022-01-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MANJEERA,2012-09-03,2015-01-23,62.2,EQ,77.55,-0.19793681495809146,2015-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MANJUSHREE,2012-09-03,2015-03-16,446.15,EQ,484.45,-0.0790587263907524,2015-03-17,sold at last price,NSE list: Voluntary Delisting,False
+MANPASAND,2015-07-09,2020-06-29,5.85,BZ,45.2,-0.870575221238938,2020-06-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+MARG,2012-09-03,2015-01-29,14.0,EQ,23.75,-0.41052631578947374,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MARSHAL-RE,2023-10-11,2023-10-16,1.9,BE,8.6,-0.7790697674418605,2023-10-17,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+MARSHALL,2021-11-22,2025-12-29,3.64,BZ,23.38,-0.844311377245509,2025-12-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+MAXIND-RE,2025-05-07,2025-05-16,33.4,BE,40.69,-0.17915949864831648,2025-05-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MAXINDIA,2016-07-14,2020-06-11,68.7,EQ,94.0,-0.26914893617021274,2020-06-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+MAXVIL,2016-06-22,2023-08-10,216.2,EQ,216.2,0.0,2023-08-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MCDHOLDING,2012-09-03,2022-09-05,68.75,BZ,193.1,-0.6439668565510098,2022-09-06,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+MEGA-RE,2021-07-22,2021-07-30,4.1,BE,4.25,-0.03529411764705892,2021-08-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MEGH,2012-09-03,2021-05-17,138.25,EQ,148.15,-0.06682416469794128,2021-05-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MERCATOR,2012-09-03,2023-03-10,0.85,BE,2.35,-0.6382978723404256,2023-03-13,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+METALFORGE,2012-09-03,2024-05-17,4.05,BZ,5.25,-0.22857142857142865,2024-05-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+METKORE,2012-09-03,2021-02-23,0.65,BZ,1.2,-0.45833333333333326,2021-02-24,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+MGEL-RE,2024-06-03,2024-06-07,0.8,BE,1.1,-0.2727272727272727,2024-06-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MIC,2012-09-03,2021-06-21,1.3,BE,1.4,-0.07142857142857129,2021-06-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MICROTECH,2012-09-03,2014-06-16,3.6,EQ,6.3,-0.4285714285714285,2014-06-17,zero (-100%),NSE list: Delisting - Liquidation,False
+MINDA-RE,2020-08-25,2020-09-03,58.15,BE,128.85,-0.5487000388048118,2020-09-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MINDTREE,2012-09-03,2022-11-22,3433.85,EQ,4988.95,-0.31170887661732427,2022-11-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+MIRC-RE,2025-07-14,2025-07-16,5.96,BE,5.96,0.0,2025-07-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MITCON-RE,2024-06-28,2024-07-22,55.3,BE,56.76,-0.025722339675828043,2024-07-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MITTAL-RE,2023-02-22,2023-02-27,0.45,BE,1.0,-0.55,2023-02-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MITTAL-RE1,2024-10-11,2024-10-16,0.13,BE,0.24,-0.45833333333333326,2024-10-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MOHOTAIND,2012-09-11,2023-05-29,4.6,BZ,6.45,-0.28682170542635665,2023-05-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+MOKSH-RE,2024-12-30,2025-01-07,1.1,BE,2.51,-0.5617529880478087,2025-01-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MOLDTEK-RE,2020-10-28,2020-11-06,437.55,BE,725.2,-0.3966492002206288,2020-11-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MONSANTO,2012-09-03,2019-09-26,2232.65,EQ,3129.5,-0.28657932577088985,2019-09-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+MOSERBAER,2012-09-03,2018-10-10,1.2,BZ,7.6,-0.8421052631578947,2018-10-11,zero (-100%),NSE list: Delisting - Liquidation,False
+MUKANDENGG,2012-09-03,2022-06-06,30.75,BE,30.75,0.0,2022-06-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+MURLIIND,2012-09-03,2016-05-23,1.65,BZ,5.3,-0.6886792452830188,2016-05-24,zero (-100%),NSE list: Compulsory Delisting,False
+MVL,2012-09-03,2020-03-09,0.05,BZ,0.25,-0.8,2020-03-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+MYSOREBANK,2012-09-03,2017-03-15,606.05,EQ,701.3,-0.1358191929274205,2017-03-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+NACL-RE,2025-12-22,2025-12-24,85.62,BE,90.59,-0.054862567612319224,2025-12-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NAGAROIL,2012-09-03,2019-12-24,0.2,BZ,1.0,-0.8,2019-12-26,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+NAGREE-RE,2024-02-12,2024-02-19,11.85,BE,11.85,0.0,2024-02-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NAKODA,2013-03-14,2019-02-18,0.05,BZ,0.45,-0.8888888888888888,2019-02-19,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+NANDANI-RE,2024-07-12,2024-07-18,7.48,BE,9.89,-0.243680485338726,2024-07-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NARMA-RE,2024-09-30,2024-10-03,0.73,BE,2.04,-0.642156862745098,2024-10-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NATCO-RE,2026-10-12,2026-10-16,25.85,BE,39.35,-0.34307496823379924,2026-10-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NATNLSTEEL,2012-09-03,2023-05-19,3.95,BE,5.1,-0.22549019607843124,2023-05-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NCOPPER,2012-09-03,2016-07-11,1.25,BZ,2.05,-0.3902439024390243,2016-07-12,zero (-100%),NSE list: Compulsory Delisting,False
+NDTV-RE,2025-09-22,2025-10-03,21.17,BE,30.09,-0.29644400132934523,2025-10-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NECLTD-RE,2023-06-14,2023-07-06,0.35,BE,1.0,-0.65,2023-07-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NEHAINT,2012-09-03,2015-01-29,8.0,EQ,18.55,-0.568733153638814,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NEOCORP,2012-09-03,2015-01-29,36.75,BE,43.9,-0.16287015945330297,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NEPCMICON,2012-09-03,2017-11-06,1.4,BZ,2.3,-0.3913043478260869,2017-11-07,zero (-100%),NSE list: Compulsory Delisting,False
+NET4,2012-09-03,2018-03-05,1.65,BZ,1.85,-0.10810810810810823,2018-03-06,zero (-100%),NSE list: Compulsory Delisting,False
+NGCT,2013-11-13,2016-08-24,1.45,EQ,2.5,-0.42000000000000004,2016-08-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NGIL-RE,2022-04-18,2022-04-27,42.25,BE,84.6,-0.5005910165484633,2022-04-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NGIL-RE1,2023-09-18,2023-09-22,5.65,BE,6.3,-0.10317460317460314,2023-09-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NGIL-RE2,2024-06-13,2024-06-24,14.91,BE,14.91,0.0,2024-06-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NICCO,2012-09-03,2017-09-04,0.5,BE,0.7,-0.2857142857142857,2017-09-05,zero (-100%),NSE list: Delisting - Liquidation,False
+NITESHEST,2012-09-03,2019-10-30,1.6,EQ,7.15,-0.7762237762237763,2019-10-31,sold at last price,NSE list: Voluntary Delisting,False
+NITINFIRE,2012-09-03,2022-02-10,1.85,BZ,2.9,-0.3620689655172413,2022-02-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+NIVINFRA,2013-06-20,2014-01-06,1.7,BE,2.0,-0.15000000000000002,2014-01-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NOESISIND,2012-09-03,2019-12-23,0.9,BZ,0.95,-0.05263157894736836,2019-12-24,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+NOL,2012-09-03,2015-01-29,45.4,EQ,62.95,-0.2787926926131852,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+NOVOPANIND,2012-09-03,2014-10-31,39.55,EQ,45.0,-0.12111111111111117,2014-11-03,sold at last price,NSE list: Voluntary Delisting,False
+NRC,2012-09-03,2015-03-09,2.95,BZ,5.3,-0.44339622641509424,2015-03-10,zero (-100%),NSE list: Compulsory Delisting,False
+NUTEK,2012-09-03,2019-11-25,0.35,BZ,0.65,-0.46153846153846156,2019-11-26,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+NXTDIG-RE,2021-11-15,2021-11-24,32.05,BE,75.3,-0.5743691899070386,2021-11-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+OCCL,2016-01-27,2025-07-07,233.34,BE,396.05,-0.4108319656609014,2025-07-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+OCL,2012-09-03,2018-10-24,905.8,EQ,1582.2,-0.42750600429781327,2018-10-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+OISL,2012-09-03,2021-08-02,1.85,BZ,3.95,-0.5316455696202531,2021-08-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+OLAELEC-RE,2026-10-22,2026-10-26,1.34,BE,3.63,-0.6308539944903582,2026-10-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+OMKARCHEM,2012-09-03,2026-04-28,3.41,BZ,7.81,-0.5633802816901408,2026-04-29,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+OMNITECH,2012-09-03,2017-04-10,2.7,BZ,3.95,-0.31645569620253167,2017-04-11,zero (-100%),NSE list: Delisting - Liquidation,False
+ONECAP-RE,2026-02-23,2026-03-10,0.14,BE,0.78,-0.8205128205128205,2026-03-11,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+OPTOCIRCUI,2012-09-03,2022-05-23,1.8,BZ,5.5,-0.6727272727272727,2022-05-24,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ORBITCORP,2012-09-03,2018-02-05,1.8,BZ,6.15,-0.7073170731707317,2018-02-06,zero (-100%),NSE list: Compulsory Delisting,True
+ORCHIDPHAR,2012-09-03,2019-07-24,5.45,BZ,8.3,-0.34337349397590367,2019-07-25,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ORIENT-RE,2024-09-19,2024-09-27,0.64,BE,3.54,-0.8192090395480226,2024-09-30,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+ORIENTBANK,2012-09-03,2020-03-20,43.45,EQ,116.25,-0.6262365591397849,2020-03-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+ORTINLABSS,2015-08-21,2021-01-11,31.0,EQ,32.6,-0.049079754601227044,2021-01-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+OSWALMIN,2012-09-03,2015-01-29,28.9,EQ,33.15,-0.1282051282051282,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+OUDHSUG,2012-09-03,2017-03-22,130.75,EQ,161.25,-0.18914728682170545,2017-03-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PAEL,2012-09-03,2022-04-08,7.05,EQ,12.1,-0.4173553719008264,2022-04-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PALRED,2012-09-03,2015-07-07,46.7,EQ,46.95,-0.005324813631522929,2015-07-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PALREDTECH,2015-10-07,2016-04-25,60.95,EQ,132.8,-0.541039156626506,2016-04-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PANASONIC,2012-09-03,2015-01-29,344.75,EQ,344.75,0.0,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PANCARBON,2012-09-03,2014-12-26,242.1,EQ,281.6,-0.14026988636363646,2014-12-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PANCHSHEEL,2012-10-03,2015-01-29,29.0,EQ,34.0,-0.1470588235294118,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PANORAMUNI,2012-09-03,2019-03-18,1.65,BZ,9.25,-0.8216216216216217,2019-03-19,zero (-100%),NSE list: Compulsory Delisting,False
+PARABDRUGS,2012-09-03,2021-01-25,5.5,BZ,6.35,-0.13385826771653542,2021-01-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+PARAL,2012-09-03,2015-03-16,24.55,BZ,48.1,-0.48960498960498966,2015-03-17,zero (-100%),NSE list: Compulsory Delisting,False
+PARAPRINT,2012-09-03,2017-03-06,0.85,BZ,1.1,-0.2272727272727274,2017-03-07,zero (-100%),NSE list: Delisting - Liquidation,False
+PARRYSUGAR,2012-09-03,2017-05-24,48.9,EQ,69.45,-0.2958963282937366,2017-05-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PATEL-RE,2023-02-14,2023-02-22,0.25,BE,1.05,-0.7619047619047619,2023-02-23,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+PATELEG-RE,2025-12-12,2025-12-16,1.32,BE,2.24,-0.4107142857142857,2025-12-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PATINT-RE,2021-02-26,2021-03-08,8.25,BE,16.8,-0.5089285714285714,2021-03-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PATINT-RE1,2021-11-09,2021-11-17,2.7,BE,3.45,-0.21739130434782605,2021-11-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PATINT-RE2,2024-09-19,2024-09-26,5.68,BE,6.01,-0.05490848585690522,2024-09-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PATSPINLTD,2012-09-03,2022-01-11,14.1,BE,14.85,-0.0505050505050505,2022-01-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PBAINFRA,2012-09-03,2022-08-23,13.65,EQ,18.15,-0.2479338842975206,2022-08-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PDPL,2012-09-03,2023-08-21,2.9,BZ,4.8,-0.39583333333333337,2023-08-22,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+PEACOCKIND,2012-09-03,2013-07-05,3.1,EQ,4.55,-0.31868131868131866,2013-07-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PEL,2012-09-03,2025-09-22,1124.2,EQ,1339.3,-0.16060628686627332,2025-09-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+PENPEBS,2015-09-10,2019-06-06,62.85,EQ,82.25,-0.23586626139817624,2019-06-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PERIATEA,2012-09-04,2015-01-29,131.45,BE,153.4,-0.1430899608865711,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PETRONENGG,2012-09-03,2020-02-18,5.25,BE,29.05,-0.8192771084337349,2020-02-19,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+PHOENIXLL,2012-09-03,2017-09-11,220.0,EQ,237.9,-0.07524169819251791,2017-09-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PILANIINV,2012-09-03,2015-01-29,1432.0,BE,1579.0,-0.09309689677010768,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PINCON,2016-06-15,2019-02-04,6.9,BZ,37.6,-0.8164893617021276,2019-02-05,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+PIONDIST,2012-09-03,2023-01-05,180.55,EQ,199.8,-0.09634634634634631,2023-01-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PIRGLASS,2012-09-03,2014-07-18,138.65,EQ,139.25,-0.004308797127468567,2014-07-21,sold at last price,NSE list: Voluntary Delisting,False
+PIRPHYTO,2012-09-03,2019-12-10,22.7,BE,36.85,-0.38398914518317506,2019-12-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PLETHICO,2012-09-03,2016-06-13,9.05,BZ,35.3,-0.7436260623229461,2016-06-14,zero (-100%),NSE list: Compulsory Delisting,False
+PLPHAR-RE,2023-08-08,2023-08-10,17.05,BE,17.05,0.0,2023-08-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PNB-RE,2023-04-13,2023-04-24,147.9,BE,147.9,0.0,2023-04-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PNEUMATIC,2015-09-18,2017-05-19,1518.75,EQ,1659.4,-0.08475955164517301,2017-05-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+POCHIRAJU,2012-09-03,2019-07-29,1.95,BZ,3.6,-0.45833333333333337,2019-07-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+PODDARHOUS,2017-04-10,2025-06-30,45.53,BZ,93.91,-0.5151741028644446,2025-07-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+POLARIND,2012-09-04,2013-09-03,1.95,BE,6.2,-0.685483870967742,2013-09-04,zero (-100%),NSE list: Compulsory Delisting,False
+POLARIS,2012-09-03,2018-07-24,474.6,EQ,474.95,-0.0007369196757552876,2018-07-25,sold at last price,NSE list: Voluntary Delisting,True
+PONDYOXIDE,2012-09-03,2015-01-07,61.3,EQ,61.3,0.0,2015-01-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRABHA-RE,2026-03-20,2026-03-30,1.26,BE,5.42,-0.7675276752767528,2026-04-01,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+PRABHAT,2015-09-21,2021-04-22,99.6,EQ,99.7,-0.0010030090270812808,2021-04-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRADIP,2012-09-03,2021-10-14,1.15,EQ,1.15,0.0,2021-10-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRATIBHA,2012-09-03,2019-06-17,0.95,BZ,3.95,-0.759493670886076,2019-06-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+PRAXIS-RE,2021-09-21,2021-09-30,15.0,BE,26.85,-0.44134078212290506,2021-10-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRAXIS-RE1,2023-06-06,2023-06-09,0.9,BE,1.6,-0.4375,2023-06-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRAXIS-RE2,2025-08-07,2025-08-12,0.15,BE,0.39,-0.6153846153846154,2025-08-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRESSMN,2012-09-04,2023-09-21,266.45,BE,266.45,0.0,2023-09-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRICOL,2012-09-03,2016-12-02,91.3,EQ,128.8,-0.2911490683229815,2016-12-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRICOL-RE,2020-12-03,2020-12-11,14.55,BE,18.1,-0.19613259668508287,2020-12-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRITHVI,2012-09-03,2015-09-14,1.25,BZ,5.2,-0.7596153846153846,2015-09-15,zero (-100%),NSE list: Compulsory Delisting,False
+PRITHVISOF,2012-09-04,2015-01-29,25.75,EQ,29.75,-0.134453781512605,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PROSEED,2012-10-16,2021-02-01,0.4,BE,0.65,-0.3846153846153846,2021-02-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PROVOGE,2012-09-03,2019-11-14,0.65,BE,3.65,-0.821917808219178,2019-11-15,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+PSL,2012-09-03,2020-10-12,0.45,BE,1.4,-0.6785714285714286,2020-10-13,zero (-100%),manual: insolvency (IBC): company sent to liquidation,True
+PUNJLLOYD,2012-09-03,2022-10-06,2.25,BZ,4.35,-0.48275862068965514,2022-10-07,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+PVR-RE,2020-07-17,2020-07-24,280.1,BE,301.05,-0.06958976914133863,2020-07-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RAINBOWPAP,2012-09-03,2020-02-03,0.15,BZ,1.45,-0.896551724137931,2020-02-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RAJOIL,2012-09-03,2018-06-27,1.7,BZ,3.25,-0.4769230769230769,2018-06-28,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RAJRAYON,2012-09-03,2021-10-22,0.35,BZ,0.55,-0.36363636363636376,2021-10-25,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RAJVIR,2012-09-03,2026-10-26,4.94,BZ,9.3,-0.4688172043010753,2026-10-27,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RAMGOPOLY,2018-01-03,2019-07-15,1.55,BE,5.35,-0.7102803738317757,2019-07-16,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+RAMSARUP,2012-09-03,2021-07-19,1.3,BZ,1.35,-0.03703703703703709,2021-07-20,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RANBAXY,2012-09-03,2015-04-01,859.8,EQ,859.8,0.0,2015-04-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+RANEENGINE,2012-09-03,2025-04-21,317.75,EQ,642.95,-0.5057936075900148,2025-04-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RANKLIN,2012-09-03,2015-01-29,2.2,EQ,3.3,-0.33333333333333326,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RASOYPR,2012-09-03,2018-11-05,0.05,BZ,0.05,0.0,2018-11-06,zero (-100%),NSE list: Delisting - Liquidation,True
+RATNA-RE,2026-09-02,2026-09-03,9.9,BE,16.45,-0.39817629179331304,2026-09-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RBL,2012-09-03,2025-04-21,745.05,EQ,1335.25,-0.4420146040067403,2025-04-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RBN,2012-09-03,2014-03-20,69.05,EQ,69.1,-0.0007235890014470892,2014-03-21,sold at last price,NSE list: Voluntary Delisting,False
+REFEX-RE,2020-07-27,2020-08-06,8.75,BE,24.05,-0.6361746361746362,2020-08-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+REIAGROLTD,2012-09-03,2017-10-03,0.15,BZ,0.65,-0.7692307692307693,2017-10-04,zero (-100%),NSE list: Delisting - Liquidation,True
+REISIXTEN,2012-09-03,2017-08-07,0.25,BZ,0.85,-0.7058823529411764,2017-08-08,zero (-100%),NSE list: Compulsory Delisting,False
+RELCAPITAL,2012-09-03,2024-02-26,12.35,BE,15.2,-0.1875,2024-02-27,zero (-100%),"manual: insolvency (IBC): equity extinguished under Hinduja (IIHL) resolution plan, 2024",True
+RELMEDIA,2012-09-03,2014-04-28,59.8,EQ,60.75,-0.01563786008230461,2014-04-29,sold at last price,NSE list: Voluntary Delisting,False
+RELTD-RE,2026-06-16,2026-06-19,36.37,BE,39.4,-0.07690355329949239,2026-06-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RIL-RE,2020-05-20,2020-05-29,222.0,BE,233.6,-0.049657534246575374,2020-06-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RMCL,2012-09-03,2023-12-21,2.0,BZ,2.7,-0.2592592592592593,2023-12-22,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RMMIL,2012-09-03,2017-05-22,0.4,BZ,1.05,-0.6190476190476191,2017-05-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+RNAVAL,2012-09-03,2023-07-13,2.3,BZ,3.9,-0.41025641025641024,2023-07-14,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ROHITFERRO,2012-09-03,2022-04-07,28.55,EQ,57.3,-0.5017452006980803,2022-04-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ROLTA,2012-09-03,2025-12-17,1.62,BZ,4.29,-0.6223776223776223,2025-12-18,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+ROML-RE,2023-02-21,2023-03-15,3.45,BE,10.35,-0.6666666666666666,2023-03-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RPP-RE,2021-09-27,2021-10-13,27.7,BE,28.35,-0.022927689594356315,2021-10-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RSWM-RE,2022-12-23,2023-01-02,77.15,BE,79.7,-0.03199498117942279,2023-01-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RUCHISOYA,2012-09-03,2019-11-13,3.35,EQ,8.95,-0.6256983240223464,2019-11-14,zero (-100%),"manual: insolvency (IBC): old shares cut 99% before relisting as Ruchi Soya / Patanjali Foods, 2019",True
+RUSHI-RE1,2023-05-02,2023-05-08,90.15,BE,108.2,-0.16682070240295743,2023-05-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+RUSHIL-RE,2020-09-21,2020-09-29,18.5,BE,35.95,-0.4853963838664813,2020-09-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SABERORGAN,2012-09-03,2015-01-15,174.85,EQ,200.2,-0.12662337662337664,2015-01-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SABEVENTS,2016-09-15,2026-08-04,6.63,EQ,17.97,-0.6310517529215358,2026-08-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SABTN,2012-09-03,2024-01-23,3.75,BE,3.75,0.0,2024-01-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SADHNA-RE,2026-02-27,2026-03-05,0.2,BE,0.64,-0.6875,2026-03-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SADHNAN-RE,2024-09-20,2024-09-25,46.9,BE,48.61,-0.03517794692450116,2024-09-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SAKTHIFIN,2012-09-03,2014-12-04,18.9,EQ,24.75,-0.23636363636363644,2014-12-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SAKUMA-RE,2024-04-25,2024-05-07,1.05,BE,2.2,-0.5227272727272727,2024-05-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SALONACOT,2012-09-14,2015-01-29,27.55,EQ,29.9,-0.07859531772575246,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SALORAINTL,2012-09-04,2019-04-16,15.2,EQ,44.25,-0.656497175141243,2019-04-18,sold at last price,NSE list: Voluntary Delisting,False
+SAMINDUS,2012-09-20,2014-12-09,13.25,EQ,22.1,-0.4004524886877828,2014-12-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SAMTEL,2012-09-03,2018-07-18,0.2,BZ,1.9,-0.8947368421052632,2018-07-19,zero (-100%),NSE list: Delisting - Liquidation,False
+SANCO,2016-11-22,2026-06-04,2.9,BZ,4.05,-0.28395061728395066,2026-06-05,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SANG-RE,2024-05-15,2024-05-21,2.2,BE,7.2,-0.6944444444444444,2024-05-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SANGHIIND,2012-09-03,2026-04-02,49.88,EQ,69.32,-0.28043854587420647,2026-04-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SANGHVIFOR,2012-09-03,2021-04-30,16.4,EQ,29.55,-0.44500846023688667,2021-05-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SARTHAKIND,2012-09-05,2012-09-05,20.0,EQ,20.0,0.0,2012-09-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SARVES-RE,2025-09-02,2025-09-11,0.22,BE,1.05,-0.7904761904761904,2025-09-12,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SATHAISPAT,2012-09-03,2023-03-20,2.45,BE,3.4,-0.27941176470588225,2023-03-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SATIN-RE,2020-08-12,2020-08-21,17.7,BE,26.05,-0.32053742802303264,2020-08-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SATYAMCOMP,2012-09-03,2013-07-03,115.15,EQ,129.95,-0.11388995767602916,2013-07-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SAVERA,2012-09-03,2015-01-29,41.5,EQ,50.0,-0.17000000000000004,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SB&TINTL,2012-09-03,2012-10-19,4.55,EQ,5.05,-0.09900990099009899,2012-10-22,zero (-100%),NSE list: Compulsory Delisting,False
+SBBJ,2012-09-03,2017-03-15,771.85,EQ,771.85,0.0,2017-03-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SBT,2012-09-03,2017-03-15,608.75,EQ,608.75,0.0,2017-03-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SDBL-RE,2022-01-17,2022-01-25,13.85,BE,33.65,-0.5884101040118871,2022-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SDBL-RE1,2023-04-26,2023-05-08,39.15,BE,39.15,0.0,2023-05-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SECURCRED,2022-10-17,2025-04-15,1.56,BZ,20.15,-0.9225806451612903,2025-04-16,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SEJAL,2012-09-05,2021-04-22,5.0,BZ,7.0,-0.2857142857142857,2021-04-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SELMCL,2012-09-03,2021-03-08,1.35,BZ,3.3,-0.5909090909090908,2021-03-09,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SEPC-RE,2023-04-10,2023-04-18,0.1,BE,0.85,-0.8823529411764706,2023-04-19,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SEPC-RE1,2023-12-06,2023-12-12,7.55,BE,7.7,-0.019480519480519543,2023-12-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SEPC-RE2,2024-07-05,2024-07-12,3.55,BE,4.01,-0.11471321695760595,2024-07-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SEPC-RE3,2025-06-09,2025-06-17,1.13,BE,2.71,-0.5830258302583027,2025-06-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SERVALL,2012-09-03,2018-05-23,0.7,BZ,3.3,-0.7878787878787878,2018-05-24,zero (-100%),NSE list: Delisting - Liquidation,False
+SFCL,2013-10-24,2017-03-30,140.25,EQ,142.5,-0.015789473684210575,2017-03-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SFHL-RE,2021-05-06,2021-05-28,13.85,BE,20.65,-0.32929782082324455,2021-05-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SGFL,2012-09-07,2019-10-22,1.0,BZ,1.05,-0.04761904761904767,2019-10-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SGIL-RE,2024-09-23,2024-09-30,84.7,BE,96.25,-0.12,2024-10-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SGJHL,2012-09-03,2017-10-09,1.05,BZ,5.85,-0.8205128205128205,2017-10-10,zero (-100%),NSE list: Compulsory Delisting,False
+SHAH-RE1,2026-06-11,2026-06-19,0.06,BE,0.07,-0.14285714285714302,2026-06-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHANTI-RE,2026-08-14,2026-08-18,28.49,BE,32.92,-0.1345686512758203,2026-08-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHARE-RE,2023-03-09,2023-03-13,6442.3,BE,6679.5,-0.03551164009282126,2023-03-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHARONBIO,2012-09-03,2019-03-28,3.3,BZ,7.05,-0.5319148936170213,2019-03-29,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SHASUNPHAR,2012-09-03,2015-11-17,428.55,EQ,428.55,0.0,2015-11-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SHILPI,2012-09-03,2019-05-15,1.15,BZ,8.25,-0.8606060606060606,2019-05-16,zero (-100%),NSE list: Delisting - Liquidation,True
+SHIRPUR-G,2013-01-17,2021-08-30,4.95,BZ,9.65,-0.4870466321243523,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SHIVAM-RE,2021-12-31,2022-01-21,19.95,BE,80.85,-0.7532467532467533,2022-01-24,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SHIVAM-RE1,2026-10-28,2026-11-13,0.6,BE,1.28,-0.53125,2026-11-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHIVTEX,2012-09-03,2017-11-02,401.4,EQ,409.75,-0.0203782794386822,2017-11-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHLAKSHMI,2012-09-03,2016-03-21,3.25,BZ,7.9,-0.5886075949367089,2016-03-22,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SHOPER-RE,2020-11-27,2020-12-07,45.55,BE,45.55,0.0,2020-12-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHRADHA-RE,2025-09-24,2025-09-29,4.12,BE,4.51,-0.0864745011086474,2025-09-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHREEASHTA,2012-09-03,2014-06-19,0.8,EQ,1.15,-0.30434782608695643,2014-06-20,zero (-100%),NSE list: Delisting - Liquidation,True
+SHRENUJ,2012-09-03,2017-10-16,0.5,BZ,3.65,-0.863013698630137,2017-10-17,zero (-100%),NSE list: Compulsory Delisting,True
+SHRERA-RE,2023-06-12,2023-06-21,0.6,BE,1.15,-0.4782608695652174,2023-06-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SHRIASTER,2012-09-03,2017-05-02,1.4,BZ,3.2,-0.5625,2017-05-03,zero (-100%),NSE list: Compulsory Delisting,False
+SHRIRAMCIT,2012-09-03,2022-11-28,1921.8,EQ,2225.95,-0.13663828926974997,2022-11-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SICAL,2012-09-03,2022-12-28,7.7,EQ,19.1,-0.5968586387434556,2022-12-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SICAL-RE,2026-02-26,2026-03-05,0.26,BE,1.06,-0.7547169811320755,2026-03-06,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SIGNET,2015-03-13,2018-08-10,6.5,EQ,13.75,-0.5272727272727273,2018-08-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SIGNETIND,2012-09-03,2015-01-29,113.25,EQ,364.25,-0.6890871654083734,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SIKKO-RE,2024-12-23,2025-01-02,0.46,BE,1.62,-0.7160493827160495,2025-01-03,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SILGO-RE,2024-02-29,2024-03-11,0.55,BE,1.35,-0.5925925925925926,2024-03-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SILGO-RE1,2026-01-14,2026-02-09,8.97,BE,10.3,-0.12912621359223297,2026-02-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SIMBHSUGAR,2012-09-03,2015-11-23,28.6,EQ,28.6,0.0,2015-11-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SIMPLEX,2012-09-03,2019-06-10,5.2,BZ,23.3,-0.7768240343347639,2019-06-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SIMPLEXCAS,2012-09-03,2015-01-07,39.65,EQ,56.7,-0.3007054673721341,2015-01-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SINTEX,2012-09-03,2023-02-10,2.3,BE,11.25,-0.7955555555555556,2023-02-13,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),True
+SIRPAPER,2012-09-03,2016-03-21,8.2,BZ,13.9,-0.4100719424460433,2016-03-22,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SITASHREE,2012-09-03,2020-03-09,0.3,BZ,0.75,-0.6000000000000001,2020-03-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SKIPPER-RE,2024-01-30,2024-02-05,97.1,BE,97.1,0.0,2024-02-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SKUMARSYNF,2012-09-03,2015-05-21,2.45,BZ,6.7,-0.6343283582089552,2015-05-22,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+SMPL,2012-09-03,2021-06-18,0.5,BZ,0.5,0.0,2021-06-21,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SOBHA-RE,2024-06-28,2024-07-01,271.3,BE,294.3,-0.07815154604145425,2024-07-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SOFTTECHGR,2012-09-03,2017-06-20,1.75,EQ,1.9,-0.07894736842105254,2017-06-21,zero (-100%),NSE list: Compulsory Delisting,False
+SOLARA-RE,2024-05-28,2024-06-05,17.4,BE,50.1,-0.6526946107784432,2024-06-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SORILINFRA,2012-09-03,2022-08-17,66.0,EQ,131.15,-0.49675943576057946,2022-08-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SOUISPAT,2012-09-03,2015-01-29,0.15,EQ,3.45,-0.9565217391304348,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SOUTH-RE,2024-03-06,2024-03-14,3.95,BE,7.45,-0.4697986577181208,2024-03-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SPANCO,2012-09-03,2013-08-22,11.75,BE,40.7,-0.7113022113022114,2013-08-23,zero (-100%),NSE list: Compulsory Delisting,False
+SPAND-RE,2025-08-01,2025-08-06,10.05,BE,24.12,-0.5833333333333333,2025-08-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SPECTACLE,2012-09-03,2016-03-22,1.4,EQ,1.4,0.0,2016-03-23,zero (-100%),NSE list: Compulsory Delisting,False
+SPENCER-RE,2020-08-04,2020-08-13,18.2,BE,29.3,-0.3788395904436861,2020-08-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SPICEJET,2019-08-19,2023-04-28,31.7,EQ,56.4,-0.4379432624113475,2023-05-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SPTL,2017-08-08,2024-06-13,1.06,BZ,1.55,-0.31612903225806455,2024-06-14,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+SREINFRA,2012-09-03,2023-08-11,2.1,BE,5.35,-0.6074766355140186,2023-08-14,zero (-100%),"manual: insolvency (IBC): equity extinguished under resolution plan, 2023",True
+SRGINFOTEC,2012-09-03,2017-06-21,0.25,BE,0.4,-0.375,2017-06-22,sold at last price,NSE list: Voluntary Delisting,False
+SRHHLINDST,2012-09-03,2012-10-31,5.0,EQ,5.0,0.0,2012-11-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SRICHAMUND,2012-09-03,2015-01-23,17.45,EQ,27.15,-0.3572744014732965,2015-01-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SRIPIPES,2012-09-03,2022-01-12,200.8,EQ,237.55,-0.1547042727846769,2022-01-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SRPL,2020-09-23,2026-08-10,0.34,BZ,0.84,-0.5952380952380951,2026-08-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SRPL-RE,2023-07-17,2023-08-09,0.1,BE,0.3,-0.6666666666666666,2023-08-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SRSLTD,2012-09-03,2019-11-06,0.15,BZ,0.45,-0.6666666666666667,2019-11-07,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SRTRANS-RE,2020-07-16,2020-07-24,130.7,BE,130.7,0.0,2020-07-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+STALL-RE,2026-02-20,2026-02-23,15.75,BE,26.24,-0.39977134146341464,2026-02-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+STER,2012-09-03,2013-08-26,90.3,EQ,122.2,-0.26104746317512284,2013-08-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+STERLINBIO,2012-09-03,2018-11-05,0.7,BZ,5.1,-0.8627450980392157,2018-11-06,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+STINDIA,2012-09-03,2021-06-14,2.85,BZ,4.7,-0.3936170212765957,2021-06-15,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SUBCAPCITY,2019-01-25,2023-01-04,89.05,EQ,331.95,-0.7317367073354422,2023-01-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUDAR,2012-09-03,2017-06-19,0.95,BZ,3.35,-0.7164179104477613,2017-06-20,zero (-100%),NSE list: Compulsory Delisting,False
+SUJANATOW,2012-09-03,2013-08-06,0.95,EQ,8.4,-0.8869047619047619,2013-08-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUJANAUNI,2012-09-03,2021-02-02,0.3,BE,0.6,-0.5,2021-02-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUMEET-RE,2026-06-22,2026-07-15,2.33,BE,8.6,-0.7290697674418605,2026-07-16,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SUNCLAYTON,2012-09-03,2012-09-06,185.45,EQ,185.45,0.0,2012-09-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUNILHITEC,2012-09-03,2019-07-16,0.35,BE,3.65,-0.904109589041096,2019-07-17,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+SUPER,2012-09-03,2015-01-28,296.0,EQ,460.55,-0.3572901965041798,2015-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUPPETRO,2012-09-03,2022-04-06,921.3,EQ,1012.6,-0.09016393442622961,2022-04-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+SUPREMETEX,2012-09-03,2018-08-23,0.55,BE,3.9,-0.8589743589743589,2018-08-24,zero (-100%),NSE list: Delisting - Liquidation,False
+SURANACORP,2012-09-03,2018-09-17,0.75,BE,1.35,-0.44444444444444453,2018-09-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SURANAIND,2012-09-03,2018-11-06,1.3,BZ,4.05,-0.6790123456790123,2018-11-07,zero (-100%),NSE list: Delisting - Liquidation,False
+SURYAJYOTI,2012-09-03,2017-03-20,6.9,BZ,9.75,-0.29230769230769227,2017-03-21,zero (-100%),NSE list: Compulsory Delisting,False
+SURYAPHARM,2012-09-03,2015-09-14,0.15,BZ,1.4,-0.8928571428571428,2015-09-15,zero (-100%),NSE list: Compulsory Delisting,False
+SUULD,2020-10-19,2025-12-29,1.57,BZ,4.46,-0.647982062780269,2025-12-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SUVEN-RE,2022-10-31,2022-11-03,3.05,BE,4.05,-0.24691358024691357,2022-11-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUVID-RE,2026-11-13,2026-11-16,0.2,BE,0.33,-0.3939393939393939,2026-11-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SUZLON-RE,2022-10-11,2022-10-14,1.3,BE,1.8,-0.2777777777777778,2022-10-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+SVOGL,2012-09-03,2017-06-12,2.5,BZ,5.0,-0.5,2017-06-13,zero (-100%),NSE list: Delisting - Liquidation,False
+SYNCOM,2012-09-03,2021-06-28,4.2,BZ,5.35,-0.2149532710280373,2021-06-29,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+SYNDIBANK,2012-09-03,2020-03-19,15.15,EQ,45.2,-0.6648230088495575,2020-03-20,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TAKSHEEL,2012-09-03,2013-09-16,3.85,BE,15.55,-0.752411575562701,2013-09-17,zero (-100%),NSE list: Compulsory Delisting,False
+TALWALKARS,2012-09-03,2021-03-22,1.45,BZ,4.7,-0.6914893617021276,2021-03-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TALWGYM,2018-06-29,2021-03-22,1.05,BZ,2.75,-0.6181818181818182,2021-03-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TANFACIND,2012-09-03,2014-12-26,14.2,EQ,18.35,-0.22615803814713908,2014-12-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TANTIACONS,2012-09-03,2023-07-20,17.95,BZ,17.95,0.0,2023-07-21,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TARAJEWELS,2012-12-06,2019-09-03,0.5,BZ,6.2,-0.9193548387096774,2019-09-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TATACOFFEE,2012-09-03,2024-01-12,344.8,EQ,344.8,0.0,2024-01-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TATACON-RE,2024-08-05,2024-08-12,345.9,BE,377.05,-0.08261503779339618,2024-08-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TATAMETALI,2012-09-03,2024-02-05,1110.55,EQ,1110.55,0.0,2024-02-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TATASTLBSL,2012-09-03,2021-11-12,85.35,BE,105.85,-0.19367028814359943,2021-11-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TATASTLLP,2012-09-03,2023-11-16,829.95,EQ,839.5,-0.011375818939845073,2023-11-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TCIDEVELOP,2012-09-03,2022-11-10,389.0,EQ,399.85,-0.027135175690884084,2022-11-11,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TCNSBRANDS,2018-07-30,2024-09-02,583.95,EQ,608.15,-0.03979281427279446,2024-09-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TCPLTD,2012-11-08,2015-01-22,497.7,BE,513.8,-0.03133514986376018,2015-01-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TECHIN,2012-09-03,2025-06-09,14.0,BZ,54.21,-0.7417450654860727,2025-06-10,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TECHNO,2012-09-03,2018-08-07,263.7,EQ,420.15,-0.37236701178150655,2018-08-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TECHNOFAB,2012-09-03,2021-08-02,6.15,BZ,12.1,-0.49173553719008256,2021-08-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TECPRO,2012-09-03,2016-06-13,5.75,BZ,11.1,-0.48198198198198194,2016-06-14,zero (-100%),NSE list: Compulsory Delisting,False
+TELEDATAIT,2012-09-03,2012-10-19,0.25,BE,0.25,0.0,2012-10-22,zero (-100%),NSE list: Delisting - Liquidation,False
+TEMBO-RE,2022-08-22,2022-08-29,4.0,BE,12.2,-0.6721311475409836,2022-08-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TFL-RE,2022-11-15,2022-11-23,0.35,BE,0.6,-0.41666666666666663,2022-11-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+THANG-RE,2025-02-21,2025-02-25,207.55,BE,234.0,-0.11303418803418797,2025-02-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+THEBYKE,2012-09-03,2015-01-29,160.3,EQ,340.25,-0.5288758265980896,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+THIRUSUGAR,2012-09-03,2021-05-31,6.8,BZ,8.55,-0.20467836257309946,2021-06-01,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TIL-RE,2024-04-26,2024-05-06,167.25,BE,248.55,-0.32709716354858176,2024-05-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TIL-RE1,2026-03-30,2026-04-01,2.8,BE,2.8,0.0,2026-04-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TIMBOR,2012-09-03,2015-10-28,2.75,BZ,7.3,-0.6232876712328768,2015-10-29,zero (-100%),NSE list: Delisting - Liquidation,False
+TINPLATE,2012-09-03,2024-01-18,430.5,EQ,456.45,-0.0568517909957279,2024-01-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TODAYS,2012-09-03,2019-01-30,0.3,BZ,2.35,-0.8723404255319149,2019-01-31,zero (-100%),NSE list: Delisting - Liquidation,False
+TRAIL-RE,2021-11-01,2021-11-17,5.1,BE,6.85,-0.25547445255474455,2021-11-18,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TRICOM,2012-09-03,2017-03-23,0.5,EQ,2.45,-0.7959183673469388,2017-03-24,zero (-100%),NSE list: Delisting - Liquidation,False
+TTKHEALTH,2012-09-03,2014-12-23,787.85,EQ,902.9,-0.12742274892014616,2014-12-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TTL-RE,2025-07-17,2025-07-25,0.35,BE,1.44,-0.7569444444444444,2025-07-28,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+TUBEINVEST,2012-09-03,2017-08-23,793.2,EQ,826.1,-0.03982568696283739,2017-08-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TULIP,2012-09-03,2015-03-30,1.55,BZ,4.85,-0.6804123711340206,2015-03-31,zero (-100%),NSE list: Delisting - Liquidation,True
+TULSI,2012-09-03,2019-07-15,0.5,BZ,1.25,-0.6,2019-07-16,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+TULSYAN,2012-09-03,2014-10-22,24.0,BE,32.25,-0.2558139534883721,2014-10-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+TV18BRDCST,2012-09-03,2024-10-15,45.27,EQ,65.95,-0.3135708870356331,2024-10-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+TWILITAKA,2012-09-03,2014-12-26,4.35,BZ,6.95,-0.37410071942446055,2014-12-29,zero (-100%),NSE list: Delisting - Liquidation,False
+UBENGG,2012-09-03,2015-06-22,7.2,BZ,20.25,-0.6444444444444444,2015-06-23,zero (-100%),NSE list: Delisting - Liquidation,False
+UBHOLDINGS,2012-09-03,2018-03-19,11.0,BZ,33.1,-0.6676737160120846,2018-03-20,zero (-100%),NSE list: Delisting - Liquidation,True
+UDAICEMENT,2021-12-23,2025-08-22,36.23,EQ,37.56,-0.035410010649627455,2025-08-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UGRO-RE,2025-06-13,2025-06-18,3.26,BE,8.05,-0.5950310559006211,2025-06-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UJAAS,2012-09-03,2023-11-02,2.25,EQ,3.15,-0.2857142857142857,2023-11-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UJJIVAN,2016-05-10,2024-05-02,589.5,EQ,604.35,-0.024571854058078935,2024-05-03,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+UMANGDAIRY,2015-12-02,2025-06-26,85.73,EQ,160.44,-0.46565694340563446,2025-06-27,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UNIPLY,2012-09-03,2021-05-03,4.0,BZ,7.45,-0.46308724832214765,2021-05-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+UNITEDBNK,2012-09-03,2020-03-20,4.5,EQ,11.6,-0.6120689655172413,2020-03-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+UNITY,2012-09-03,2021-05-07,0.85,BZ,1.5,-0.43333333333333335,2021-05-10,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+UPERGANGES,2012-09-03,2017-03-22,377.7,EQ,508.35,-0.2570079669519033,2017-03-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UPL-RE,2024-12-05,2024-12-11,176.1,BE,196.05,-0.10175975516449898,2024-12-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+URJA-RE,2021-01-25,2021-02-05,4.9,BE,9.55,-0.4869109947643979,2021-02-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+USHERAGRO,2012-09-03,2019-03-29,1.45,BE,5.85,-0.7521367521367521,2019-04-01,zero (-100%),NSE list: Delisting - Liquidation,False
+UTKAR-RE,2025-10-24,2025-10-28,3.59,BE,5.67,-0.36684303350970016,2025-10-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UTTAMSTL,2012-09-03,2022-10-17,3.45,BE,7.9,-0.5632911392405063,2022-10-18,zero (-100%),"manual: insolvency (IBC): delisted under resolution plan with no payout to shareholders, 2022",True
+UTTAMVALUE,2012-09-03,2016-03-23,3.8,EQ,4.95,-0.23232323232323238,2016-03-28,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+UVSL,2016-06-24,2020-11-20,0.2,EQ,0.8,-0.75,2020-11-23,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VALECHAENG,2012-09-03,2017-06-19,19.2,BZ,33.45,-0.4260089686098656,2017-06-20,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VALIANT-RE,2025-07-28,2025-08-05,10.71,BE,14.72,-0.2724184782608695,2025-08-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VALUEIND,2012-09-03,2018-09-03,3.8,BZ,11.25,-0.6622222222222223,2018-09-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VARDM-RE,2024-09-12,2024-09-24,7.51,BE,7.51,0.0,2024-09-25,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VARUN,2012-09-03,2015-06-22,2.05,BZ,10.1,-0.7970297029702971,2015-06-23,zero (-100%),NSE list: Delisting - Liquidation,False
+VARUNSHIP,2012-09-03,2015-07-29,9.85,BZ,11.25,-0.12444444444444447,2015-07-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+VCL-RE,2023-08-07,2023-08-14,0.15,BE,0.2,-0.2500000000000001,2023-08-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VECO-RE,2021-06-15,2021-06-23,0.25,BE,0.55,-0.5454545454545454,2021-06-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VECO-RE1,2021-12-07,2021-12-15,0.3,BE,0.45,-0.33333333333333337,2021-12-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VHLTD-RE,2024-12-12,2024-12-18,3.36,BE,7.83,-0.5708812260536399,2024-12-19,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VHLTD-RE1,2026-09-03,2026-09-07,0.68,BE,0.68,0.0,2026-09-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VICEROY,2012-09-03,2023-10-19,3.6,BZ,3.6,0.0,2023-10-20,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VIDEOIND,2012-09-03,2021-06-15,7.35,BZ,8.6,-0.14534883720930236,2021-06-16,zero (-100%),"last traded in BZ series (non-compliant, suspended)",True
+VIJAYABANK,2012-09-03,2019-03-07,46.05,EQ,64.05,-0.2810304449648712,2019-03-08,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
+VIJIFI-RE,2024-05-28,2024-06-04,0.75,BE,0.85,-0.11764705882352944,2024-06-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VIJSHAN,2012-09-03,2019-10-29,2.1,BZ,8.6,-0.7558139534883721,2019-10-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VIKASPROP,2019-08-19,2023-04-24,0.4,BZ,2.05,-0.8048780487804877,2023-04-25,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VIKASWSP,2019-08-19,2023-04-28,1.45,BZ,3.55,-0.5915492957746479,2023-05-02,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VIMALOIL,2013-05-21,2020-01-30,3.15,BE,9.1,-0.6538461538461539,2020-01-31,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VINEET-RE,2026-01-01,2026-01-27,0.62,BE,4.07,-0.8476658476658476,2026-01-28,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+VINNY-RE,2024-08-27,2024-09-04,0.42,BE,1.69,-0.7514792899408285,2024-09-05,zero (-100%),trade-for-trade and down >70% from 1y high (distressed),False
+VIPUL,2012-09-03,2015-01-29,47.65,EQ,49.95,-0.04604604604604612,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VISESHINFO,2012-09-03,2024-12-02,0.33,BZ,0.9,-0.6333333333333333,2024-12-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VISUINTL,2012-09-04,2018-04-02,0.05,BZ,0.65,-0.9230769230769231,2018-04-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+VKSPL,2012-09-03,2018-04-02,0.05,BZ,0.1,-0.5,2018-04-03,zero (-100%),NSE list: Compulsory Delisting,False
+VLIFE-RE,2021-05-27,2021-06-04,1.05,BE,1.75,-0.4,2021-06-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VLIFE-RE1,2021-11-10,2021-11-18,0.5,BE,1.1,-0.5454545454545454,2021-11-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+VTXIND,2012-09-03,2015-01-28,3.55,BE,7.35,-0.5170068027210885,2015-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WARDINMOBI,2026-08-17,2026-11-20,3.13,BZ,6.32,-0.504746835443038,2026-11-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+WELENTRP,2014-07-11,2015-06-03,469.35,EQ,525.5,-0.10685061845861077,2015-06-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WELGLOB,2012-09-03,2012-12-24,58.1,BE,64.2,-0.0950155763239876,2012-12-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WILLAMAGOR,2012-09-03,2026-10-29,20.83,EQ,33.9,-0.38554572271386434,2026-10-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WIMPLAST,2026-04-20,2026-06-08,335.3,EQ,385.26,-0.12967865856823957,2026-06-09,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WINPRO,2019-08-19,2023-04-28,2.6,EQ,6.3,-0.5873015873015872,2023-05-02,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WINSOME,2012-09-03,2026-07-30,2.51,BZ,2.6,-0.034615384615384714,2026-07-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+WINSOMEDJ,2012-09-03,2015-03-23,0.4,EQ,7.6,-0.9473684210526315,2015-03-24,sold at last price,NSE list: Voluntary Delisting,False
+WOCKH-RE,2022-03-15,2022-03-16,50.1,BE,52.5,-0.04571428571428571,2022-03-17,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+WYETH,2012-09-03,2014-12-09,1333.85,EQ,1364.35,-0.022354967566973305,2014-12-10,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+XLENERGY,2012-09-03,2020-03-09,0.25,BZ,1.05,-0.7619047619047619,2020-03-11,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ZANDUREALT,2012-09-03,2018-05-23,1902.05,EQ,2599.6,-0.2683297430373903,2018-05-24,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ZENITHCOMP,2012-09-03,2016-03-10,2.55,EQ,4.0,-0.36250000000000004,2016-03-11,sold at last price,NSE list: Voluntary Delisting,False
+ZENITHINFO,2012-09-03,2014-11-20,2.6,EQ,6.0,-0.5666666666666667,2014-11-21,zero (-100%),NSE list: Delisting - Liquidation,False
+ZICOM,2012-09-03,2021-08-02,1.6,BZ,3.3,-0.5151515151515151,2021-08-03,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
+ZODJRDMKJ,2012-09-03,2021-09-20,31.95,EQ,40.65,-0.2140221402214022,2021-09-21,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+ZYLOG,2012-09-03,2019-07-29,0.35,BZ,1.35,-0.7407407407407407,2019-07-30,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False

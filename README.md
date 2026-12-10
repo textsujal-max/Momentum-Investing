@@ -10,6 +10,10 @@ A web dashboard to **screen, backtest and build** a momentum portfolio from Indi
 
 Education and research only. It **never places orders**.
 
+## Realistic (survivorship-free) backtest
+
+The older backtest used today's stock list, which made returns look too good. The fixed version uses the Nifty 500 as it really was on each date, NSE's own daily price files (including stocks that later delisted), and a rule for stocks that stop trading. Result for the 15-stock monthly strategy, 2014 to 2026, after costs and tax: **19.0% a year (was 29.4%)**. Details, tables and how to re-run: [backtest/survivorship/README.md](backtest/survivorship/README.md).
+
 ## Run it on your computer
 
 ```bash
