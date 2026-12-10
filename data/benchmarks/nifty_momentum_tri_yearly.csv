@@ -1,0 +1,14 @@
+year,Nifty200 Momentum 30 TRI,Nifty500 Momentum 50 TRI,source
+2014,0.4956,0.7027,NSE Indices whitepaper 'The Science of Momentum' (Apr 2026) Exhibit 07
+2015,0.1085,0.1128,same
+2016,0.0956,-0.0084,same
+2017,0.5746,0.6951,same
+2018,-0.0166,-0.1067,same
+2019,0.1055,0.0856,same
+2020,0.1995,0.2097,same
+2021,0.5381,0.7885,same
+2022,-0.0545,-0.0759,same
+2023,0.4171,0.4771,same
+2024,0.2133,0.2720,same
+2025,-0.0457,-0.0761,same
+2026,-0.0095,0.0640,"YTD to 9 Dec 2026, estimated: price index change from NSE ind_close_all files (31 Dec 2025 -> 9 Dec 2026) plus dividend yield shown in those files"

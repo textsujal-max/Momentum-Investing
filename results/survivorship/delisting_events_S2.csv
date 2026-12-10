@@ -1,0 +1,2 @@
+date,symbol,shares,last_trade,exit_price,proceeds,gain,treatment,reason,variant
+2016-12-05,PRICOL,261,2016-12-02,91.3,23754,-6224,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),"S2 + stocks that later delisted, with the delisting rule"

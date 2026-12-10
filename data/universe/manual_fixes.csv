@@ -1,0 +1,6 @@
+action,file,eff,side,symbol,note
+drop_file,ind_prs18022020.txt,,,,"March 2020 semi-annual review was deferred (23 Mar 2020) and declared null and void (13 May 2020); replaced by the June 26, 2020 review"
+drop_file,ind_prs12032020.txt,,,,"Declared null and void by the 13 May 2020 press release"
+drop_file,ind_prs19032020.txt,,,,"Declared null and void by the 13 May 2020 press release"
+add,ind_prs23032020.txt,"March 27, 2020",OUT,GAYAPROJ,"Impact-cost replacement kept despite the deferment (23 Mar 2020 release, heading not numbered so the parser missed it)"
+add,ind_prs23032020.txt,"March 27, 2020",IN,FLUOROCHEM,"Same release as above"
