@@ -131,7 +131,7 @@ def cash_index(dates: pd.DatetimeIndex, rates_pct: dict[int, float], fee: float 
                fixed: float | None = None) -> pd.Series:
     """Value of Rs 1 in a liquid fund on each trading day. Grows every calendar day at that
     year's 91-day T-bill yield minus the fee: C_t = C_{t-1} x (1 + y - fee)^(d/365)."""
-    y = np.array([fixed if fixed is not None else year_rate(rates_pct, d.year) / 100 for d in dates]) - fee
+    y = np.array([fixed + fee if fixed is not None else year_rate(rates_pct, d.year) / 100 for d in dates]) - fee
     gap = np.diff(dates.values).astype("timedelta64[D]").astype(float)
     growth = np.concatenate([[1.0], (1 + y[1:]) ** (gap / 365.0)])
     return pd.Series(np.cumprod(growth), dates, name="CASH")

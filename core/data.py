@@ -51,8 +51,13 @@ class MarketData:
     @classmethod
     def load(cls, folder: Path = MARKET) -> "MarketData":
         def rd(n):
+            d = folder / n
+            if d.is_dir():         # one file per year
+                parts = [pd.read_parquet(f) for f in sorted(d.glob("*.parquet"))]
+                return pd.concat(parts, axis=0, sort=False).sort_index()
             return pd.read_parquet(folder / f"{n}.parquet")
         adj = rd("stocks_adj")
+        adj = adj[sorted(adj.columns)]
         close = rd("stocks_close").reindex_like(adj)
         opn = rd("stocks_open").reindex_like(adj)
         val = rd("stocks_value").reindex_like(adj)

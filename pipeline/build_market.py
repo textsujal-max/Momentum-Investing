@@ -44,6 +44,18 @@ def with_div(s: pd.Series, y: float) -> pd.Series:
     return s * np.cumprod((1 + y) ** (days / 365.0))
 
 
+def write_by_year(df: pd.DataFrame, folder: Path):
+    """One file per calendar year: a weekly update only rewrites the current year's file,
+    so the repository grows slowly. Columns with no data in a year are dropped from that file."""
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob("*.parquet"):
+        old.unlink()
+    for y, part in df.groupby(df.index.year):
+        keep = part.columns[(part.notna() & (part != -1)).any()] if part.dtypes.iloc[0] == "int8" else \
+            part.columns[part.notna().any()]
+        part[keep].to_parquet(folder / f"{y}.parquet", compression="zstd")
+
+
 def main():
     P = {k: pd.read_pickle(C / f"p_{k}.pkl") for k in ["adj", "close", "open", "value", "series"]}
     pit = pd.read_csv(ROOT / "data/universe/nifty500_point_in_time.csv", parse_dates=["date"])
@@ -53,12 +65,12 @@ def main():
         P[k] = P[k].loc[start:, ever]
         P[k].index = pd.DatetimeIndex(P[k].index).as_unit("ns")
     adj = P["adj"].astype("float64")
-    adj.to_parquet(OUT / "stocks_adj.parquet", compression="zstd")
-    P["close"].astype("float64").to_parquet(OUT / "stocks_close.parquet", compression="zstd")
-    P["open"].astype("float32").to_parquet(OUT / "stocks_open.parquet", compression="zstd")
-    P["value"].astype("float32").to_parquet(OUT / "stocks_value.parquet", compression="zstd")
-    codes = P["series"].replace({"EQ": 0, "BE": 1, "BZ": 2}).apply(pd.to_numeric, errors="coerce")
-    codes.fillna(-1).astype("int8").to_parquet(OUT / "stocks_series.parquet", compression="zstd")
+    codes = P["series"].map(lambda v: {"EQ": 0, "BE": 1, "BZ": 2}.get(v, -1)).astype("int8")
+    tables = {"stocks_adj": adj, "stocks_close": P["close"].astype("float64"),
+              "stocks_open": P["open"].astype("float32"), "stocks_value": P["value"].astype("float32"),
+              "stocks_series": codes}
+    for name, df in tables.items():
+        write_by_year(df, OUT / name)
     pit[["date", "symbol", "source"]].to_parquet(OUT / "index_members.parquet")
     stops = pd.read_csv(ROOT / "data/stocks_that_stopped_trading.csv", parse_dates=["last_trade", "exit_day"])
     stops[stops.symbol.isin(ever)].to_parquet(OUT / "stops.parquet")
@@ -77,8 +89,8 @@ def main():
     last = min(adj.index[-1], idx.dropna().index[-1])
     (OUT / "DATA_VERSION").write_text(f"{last:%Y-%m-%d}")
     print("symbols", len(ever), "days", len(adj), "last", last.date(), "split fixes", fixes)
-    for f in sorted(OUT.glob("*.parquet")):
-        print(f.name, round(f.stat().st_size / 1e6, 1), "MB")
+    for f in sorted(OUT.rglob("*.parquet")):
+        print(f.relative_to(OUT), round(f.stat().st_size / 1e6, 2), "MB")
 
 
 if __name__ == "__main__":

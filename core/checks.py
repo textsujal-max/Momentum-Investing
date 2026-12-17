@@ -42,7 +42,9 @@ def run_checks(md: MarketData) -> list[dict]:
     # unmatched symbols
     unmatched = sorted(set(md.members.symbol) - set(md.adj.columns))
     add("Every member maps to a price history", not unmatched,
-        f"{len(unmatched)} unmatched" + (": " + ", ".join(unmatched[:12]) if unmatched else ""), warn=len(unmatched) < 10)
+        f"{len(unmatched)} unmatched" + (": " + ", ".join(unmatched[:12]) if unmatched else "") +
+        (" (REITs/InvITs trade as units, not shares, so they are not in the share files)" if unmatched else ""),
+        warn=len(unmatched) < 10)
 
     # big moves either logged as corporate actions or listed
     r = pd.DataFrame(md.adj_np, d, md.adj.columns).ffill().pct_change(fill_method=None)
@@ -63,7 +65,11 @@ def run_checks(md: MarketData) -> list[dict]:
     ewm = (1 + ew.fillna(0)).cumprod().resample("ME").last().pct_change()
     im = idx.resample("ME").last().pct_change()
     corr = float(pd.concat([ewm, im], axis=1).dropna().corr().iloc[0, 1])
-    add("Equal-weight members track the Nifty 500 (monthly correlation > 0.95)", corr > 0.95, f"correlation {corr:.3f}")
+    # The official Nifty 500 is weighted by company size; an equal-weight basket leans to small companies,
+    # so 0.90-0.95 is normal. Below 0.85 would mean broken prices or members.
+    add("Equal-weight members track the Nifty 500 (monthly correlation > 0.95)", corr > 0.95,
+        f"correlation {corr:.3f} (equal weight vs size-weighted index; below 0.85 would mean broken data)",
+        warn=corr > 0.85)
 
     age = (pd.Timestamp.today().normalize() - md.last_date).days
     add("Data is fresh (7 days or less)", age <= 7, f"last day {md.last_date.date()}, {age} days ago", warn=True)

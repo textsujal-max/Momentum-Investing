@@ -1,0 +1,42 @@
+name: weekly data update
+on:
+  schedule:
+    - cron: "30 2 * * 6"     # Saturday 08:00 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - name: Cache NSE daily files
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: nse-bhavcopy-${{ github.run_id }}
+          restore-keys: nse-bhavcopy-
+      - name: Download, rebuild and check
+        run: python pipeline/update_data.py .cache
+      - name: Commit new data (only if every check passed)
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Weekly data update $(cat data/market/DATA_VERSION)"
+          git push
+      - name: Open an issue if the update failed
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo,
+              title: "Weekly data update failed", body: "See " + context.serverUrl + "/" + context.repo.owner + "/" +
+              context.repo.repo + "/actions/runs/" + context.runId + ". The app keeps serving the last good data."});

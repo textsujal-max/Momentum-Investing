@@ -447,26 +447,29 @@ class Book:
         self.last_f = f
 
     def _execute_weights(self, i, order):
-        """ETF / sleeve strategies: trade towards target weights; skip changes under 5 points."""
+        """ETF / sleeve strategies (6.5): an asset is traded only when its TARGET weight moved by at
+        least 5 points since the last rebalance, or it enters / leaves. Drift alone is not traded."""
         w = order["weights"]
         a = self.P.adj_ff[i]
         V = self.value(i)
-        cur = {c: self.units.get(c, 0.0) * a[c] / V for c in set(self.units) | set(w)}
+        last = getattr(self, "last_w", {})
         thr = self.cfg.etf_trade_threshold
         mt = self._min_trade(V)
-        for c in sorted(cur):
-            tw = w.get(c, 0.0)
+        move = {c for c in set(w) | set(last) | set(self.units)
+                if (w.get(c, 0.0) > 0) != (c in self.units) or abs(w.get(c, 0.0) - last.get(c, 0.0)) >= thr - 1e-9}
+        for c in sorted(move):
+            tw = w.get(c, 0.0); have = self.units.get(c, 0.0) * a[c] / V
             if tw == 0 and c in self.units:
                 self.sell(i, c, None, "SELL")
-            elif cur[c] - tw >= thr - 1e-9 and (cur[c] - tw) * V >= mt:
-                self.sell(i, c, (cur[c] - tw) * V / a[c], "TRIM")
-        for c in sorted(w, key=lambda c: -w[c]):
-            tw = w[c]
-            have = self.units.get(c, 0.0) * a[c] / V
-            if (have == 0 and tw > 0) or tw - have >= thr - 1e-9:
+            elif have - tw > 0 and (have - tw) * V >= mt:
+                self.sell(i, c, (have - tw) * V / a[c], "TRIM")
+        for c in sorted(move, key=lambda c: -w.get(c, 0.0)):
+            tw = w.get(c, 0.0); have = self.units.get(c, 0.0) * a[c] / V
+            if tw > have:
                 amt = min((tw - have) * V, self.cash)
                 if amt >= (min(mt, 0.5 * tw * V) if have == 0 else mt):
                     self.buy(i, c, amt)
+        self.last_w = dict(w)
 
     def daily_checks(self, i: int):
         """Control 4 (trailing stop) and the daily trend check; orders go out tomorrow."""
@@ -673,8 +676,9 @@ class Context:
         self.cfg, self.md = cfg, md
         d = md.dates
         self.cash_idx = md.cash_index(d, fixed=cfg.cash_fixed_rate)
-        self.rate = np.array([(cfg.cash_fixed_rate if cfg.cash_fixed_rate is not None
-                               else calc.year_rate(md.cash_rates, t.year) / 100) - 0.002 for t in d])
+        # a fixed rate typed by the user is taken as the fund's net return (no fee taken off)
+        self.rate = np.array([cfg.cash_fixed_rate if cfg.cash_fixed_rate is not None
+                              else calc.year_rate(md.cash_rates, t.year) / 100 - 0.002 for t in d])
         self.gap = np.r_[0, np.diff(d.values).astype("timedelta64[D]").astype(float)]
         idx = md.index["NIFTY50" if cfg.regime_index == "NIFTY50" else "NIFTY500"].dropna()
         breadth = None
