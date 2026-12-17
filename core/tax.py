@@ -204,18 +204,19 @@ class TaxBook:
         return tax
 
     def unrealised_tax(self, prices: dict, date, classes: dict) -> float:
-        """'Tax if sold today' on open lots (a note only; not deducted from CAGR)."""
+        """'Tax if sold today' on open lots (a note only; not deducted from CAGR).
+        prices / classes are keyed like the lots: key -> price, key -> (asset class, symbol)."""
         tmp = TaxBook(slab=self.slab, cess=self.cess, fmv_2018=self.fmv_2018,
                       lots={k: deque(Lot(l.date, l.units, l.cost_per_unit) for l in q) for k, q in self.lots.items()},
                       carried=[list(c) for c in self.carried])
         fy = fy_of(date)
         tmp.gains = {fy: dict(self.gains.get(fy, {}))}
         for k in list(tmp.lots):
-            sym = k[1] if isinstance(k, tuple) else k
-            px = prices.get(sym)
+            px = prices.get(k)
             if px is None:
                 continue
-            tmp.sell(k, date, tmp.units(k), tmp.units(k) * px, classes.get(sym, "equity"), sym)
+            cls, sym = classes.get(k, ("equity", k))
+            tmp.sell(k, date, tmp.units(k), tmp.units(k) * px, cls, sym)
         full = tmp.settle(fy)
         base = TaxBook(slab=self.slab, cess=self.cess, carried=[list(c) for c in self.carried])
         base.gains = {fy: dict(self.gains.get(fy, {}))}

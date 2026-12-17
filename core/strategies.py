@@ -151,7 +151,7 @@ def build_target_list(ranked: pd.Series, held: list[str], n: int, buffer: float,
             if g:
                 count[g] = count.get(g, 0) + 1
         out.append(s)
-    return sorted(out, key=lambda s: ranks[s])
+    return out          # kept holdings (best rank first), then new names in rank order
 
 
 # ------------------------------------------------------------------ ETF rules (5.7)

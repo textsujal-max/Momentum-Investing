@@ -126,6 +126,7 @@ class Result:
     unrealised_tax: float = 0.0
     sub_navs: dict = field(default_factory=dict)  # G halves / tranches
     control_fires: dict = field(default_factory=dict)
+    live: list = field(default_factory=list)
 
 
 # =============================================================================== one portfolio
@@ -359,9 +360,10 @@ class Book:
         self.last_f = f
 
     def _execute_stock(self, i, order):
-        target, f, slots, fixed = order["target"], order["f"], order["slots"], order["fixed"]
+        target, f, fixed = order["target"], order["f"], order["fixed"]
         a = self.P.adj_ff[i]
         V = self.value(i)
+        slots = {c: w * V for c, w in order["slots"].items()}
         mt = self._min_trade(V)
         tset = set(target)
         # 1) sells: stocks not in the target list (ETF sleeves handled below)
@@ -579,13 +581,12 @@ class StockStrategy(Strategy):
         target = S.build_target_list(ranked, held_syms, n, buf, exclude, self.md.industry, cap)
         if f <= 0:
             target = []
-        V = book.value(i)
         risky_f = f * (1 - sleeve)
         col = self.P.col
         tcols = [col[s] for s in target]
-        slots = self._slots(i, target, tcols, V * risky_f, n)
+        slots = self._slots(i, target, tcols, risky_f, n)       # fractions of value; rupees at execution
         reserve = [col[s] for s in ranked.index[:3 * n] if s not in target]
-        slots["_default"] = V * risky_f / n
+        slots["_default"] = risky_f / n
         fixed = {}
         if sleeve > 0 and "GOLDBEES" in col:
             fixed[col["GOLDBEES"]] = sleeve / 2
@@ -724,7 +725,8 @@ def _strategy_for(cfg, md, ctx, sleeves, score_kind):
     return panel, WeightStrategy(cfg, md, ctx, panel, assets), "weights"
 
 
-def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves: dict | None = None) -> Result:
+def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves: dict | None = None,
+        live: bool = False, live_holdings: dict | None = None) -> Result:
     """Run one backtest. G (core-satellite) and staggered tranches run several books that share
     one tax account; their values are added up."""
     ctx = Context(cfg, md)
@@ -770,7 +772,7 @@ def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves:
 
     tax_paid = 0.0
     tax_rows = []
-    fy_end = _fy_last_days(dates[start:end + 1])
+    fy_end = {start + k for k in _fy_last_days(dates[start:end + 1])}
     month = dates.to_period("M")
     for i in rng:
         for b, _ in books:
@@ -790,11 +792,12 @@ def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves:
             _pay_tax(books, i, due, allow_negative=True)
             tax_paid += due
         elif cfg.tax and not cfg.legacy and (i in fy_end or i == end):
-            if i in fy_end:
+            # the last day of the test also settles the open year's realised gains (part year)
+            if True:
                 fy = T.fy_of(t)
                 due = taxbook.settle(fy)
                 h = taxbook.history[-1]
-                tax_rows.append(dict(year=T.fy_name(fy), tax=due, exemption_used=h.exemption_used,
+                tax_rows.append(dict(year=T.fy_name(fy) + ("" if i in fy_end else " (part, to test end)"), tax=due, exemption_used=h.exemption_used,
                                      st_loss_carried=h.st_loss_cf, lt_loss_carried=h.lt_loss_cf,
                                      **{f"gain_{k}": v for k, v in h.buckets.items()}))
                 _pay_tax(books, i, due)
@@ -806,17 +809,26 @@ def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves:
                 b.signal(i, s)
             else:
                 b.daily_checks(i)
-    return _collect(cfg, md, ctx, books, rng, tax_paid, tax_rows, taxbook)
+    res = _collect(cfg, md, ctx, books, rng, tax_paid, tax_rows, taxbook)
+    if live:
+        # today's signal: the SAME strategy code, run on the last data day
+        res.live = []
+        for b, s in books:
+            if live_holdings is not None and b.kind == "stock":
+                # the buffer rule keeps what YOU hold, not what the backtest happened to hold
+                col = b.P.col
+                b.units = {col[k]: q * b.P.ratio[end, col[k]] for k, q in live_holdings.items()
+                           if k in col and q > 0 and not b.P.is_etf[col[k]]}
+            order = s.order(b, end)
+            res.live.append(dict(book=b.bid, kind=b.kind, order=order, symbols=b.P.symbols,
+                                 weight=b.value(end) / float(res.nav.iloc[-1]), signal=b.signals[-1]))
+    return res
 
 
 def _fy_last_days(d: pd.DatetimeIndex) -> set:
+    """Positions of the last trading day of each financial year (31 March or the day before)."""
     fy = np.array([T.fy_of(t) for t in d])
-    out = set()
-    pos0 = None
-    for k in range(len(d) - 1):
-        if fy[k + 1] != fy[k]:
-            out.add(k)
-    return out if pos0 is None else out
+    return {k for k in range(len(d) - 1) if fy[k + 1] != fy[k]}
 
 
 def _pay_tax(books, i, due, allow_negative=False):
@@ -880,8 +892,8 @@ def _collect(cfg, md, ctx, books, rng, tax_paid, tax_rows, taxbook) -> Result:
         prices, classes = {}, {}
         for b, _ in books:
             for c in b.units:
-                prices[b.P.symbols[c]] = b.P.adj_ff[last, c]
-                classes[b.P.symbols[c]] = b.P.tax_class[c]
+                prices[(b.bid, c)] = b.P.adj_ff[last, c]
+                classes[(b.bid, c)] = (b.P.tax_class[c], b.P.symbols[c])
         unreal = taxbook.unrealised_tax(prices, md.dates[last], classes)
     fires = {}
     for b, _ in books:
