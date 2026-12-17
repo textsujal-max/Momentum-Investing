@@ -2031,3 +2031,5 @@ date,symbol,last_close,prevclose,open,close,factor,how
 2026-11-27,VGL,52.81,52.81,21.99,21.07,0.4,inferred from price gap
 2026-11-30,INTERARCH,1526.5,1526.5,309.4,305.6,0.2,inferred from price gap
 2026-11-30,TECHM,1813.9,1813.9,911.0,950.5,0.5,inferred from price gap
+2026-12-10,KAPSTON,691.9,691.9,138.05,152.15,0.2,inferred from price gap
+2026-12-10,SPAL,984.0,984.0,197.9,214.05,0.2,inferred from price gap

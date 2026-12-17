@@ -1,0 +1,104 @@
+{
+ "A": {
+  "after_costs": {
+   "cagr": 0.22784,
+   "max_dd": -0.38872,
+   "trades": 1388
+  },
+  "after_tax": {
+   "cagr": 0.20346,
+   "max_dd": -0.39903,
+   "trades": 1402
+  },
+  "legacy": {
+   "cagr": 0.22196,
+   "cagr_tax": 0.18881,
+   "max_dd": -0.40722,
+   "trades": 1385
+  }
+ },
+ "B": {
+  "after_costs": {
+   "cagr": 0.22025,
+   "max_dd": -0.29579,
+   "trades": 1553
+  },
+  "after_tax": {
+   "cagr": 0.19476,
+   "max_dd": -0.31214,
+   "trades": 1555
+  },
+  "legacy": {
+   "cagr": 0.203,
+   "cagr_tax": 0.17201,
+   "max_dd": -0.30473,
+   "trades": 1480
+  }
+ },
+ "C": {
+  "after_costs": {
+   "cagr": 0.18816,
+   "max_dd": -0.2998,
+   "trades": 2054
+  },
+  "after_tax": {
+   "cagr": 0.17242,
+   "max_dd": -0.30115,
+   "trades": 2067
+  },
+  "legacy": {
+   "cagr": 0.18565,
+   "cagr_tax": 0.1593,
+   "max_dd": -0.2685,
+   "trades": 2004
+  }
+ },
+ "D": {
+  "after_costs": {
+   "cagr": 0.13039,
+   "max_dd": -0.27201,
+   "trades": 69
+  },
+  "after_tax": {
+   "cagr": 0.11842,
+   "max_dd": -0.27354,
+   "trades": 73
+  }
+ },
+ "E": {
+  "after_costs": {
+   "cagr": 0.16671,
+   "max_dd": -0.25909,
+   "trades": 325
+  },
+  "after_tax": {
+   "cagr": 0.14643,
+   "max_dd": -0.28429,
+   "trades": 331
+  }
+ },
+ "F": {
+  "after_costs": {
+   "cagr": 0.19918,
+   "max_dd": -0.3192,
+   "trades": 262
+  },
+  "after_tax": {
+   "cagr": 0.17669,
+   "max_dd": -0.3192,
+   "trades": 273
+  }
+ },
+ "G": {
+  "after_costs": {
+   "cagr": 0.19493,
+   "max_dd": -0.25435,
+   "trades": 2351
+  },
+  "after_tax": {
+   "cagr": 0.17138,
+   "max_dd": -0.27406,
+   "trades": 2351
+  }
+ }
+}

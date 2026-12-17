@@ -1,5 +1,25 @@
 # Momentum Lab
 
+**Version 2 (strategy tester)** — open with `streamlit run app/Home.py`. Five pages:
+
+- 🗓️ **This month**: today's target holdings for 7 strategies, whole shares for your capital, and the trade list
+  versus your current holdings (paste or upload). Nothing is ever sent to your broker.
+- 🧪 **Backtest**: pick one of 7 strategies (stock momentum, trend filter, momentum + low volatility, ETF dual
+  momentum, adaptive asset allocation, factor rotation, core-satellite), change any setting, and see results
+  before costs, after Zerodha charges and after Indian capital-gains tax; regimes, drawdown controls,
+  trades, tax by financial year, sensitivity grid and Excel downloads.
+- ⚖️ **Compare**: up to four runs side by side.
+- 🩺 **Data health**: the data checks, delistings and corporate actions.
+- 📘 **How it works**: every formula in plain words.
+
+The engine (`core/`) simulates a real Zerodha account day by day on NSE's own daily files with the Nifty 500
+as it was on each date (no survivorship bias). See [CHANGELOG.md](CHANGELOG.md) for the maths and
+[docs/DEPLOY.md](docs/DEPLOY.md) to put it on the web. The older v1 dashboard (`app.py`) still works.
+
+---
+
+## Version 1 notes
+
 A web dashboard to **screen, backtest and build** a momentum portfolio from Indian stocks (Nifty 500 and others) or ETFs.
 
 - 🔎 **Screener**: ranks every stock by momentum (12-1, 6 and 3 month returns), with filters, and downloads to Excel

@@ -1,0 +1,7 @@
+[
+ {
+  "check": "Five random stocks match Yahoo within 1% over the full history",
+  "result": "WARN",
+  "detail": "BIKAJI +0.00%, MCLEODRUSS +0.00%, NYKAA -0.00%, GODREJPROP -7.00%, DIXON -0.00%"
+ }
+]

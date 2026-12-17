@@ -1,0 +1,636 @@
+file,sec,side,symbol,name,eff,n_eff
+ind_prs01092022.txt,nifty200,OUT,APLLTD,Alembic Pharmaceuticals Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,APOLLOTYRE,Apollo Tyres Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,EXIDEIND,Exide Industries Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,GLENMARK,Glenmark Pharmaceuticals Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,IDBI,IDBI Bank Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,MANAPPURAM,Manappuram Finance Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,METROPOLIS,Metropolis Healthcare Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,OUT,MINDTREE,MindTree Ltd.*,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,AWL,Adani Wilmar Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,LINDEINDIA,Linde India Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,MSUMI,Motherson Sumi Wiring India Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,PATANJALI,Patanjali Foods Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,POONAWALLA,Poonawalla Fincorp Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,MOTHERSON,Samvardhana Motherson International Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,TTML,Tata Teleservices (Maharashtra) Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty200,IN,TIINDIA,Tube Investments of India Ltd.,"September 30, 2022",1
+ind_prs02072020_1.txt,nifty200,OUT,VEDL,Vedanta Ltd.,"July 31, 2020",2
+ind_prs02072020_1.txt,nifty200,IN,SBICARD,SBI Cards and Payment Services Ltd.,"July 31, 2020",2
+ind_prs04072023.txt,nifty200,OUT,HDFC,Housing Development Finance Corporation Ltd.,"July 13, 2023",1
+ind_prs04072023.txt,nifty200,IN,MANKIND,Mankind Pharma Ltd.,"July 13, 2023",1
+ind_prs05042022.txt,nifty200,OUT,AARTIIND,Aarti Industries Ltd.,"May 04, 2022",1
+ind_prs05042022.txt,nifty200,IN,HONAUT,Honeywell Automation India Ltd.,"May 04, 2022",1
+ind_prs07112013.txt,cnx200,OUT,WELCORP,Welspun Corp Limited,"November 15, 2013",1
+ind_prs07112013.txt,cnx200,IN,IBULHSGFIN,Indiabulls Housing Finance Limited,"November 15, 2013",1
+ind_prs08012018.txt,nifty200,OUT,CESC,CESC Ltd.,"February 05, 2018",1
+ind_prs08012018.txt,nifty200,OUT,FORTIS,Fortis Healthcare Ltd.,"February 05, 2018",1
+ind_prs08012018.txt,nifty200,OUT,STAR,Strides Shasun Ltd.,"February 05, 2018",1
+ind_prs08012018.txt,nifty200,IN,AUBANK,AU Small Finance Bank Ltd.,"February 05, 2018",1
+ind_prs08012018.txt,nifty200,IN,RELCAPITAL,Reliance Capital Ltd.,"February 05, 2018",1
+ind_prs08012018.txt,nifty200,IN,VGUARD,V-Guard Industries Ltd.,"February 05, 2018",1
+ind_prs10062020.txt,nifty200,OUT,ENGINERSIN,Engineers India Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,FCONSUMER,Future Consumer Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,GRAPHITE,Graphite India Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,HEG,H.E.G. Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,INDIANB,Indian Bank,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,NBCC,NBCC (India) Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,STRTECH,Sterlite Technologies Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,TATAMTRDVR,Tata Motors Ltd DVR,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,NIACL,The New India Assurance Company Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,OUT,VARROC,Varroc Engineering Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,AARTIIND,Aarti Industries Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,ABBOTINDIA,Abbott India Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,ADANIGAS,Adani Gas Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,LALPATHLAB,Dr. Lal Path Labs Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,GUJGASLTD,Gujarat Gas Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,IRCTC,Corporation Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,NIITTECH,NIIT Technologies Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,POLYCAB,Polycab India Ltd.,"June 26, 2020",1
+ind_prs10062020.txt,nifty200,IN,TRENT,Trent Ltd.,"June 26, 2020",1
+ind_prs10082026.txt,nifty200,OUT,ALKEM,Alkem Laboratories Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,COROMANDEL,Coromandel International Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,HUDCO,Housing & Urban Development Corporation Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,KPITTECH,KPIT Technologies Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,SHREECEM,Shree Cement Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,TATAELXSI,Tata Elxsi Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,OUT,TATAINVEST,Tata Investment Corporation Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,APARINDS,Apar Industries Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,MAHABANK,Bank of Maharashtra,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,HINDCOPPER,Hindustan Copper Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,LICI,Life Insurance Corporation of India,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,MEESHO,Meesho Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,NLCINDIA,NLC India Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty200,IN,VAML,Vedanta Aluminium Metal Ltd.,"September 30, 2026",1
+ind_prs11072022.txt,nifty200,OUT,NMDC,NMDC Ltd.,"August 08, 2022",1
+ind_prs11072022.txt,nifty200,OUT,PEL,Piramal Enterprises Ltd.,"August 08, 2022",1
+ind_prs11072022.txt,nifty200,IN,DELHIVERY,Delhivery Ltd.,"August 08, 2022",1
+ind_prs11072022.txt,nifty200,IN,LICI,Life Insurance Corporation of India,"August 08, 2022",1
+ind_prs12082015.txt,cnx200,OUT,DELTACORP,Delta Corp Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,EDELWEISS,Edelweiss Financial Services Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,INDHOTEL,Indian Hotels Co. Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,IOB,Indian Overseas Bank,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,MCLEODRUSS,McLeod Russel India Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,MUTHOOTFIN,Muthoot Finance Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,NATIONALUM,National Aluminium Co. Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,TORNTPOWER,Torrent Power Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,OUT,UCOBANK,UCO Bank,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,ADANIPOWER,Adani Power Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,AJANTPHARM,Ajanta Pharmaceuticals Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,NATCOPHARM,NATCO Pharma Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,PIIND,PI Industries Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,RAJESHEXPO,Rajesh Exports Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,SADBHAV,Sadbhav Engineering Ltd,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,SINTEX,Sintex Industries Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,SRF,SRF Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnx200,IN,SPARC,Sun Pharma Advanced Research Co. Ltd.,"September 28, 2015",1
+ind_prs12082016.txt,nifty200,OUT,ALBK,Allahabad Bank,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,BEML,BEML Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,GESHIP,Great Eastern Shipping Co. Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,HINDCOPPER,Hindustan Copper Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,MMTC,MMTC Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,REDINGTON,Redington (India) Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,TTKPRESTIG,TTK Prestige Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,UCOBANK,UCO Bank,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,OUT,VIDEOIND,Videocon Industries Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,ABFRL,Aditya Birla Fashion and Retail Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,ABIRLANUVO,Aditya Birla Nuvo Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,ALKEM,Alkem Laboratories Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,CHOLAFIN,Cholamandalam Invt. and Finance Co. Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,COROMANDEL,Coromandel International Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,IDFCBANK,IDFC Bank Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,INDIGO,InterGlobe Aviation Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,MFSL,Max Financial Services Ltd.,"September 30, 2016",1
+ind_prs12082016.txt,nifty200,IN,PIIND,PI Industries Ltd.,"September 30, 2016",1
+ind_prs13112013.txt,cnx200,OUT,WELCORP,Welspun Corp Limited,"November 18, 2013",2
+ind_prs13112013.txt,cnx200,IN,IBULHSGFIN,Indiabulls Housing Finance Limited,"November 18, 2013",2
+ind_prs14122018.txt,nifty200,OUT,BHARATFIN,Bharat Financial Inclusion Ltd.,"December 28, 2018",1
+ind_prs14122018.txt,nifty200,OUT,CENTURYTEX,Century Textile & Industries Ltd.,"December 28, 2018",1
+ind_prs14122018.txt,nifty200,IN,BBTC,Bombay Burmah Trading Corporation Ltd.,"December 28, 2018",1
+ind_prs14122018.txt,nifty200,IN,VARROC,Varroc Engineering Ltd.,"December 28, 2018",1
+ind_prs15062021.txt,nifty200,OUT,MOTHERSUMI,Motherson Sumi Systems Ltd.,"June 30, 2021",1
+ind_prs15062021.txt,nifty200,IN,GLAND,Gland Pharma Ltd.,"June 30, 2021",1
+ind_prs16012017.txt,nifty200,OUT,MFSL,Max Financial Services Ltd.,"January 23, 2017",1
+ind_prs16012017.txt,nifty200,IN,RBLBANK,RBL Bank Ltd.,"January 23, 2017",1
+ind_prs16022017.txt,nifty200,OUT,GUJFLUORO,Gujarat Fluorochemicals Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,IOB,Indian Overseas Bank,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,INOXWIND,Inox Wind Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,JETAIRWAYS,Jet Airways (India) Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,JUSTDIAL,Justdial Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,PERSISTENT,Persistent Systems Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,PFIZER,Pfizer Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,OUT,TATAELXSI,Tata Elxsi Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,DALMIABHA,Dalmia Bharat Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,EDELWEISS,Edelweiss Financial Services Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,ENDURANCE,Endurance Technologies Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,LALPATHLAB,Dr. Lal Path Labs Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,LTTS,L&T Technology Services Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,MANAPPURAM,Manappuram Finance Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty200,IN,QUESS,Quess Corp Ltd.,"March 31, 2017",1
+ind_prs16032020.txt,nifty200,OUT,YESBANK,Yes Bank Ltd.,"March 19, 2020",1
+ind_prs16032020.txt,nifty200,IN,ADANITRANS,Adani Transmission Ltd.,"March 19, 2020",1
+ind_prs16102017.txt,nifty200,OUT,FRETAIL,Future Retail Ltd.,"October 30, 2017",1
+ind_prs16102017.txt,nifty200,IN,HUDCO,Housing & Urban Development Corporation Ltd.,"October 30, 2017",1
+ind_prs16122019.txt,nifty200,OUT,ALBK,Allahabad Bank,"December 27, 2019",1
+ind_prs16122019.txt,nifty200,OUT,ORIENTBANK,Oriental Bank of Commerce,"December 27, 2019",1
+ind_prs16122019.txt,nifty200,OUT,TATACHEM,Tata Chemicals Ltd.,"December 27, 2019",1
+ind_prs16122019.txt,nifty200,IN,FORTIS,Fortis Healthcare Ltd.,"December 27, 2019",1
+ind_prs16122019.txt,nifty200,IN,VBL,Varun Beverages Ltd.,"December 27, 2019",1
+ind_prs16122019.txt,nifty200,IN,WHIRLPOOL,Whirlpool of India Ltd.,"December 27, 2019",1
+ind_prs17022023_1.txt,nifty200,OUT,CLEAN,Clean Science and Technology Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,EMAMILTD,Emami Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,GSPL,Gujarat State Petronet Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,ISEC,ICICI Securities Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,INDIAMART,Indiamart Intermesh Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,IEX,Indian Energy Exchange Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,LINDEINDIA,Linde India Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,NATIONALUM,National Aluminium Co. Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,OUT,NAM-INDIA,Nippon Life India Asset Management Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,ADANIPOWER,Adani Power Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,APOLLOTYRE,Apollo Tyres Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,CGPOWER,CG Power and Industrial Solutions Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,DEVYANI,Devyani International Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,IRFC,Indian Railway Finance Corporation Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,NHPC,NHPC Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,NMDC,NMDC Ltd.,"March 31, 2023",1
+ind_prs17022023_1.txt,nifty200,IN,PEL,Piramal Enterprises Ltd.,"March 31, 2023",1
+ind_prs17082023.txt,nifty200,OUT,ABBOTINDIA,Abbott India Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,HINDZINC,Hindustan Zinc Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,HONAUT,Honeywell Automation India Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,OFSS,Oracle Financial Services Software Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,TTML,Tata Teleservices (Maharashtra) Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,TRIDENT,Trident Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,OUT,WHIRLPOOL,Whirlpool of India Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,APLAPOLLO,APL Apollo Tubes Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,BDL,Bharat Dynamics Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,FACT,Fertilisers and Chemicals Travancore Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,KPITTECH,KPIT Technologies Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,LODHA,Macrotech Developers Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,MAZDOCK,Mazagoan Dock Shipbuilders Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,RVNL,Rail Vikas Nigam Ltd.,"September 29, 2023",1
+ind_prs17082023.txt,nifty200,IN,TATAMTRDVR,Tata Motors Ltd. DVR,"September 29, 2023",1
+ind_prs17102016.txt,nifty200,OUT,CAIRN,Cairn India Ltd.,"November 15, 2016",2
+ind_prs17102016.txt,nifty200,IN,CROMPTON,Crompton Greaves Consumer Electricals Ltd.,"November 15, 2016",2
+ind_prs18032015_2.txt,cnx200,OUT,CMC,CMC Ltd.,"March 27, 2015",2
+ind_prs18032015_2.txt,cnx200,IN,COX&KINGS,Cox & Kings Ltd.,"March 27, 2015",2
+ind_prs18092015.txt,cnx200,OUT,ABIRLANUVO,Aditya Birla Nuvo Ltd.,"October 19, 2015",1
+ind_prs18092015.txt,cnx200,IN,GDL,Gateway Distriparks Ltd.,"October 19, 2015",1
+ind_prs18112014.txt,cnx200,OUT,RANBAXY,Ranbaxy Laboratories Ltd.,"November 28, 2014",1
+ind_prs18112014.txt,cnx200,IN,VAKRANGEE,Vakrangee Ltd.,"November 28, 2014",1
+ind_prs20022015.txt,cnx200,OUT,GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,INDIANB,Indian Bank,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,JPPOWER,Jaiprakash Power Ventures Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,MPHASIS,MphasiS Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,NIITTECH,NIIT Technologies Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,RAMCOCEM,The Ramco Cements Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,OUT,THERMAX,Thermax Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,BERGEPAINT,Berger Paints India Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,GSKCONS,GlaxoSmithkline Consumer Healthcare Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,GRUH,Gruh Finance Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,JKLAKSHMI,JK Lakshmi Cement Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,NCC,NCC Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,REDINGTON,Redington (India) Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnx200,IN,MCDOWELL-N,United Spirits Ltd.,"March 27, 2015",1
+ind_prs20082014.txt,cnx200,OUT,ADANIPOWER,Adani Power Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,BAJAJFINSV,Bajaj Finserv Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,BERGEPAINT,Berger Paints India Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,BHUSANSTL,Bhushan Steel Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,COROMANDEL,Coromandel International Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,CRISIL,CRISIL Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,CYIENT,Cyient Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,ECLERX,eClerx Services Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,GILLETTE,Gillette India Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,GSKCONS,GlaxoSmithkline Consumer Healthcare Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,GESHIP,Great Eastern Shipping Co. Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,RELIGARE,Religare Enterprises Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,RENUKA,Shree Renuka Sugars Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,SUPREMEIND,Supreme Industries Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,TRENT,Trent Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,MCDOWELL-N,United Spirits Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,VAKRANGEE,Vakrangee Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,OUT,VIJAYABANK,Vijaya Bank,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,APLLTD,Alembic Pharmaceuticals Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,AMTEKAUTO,Amtek Auto Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,CARERATING,CARE Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,CASTROLIND,Castrol India Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,DCBBANK,DCB Bank Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,DELTACORP,Delta Corp Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,DHFL,Dewan Housing Finance Corporation Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,EDELWEISS,Edelweiss Financial Services Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,ENGINERSIN,Engineers India Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,IOC,Indian Oil Corporation Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,KSCL,Kaveri Seed Company Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,MARICO,Marico Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,MUTHOOTFIN,Muthoot Finance Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,NATIONALUM,National Aluminium Co. Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,PRESTIGE,Prestige Estates Projects Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,REPCOHOME,Repco Home Finance Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,SKSMICRO,SKS Microfinance Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,TVSMOTOR,TVS Motor Company Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnx200,IN,WABAG,Va Tech Wabag Ltd.,"September 19, 2014",1
+ind_prs20082020.txt,nifty200,OUT,ADANIPOWER,Adani Power Ltd.*,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,HEXAWARE,Hexaware Technologies Ltd.*,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,IDBI,IDBI Bank Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,JUBILANT,Jubilant Life Sciences Ltd.#,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,MRPL,Mangalore Refinery & Petrochemicals Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,NHPC,NHPC Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,PNBHOUSING,PNB Housing Finance Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,OUT,QUESS,Quess Corp Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,ADANIENT,Adani Enterprises Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,ADANIGREEN,Adani Green Energy Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,APLLTD,Alembic Pharmaceuticals Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,ISEC,ICICI Securities Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,NAVINFLUOR,Navin Fluorine International Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,SANOFI,Sanofi India Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,TATACHEM,Tata Chemicals Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty200,IN,YESBANK,Yes Bank Ltd.,"September 25, 2020",1
+ind_prs21012015.txt,cnx200,OUT,INGVYSYABK,ING Vysya Bank Ltd.,"February 2, 2015",1
+ind_prs21012015.txt,cnx200,IN,BAJAJFINSV,Bajaj Finserv Ltd.,"February 2, 2015",1
+ind_prs21022014.txt,cnx200,OUT,CASTROL,Castrol (India) Ltd.,"February 28, 2014",1
+ind_prs21022014.txt,cnx200,IN,SUPREMEIND,Supreme Industries Ltd.,"February 28, 2014",1
+ind_prs21022018.txt,nifty200,OUT,ADANIENT,Adani Enterprises Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,CRISIL,CRISIL Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,DALMIABHA,Dalmia Bharat Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,LALPATHLAB,Dr. Lal Path Labs Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,GSKCONS,GlaxoSmithkline Consumer Healthcare Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,GPPL,Gujarat Pipavav Port Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,IPCALAB,Ipca Laboratories Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,RCOM,Reliance Communications Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,SYNDIBANK,Syndicate Bank,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,OUT,WELSPUNIND,Welspun India Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,ABCAPITAL,Aditya Birla Capital Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,DBL,Dilip Buildcon Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,FCONSUMER,Future Consumer Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,GICRE,General Insurance Corporation of India,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,GODREJAGRO,Godrej Agrovet Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,GRASIM,Grasim Industries Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,ICICIGI,ICICI Lombard General Insurance Company Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,IBREALEST,Indiabulls Real Estate Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,IBVENTURES,Indiabulls Ventures Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,SBILIFE,SBI Life Insurance Company Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty200,IN,STRTECH,Sterlite Technologies Ltd.,"April 02, 2018",1
+ind_prs21022025.txt,nifty200,OUT,BALKRISIND,Balkrishna Industries Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,DELHIVERY,Delhivery Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,FACT,Fertilisers and Chemicals Travancore Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,IDBI,IDBI Bank Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,IOB,Indian Overseas Bank,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,JSWINFRA,JSW Infrastructure Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,MRPL,Mangalore Refinery & Petrochemicals Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,NLCINDIA,NLC India Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,POONAWALLA,Poonawalla Fincorp Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,SUNDARMFIN,Sundaram Finance Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,OUT,TATACHEM,Tata Chemicals Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,BAJAJHFL,Bajaj Housing Finance Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,GLENMARK,Glenmark Pharmaceuticals Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,HYUNDAI,Hyundai Motor India Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,MOTILALOFS,Motilal Oswal Financial Services Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,NATIONALUM,National Aluminium Co. Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,NTPCGREEN,NTPC Green Energy Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,OLAELEC,Ola Electric Mobility Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,PREMIERENE,Premier Energies Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,SWIGGY,Swiggy Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,VMM,Vishal Mega Mart Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty200,IN,WAAREEENER,Waaree Energies Ltd.,"March 28, 2025",1
+ind_prs22022016_2.txt,nifty200,OUT,ALSTOMT&D,Alstom T&D India Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,AMTEKAUTO,Amtek Auto Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,ANDHRABANK,Andhra Bank,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,BALKRISIND,Balkrishna Industries Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,CARERATING,CARE Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,CUB,City Union Bank Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,COX&KINGS,Cox & Kings Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,DCBBANK,DCB Bank Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,GDL,Gateway Distriparks Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,HDIL,Housing Development and Infrastructure Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,IFCI,IFCI Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,INDIACEM,India Cements Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,IBREALEST,Indiabulls Real Estate Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,JISLJALEQS,Jain Irrigation Systems Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,JPASSOCIAT,Jaiprakash Associates Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,J&KBANK,Jammu & Kashmir Bank Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,JKLAKSHMI,JK Lakshmi Cement Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,KAJARIACER,Kajaria Ceramics Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,KTKBANK,Karnataka Bank Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,KSCL,Kaveri Seed Company Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,KPIT,KPIT Technologies Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,NCC,NCC Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,ORIENTBANK,Oriental Bank of Commerce,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,PIIND,PI Industries Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,PIPAVAVDOC,Pipavav Defence and Offshore Engn. Co. Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,PTC,PTC India Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,RALLIS,Rallis India Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,RAYMOND,Raymond Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,REPCOHOME,Repco Home Finance Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,SADBHAV,Sadbhav Engineering Ltd,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,SINTEX,Sintex Industries Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,SOBHA,Sobha Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,SOUTHBANK,South Indian Bank Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,UNITECH,Unitech Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,OUT,WABAG,Va Tech Wabag Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,ADANIENT,Adani Enterprises Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,ARVIND,Arvind Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,BEML,BEML Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,CENTRALBK,Central Bank of India,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,DISHTV,Dish TV India Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,FORTIS,Fortis Healthcare Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,GLAXO,Glaxosmithkline Pharmaceuticals Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,GESHIP,Great Eastern Shipping Co. Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,GUJFLUORO,Gujarat Fluorochemicals Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,HINDCOPPER,Hindustan Copper Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,HINDZINC,Hindustan Zinc Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,IDFC,IDFC Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,INDIANB,Indian Bank,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,INDHOTEL,Indian Hotels Co. Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,IOB,Indian Overseas Bank,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,INOXWIND,Inox Wind Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,JETAIRWAYS,Jet Airways (India) Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,JUBILANT,Jubilant Life Sciences Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,MMTC,MMTC Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,MPHASIS,MphasiS Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,MUTHOOTFIN,Muthoot Finance Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,NATIONALUM,National Aluminium Co. Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,NBCC,National Buildings Construction Corp. Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,PCJEWELLER,PC Jeweller Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,PFIZER,Pfizer Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,PGHH,Procter & Gamble Hygiene & Health Care Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,SYNGENE,Syngene International Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,TATAELXSI,Tata Elxsi Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,TATAMTRDVR,Tata Motors Ltd. (DVR) *,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,RAMCOCEM,The Ramco Cements Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,THERMAX,Thermax Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,TORNTPOWER,Torrent Power Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,TTKPRESTIG,TTK Prestige Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,UCOBANK,UCO Bank,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,VIDEOIND,Videocon Industries Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty200,IN,WELSPUNIND,Welspun India Ltd.,"April 1, 2016",1
+ind_prs22082025.txt,nifty200,OUT,ABFRL,Aditya Birla Fashion and Retail Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,APOLLOTYRE,Apollo Tyres Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,BANDHANBNK,Bandhan Bank Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,MAHABANK,Bank of Maharashtra,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,ESCORTS,Escorts Kubota Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,ICICIPRULI,ICICI Prudential Life Insurance Company Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,OLAELEC,Ola Electric Mobility Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,PETRONET,Petronet LNG Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,OUT,SJVN,SJVN Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,360ONE,360 ONE WAM Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,BLUESTARCO,Blue Star Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,COROMANDEL,Coromandel International Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,FORTIS,Fortis Healthcare Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,GODFRYPHLP,Godfrey Phillips India Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,POWERINDIA,Hitachi Energy India Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,ITCHOTELS,ITC Hotels Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,KEI,KEI Industries Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty200,IN,ENRIN,Siemens Energy India Ltd.,"September 30, 2025",1
+ind_prs22102021.txt,nifty200,OUT,GMRINFRA,GMR Infrastructure Ltd.,"October 29, 2021",1
+ind_prs22102021.txt,nifty200,IN,SONACOMS,Sona BLW Precision Forgings Ltd.,"October 29, 2021",1
+ind_prs23012015.txt,cnx200,OUT,ARVIND,Arvind Ltd.,"February 23, 2015",2
+ind_prs23012015.txt,cnx200,IN,CRISIL,CRISIL Ltd.,"February 23, 2015",2
+ind_prs23022021.txt,nifty200,OUT,EDELWEISS,Edelweiss Financial Services Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,FRETAIL,Future Retail Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,GICRE,General Insurance Corporation of India,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,HUDCO,Housing & Urban Development Corporation Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,NATIONALUM,National Aluminium Co. Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,OFSS,Oracle Financial Services Software Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,OUT,RAJESHEXPO,Rajesh Exports Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,DEEPAKNTR,Deepak Nitrite Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,DIXON,Dixon Technologies (India) Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,HAL,Hindustan Aeronautics Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,INDIAMART,Indiamart Intermesh Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,LAURUSLABS,Laurus Labs Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,TATAELXSI,Tata Elxsi Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty200,IN,VEDL,Vedanta Ltd.,"March 31, 2021",1
+ind_prs23022026.txt,nifty200,OUT,ACC,ACC Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,BAJAJHFL,Bajaj Housing Finance Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,BHARTIHEXA,Bharti Hexacom Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,IGL,Indraprastha Gas Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,IRB,IRB Infrastructure Developers Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,ITCHOTELS,ITC Hotels Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,LICI,Life Insurance Corporation of India,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,NTPCGREEN,NTPC Green Energy Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,SONACOMS,Sona BLW Precision Forgings Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,TATATECH,Tata Technologies Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,OUT,TORNTPOWER,Torrent Power Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,GROWW,Billionbrains Garage Ventures Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,GVT&D,GE Vernova T&D India Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,ICICIAMC,ICICI Prudential Asset Management Company Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,LAURUSLABS,Laurus Labs Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,LENSKART,Lenskart Solutions Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,LGEINDIA,LG Electronics India Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,MCX,Multi Commodity Exchange of India Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,RADICO,Radico Khaitan Ltd,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,TATACAP,Tata Capital Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,TATAINVEST,Tata Investment Corporation Ltd.,"March 30, 2026",1
+ind_prs23022026.txt,nifty200,IN,TMCV,Tata Motors Ltd.,"March 30, 2026",1
+ind_prs23082024.txt,nifty200,OUT,BERGEPAINT,Berger Paints India Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,DALBHARAT,Dalmia Bharat Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,DEEPAKNTR,Deepak Nitrite Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,LALPATHLAB,Dr. Lal Path Labs Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,FORTIS,Fortis Healthcare Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,GLAND,Gland Pharma Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,GUJGASLTD,Gujarat Gas Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,IPCALAB,Ipca Laboratories Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,LTTS,L&T Technology Services Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,LAURUSLABS,Laurus Labs Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,PEL,Piramal Enterprises Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,SUNTV,Sun TV Network Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,SYNGENE,Syngene International Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,IDEA,Vodafone Idea Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,OUT,ZEEL,Zee Entertainment Enterprises Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,BHARTIHEXA,Bharti Hexacom Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,CENTRALBK,Central Bank of India,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,COCHINSHIP,Cochin Shipyard Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,EXIDEIND,Exide Industries Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,HINDZINC,Hindustan Zinc Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,HUDCO,Housing & Urban Development Corporation Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,IOB,Indian Overseas Bank,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,IREDA,Indian Renewable Energy Development Agency Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,IRB,IRB Infrastructure Developers Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,MRPL,Mangalore Refinery & Petrochemicals Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,MUTHOOTFIN,Muthoot Finance Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,NLCINDIA,NLC India Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,PHOENIXLTD,Phoenix Mills Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,SOLARINDS,Solar Industries India Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty200,IN,SUNDARMFIN,Sundaram Finance Ltd.,"September 30, 2024",1
+ind_prs24022022_1.txt,nifty200,OUT,AJANTPHARM,Ajanta Pharmaceuticals Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,AMARAJABAT,Amara Raja Batteries Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,CASTROLIND,Castrol India Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,CUB,City Union Bank Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,DHANI,Dhani Services Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,ENDURANCE,Endurance Technologies Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,GODREJIND,Godrej Industries Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,HINDCOPPER,Hindustan Copper Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,IRFC,Indian Railway Finance Corporation Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,MGL,Mahanagar Gas Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,NATCOPHARM,NATCO Pharma Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,PFIZER,Pfizer Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,RBLBANK,RBL Bank Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,OUT,SANOFI,Sanofi India Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,ABB,ABB India Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,ABBOTINDIA,Abbott India Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,CLEAN,Clean Science and Technology Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,NYKAA,FSN E-Commerce Ventures Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,IDBI,IDBI Bank Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,IEX,Indian Energy Exchange Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,MAXHEALTH,Max Healthcare Institute Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,METROPOLIS,Metropolis Healthcare Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,PAYTM,One 97 Communications Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,OFSS,Oracle Financial Services Software Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,POLICYBZR,PB Fintech Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,PERSISTENT,Persistent Systems Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,TRIDENT,Trident Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty200,IN,ZOMATO,Zomato Ltd.,"March 31, 2022",1
+ind_prs24052018.txt,nifty200,OUT,ARVIND,Arvind Ltd.,"June 29, 2018",1
+ind_prs24052018.txt,nifty200,OUT,TATACOMM,Tata Communications Ltd.,"June 29, 2018",1
+ind_prs24052018.txt,nifty200,IN,FRETAIL,Future Retail Ltd.,"June 29, 2018",1
+ind_prs24052018.txt,nifty200,IN,QUESS,Quess Corp Ltd.,"June 29, 2018",1
+ind_prs24082015.txt,cnx200,OUT,CROMPGREAV,Crompton Greaves Ltd.,"September 28, 2015",1
+ind_prs24082015.txt,cnx200,OUT,MAX,Max India Ltd.,"September 28, 2015",1
+ind_prs24082015.txt,cnx200,IN,BALKRISIND,Balkrishna Industries Ltd.,"September 28, 2015",1
+ind_prs24082015.txt,cnx200,IN,KAJARIACER,Kajaria Ceramics Ltd.,"September 28, 2015",1
+ind_prs25022019.txt,nifty200,OUT,AVANTIFEED,Avanti Feeds Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,OUT,CENTRALBK,Central Bank of India,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,OUT,PCJEWELLER,PC Jeweller Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,OUT,TV18BRDCST,TV18 Broadcast Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,OUT,VAKRANGEE,Vakrangee Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,IN,BAJAJHLDNG,Bajaj Holdings & Investment Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,IN,GSKCONS,GlaxoSmithkline Consumer Healthcare Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,IN,HDFCAMC,HDFC Asset Management Company Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,IN,LTTS,L&T Technology Services Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty200,IN,PFIZER,Pfizer Ltd.,"March 29, 2019",1
+ind_prs27022014.txt,cnx200,OUT,CENTRALBK,Central Bank of India,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,CHAMBLFERT,Chambal Fertilizers & Chemicals Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,DENABANK,Dena Bank,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,FINANTECH,Financial Technologies (India) Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,GITANJALI,Gitanjali Gems Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,GUJFLUORO,Gujarat Fluorochemicals Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,GMDCLTD,Gujarat Mineral Development Corp. Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,HATHWAY,Hathway Cable & Datacom Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,MMTC,MMTC Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,OPTOCIRCUI,Opto Circuits (I) Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,ORISSAMINE,Orissa Min Development Co. Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,PUNJLLOYD,Punj Lloyd Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,SHRIRAMCIT,Shriram City Union Finance Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,SINTEX,Sintex Industries Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,OUT,VIDEOIND,Videocon Industries Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,AIAENG,AIA Engineering Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,ARVIND,Arvind Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,ECLERX,eClerx Services Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,GILLETTE,Gillette India Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,GPPL,Gujarat Pipavav Port Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,NAUKRI,Info Edge (India) Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,INFOTECENT,Infotech Enterprises Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,JUSTDIAL,Justdial Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,KPIT,KPIT Technologies Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,NIITTECH,NIIT Technologies Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,PERSISTENT,Persistent Systems Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,RELIGARE,Religare Enterprises Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,TORNTPOWER,Torrent Power Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,TRENT,Trent Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnx200,IN,VAKRANGEE,Vakrangee Ltd.,"March 28, 2014",1
+ind_prs27042017.txt,nifty200,OUT,ABIRLANUVO,Aditya Birla Nuvo Ltd.,"May 26, 2017",1
+ind_prs27042017.txt,nifty200,OUT,GRASIM,Grasim Industries Ltd.,"May 26, 2017",1
+ind_prs27042017.txt,nifty200,IN,MGL,Mahanagar Gas Ltd.,"May 26, 2017",1
+ind_prs27042017.txt,nifty200,IN,PNBHOUSING,PNB Housing Finance Ltd.,"May 26, 2017",1
+ind_prs27082013.txt,cnx200,OUT,AMTEKAUTO,Amtek Auto Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,CUB,City Union Bank Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,COREEDUTEC,CORE Education & Technologies Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,DHFL,Dewan Housing Finance Corporation Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,GUJRATGAS,Gujarat Gas Co. Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,GVKPIL,GVK Power & Infrastructures Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,INDIAINFO,India Infoline Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,IVRCLINFRA,IVRCL Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,JINDALSAW,Jindal Saw Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,LITL,Lanco Infratech Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,OUT,TORNTPOWER,Torrent Power Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,BERGEPAINT,Berger Paints India Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,INFRATEL,Bharti Infratel Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,CMC,CMC Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,COROMANDEL,Coromandel International Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,CRISIL,CRISIL Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,MMTC,MMTC Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,OBEROIRLTY,Oberoi Realty Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,PAGEIND,Page Industries Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,THERMAX,Thermax Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,TORNTPHARM,Torrent Pharmaceuticals Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnx200,IN,WIPRO,Wipro Ltd.,"September 27, 2013",1
+ind_prs28022024.txt,nifty200,OUT,AWL,Adani Wilmar Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,BATAINDIA,Bata India Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,COROMANDEL,Coromandel International Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,CROMPTON,Crompton Greaves Consumer Electricals Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,DEVYANI,Devyani International Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,FLUOROCHEM,Gujarat Fluorochemicals Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,MSUMI,Motherson Sumi Wiring India Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,MUTHOOTFIN,Muthoot Finance Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,NAVINFLUOR,Navin Fluorine International Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,PGHH,Procter & Gamble Hygiene & Health Care Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,RAMCOCEM,The Ramco Cements Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,OUT,UBL,United Breweries Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,MAHABANK,Bank of Maharashtra,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,GMRINFRA,GMR Airports Infrastructure Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,IDBI,IDBI Bank Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,IREDA,Indian Renewable Energy Development Agency Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,JIOFIN,Jio Financial Services Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,JSWINFRA,JSW Infrastructure Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,KALYANKJIL,Kalyan Jewellers India Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,OFSS,Oracle Financial Services Software Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,SJVN,SJVN Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,SUPREMEIND,Supreme Industries Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,SUZLON,Suzlon Energy Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty200,IN,TATATECH,Tata Technologies Ltd.,"March 28, 2024",1
+ind_prs28082017.txt,nifty200,OUT,APLLTD,Alembic Pharmaceuticals Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,OUT,LTTS,L&T Technology Services Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,OUT,QUESS,Quess Corp Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,OUT,RELCAPITAL,Reliance Capital Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,OUT,THERMAX,Thermax Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,IN,DMART,Avenue Supermarts Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,IN,BALKRISIND,Balkrishna Industries Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,IN,FRETAIL,Future Retail Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,IN,MRPL,Mangalore Refinery & Petrochemicals Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty200,IN,MFSL,Max Financial Services Ltd.,"September 29, 2017",1
+ind_prs28082018.txt,nifty200,OUT,AIAENG,AIA Engineering Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,EMAMILTD,Emami Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,IDFC,IDFC Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,IBREALEST,Indiabulls Real Estate Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,IRB,IRB Infrastructure Developers Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,KARURVYSYA,Karur Vysya Bank Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,SUZLON,Suzlon Energy Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,OUT,WOCKPHARMA,Wockhardt Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,AVANTIFEED,Avanti Feeds Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,BANDHANBNK,Bandhan Bank Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,ESCORTS,Escorts Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,GRAPHITE,Graphite India Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,HEG,H.E.G. Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,HDFCLIFE,HDFC Standard Life Insurance Company Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,LTI,Larsen & Toubro Infotech Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty200,IN,NIACL,The New India Assurance Company Ltd.,"September 28, 2018",1
+ind_prs28082019.txt,nifty200,OUT,ABB,ABB India Ltd.*,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,DHFL,Dewan Housing Finance Corporation Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,DBL,Dilip Buildcon Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,DISHTV,Dish TV India Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,GSKCONS,GlaxoSmithkline Consumer Healthcare Ltd.*,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,GRUH,Gruh Finance Ltd.*,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,RELCAPITAL,Reliance Capital Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,RELINFRA,Reliance Infrastructure Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,RPOWER,Reliance Power Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,OUT,SPARC,Sun Pharma Advanced Research Company Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,ALBK,Allahabad Bank,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,CESC,CESC Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,CUB,City Union Bank Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,DALBHARAT,Dalmia Bharat Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,EMAMILTD,Emami Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,GODREJPROP,Godrej Properties Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,IPCALAB,Ipca Laboratories Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,NESTLEIND,Nestle India Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,ORIENTBANK,Oriental Bank of Commerce,"September 27, 2019",1
+ind_prs28082019.txt,nifty200,IN,RNAM,Reliance Nippon Life Asset Management Ltd.,"September 27, 2019",1
+ind_prs29042015.txt,cnx200,OUT,ADANIENT,Adani Enterprises Ltd.,"May 29, 2015",1
+ind_prs29042015.txt,cnx200,OUT,IDFC,IDFC Ltd.,"May 29, 2015",1
+ind_prs29042015.txt,cnx200,IN,ALSTOMT&D,Alstom T&D India Ltd.,"May 29, 2015",1
+ind_prs29042015.txt,cnx200,IN,CUB,City Union Bank Ltd.,"May 29, 2015",1
+ind_prs29082017.txt,nifty200,OUT,RELCAPITAL,Reliance Capital Ltd.,"September 05, 2017",2
+ind_prs29082017.txt,nifty200,IN,MFSL,Max Financial Services Ltd.,"September 05, 2017",2
+ind_prs29102013.txt,cnx200,OUT,MARICO,Marico Ltd.,"November 01, 2013",1
+ind_prs29102013.txt,cnx200,IN,GESHIP,Great Eastern Shipping Co. Ltd.,"November 01, 2013",1

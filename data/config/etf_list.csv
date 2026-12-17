@@ -1,0 +1,7 @@
+symbol,name,tax_class,stt_sell_pct,yahoo,note
+NIFTYBEES,Nippon India Nifty 50 BeES,equity,0.001,NIFTYBEES.NS,
+JUNIORBEES,Nippon India Nifty Next 50 BeES,equity,0.001,JUNIORBEES.NS,
+BANKBEES,Nippon India Bank BeES,equity,0.001,BANKBEES.NS,
+MIDCAP(index),Nifty Midcap 50 index + dividends - 0.2% fee,equity,0.001,^NSEMDCP50,index proxy (no long-history midcap ETF)
+MON100,Motilal Oswal Nasdaq 100 ETF,other,0,MON100.NS,international ETF: slab rate if short term
+GOLDBEES,Nippon India Gold BeES,other,0,GOLDBEES.NS,gold ETF: slab rate if short term
