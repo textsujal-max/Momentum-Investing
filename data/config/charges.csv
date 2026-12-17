@@ -1,0 +1,5 @@
+start_date,stt_buy_pct,stt_sell_pct,txn_pct,sebi_per_crore,stamp_buy_pct,dp_per_scrip_sell,gst_pct,note
+2000-01-01,0.1,0.1,0.00325,10,0.015,15.34,15,"Before Jul 2017 service tax ~15% (GST col). Stamp duty varied by state before Jul 2020; 0.015% used. Pre-2024 rows are approximate."
+2017-07-01,0.1,0.1,0.00325,10,0.015,15.34,18,"GST 18% from 1 Jul 2017"
+2024-10-01,0.1,0.1,0.00297,10,0.015,15.34,18,"NSE uniform transaction charge from 1 Oct 2024 (Zerodha bulletin)"
+2025-04-01,0.1,0.1,0.00307,10,0.015,15.34,18,"Zerodha charges page Dec 2026 lists 0.00307%; start date approximate - check"
