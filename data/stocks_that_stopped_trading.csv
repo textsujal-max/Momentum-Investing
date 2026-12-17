@@ -44,7 +44,6 @@ ANSALHSG,2012-09-03,2022-10-12,5.25,EQ,13.75,-0.6181818181818182,2022-10-13,sold
 APCL-RE,2022-12-30,2023-01-13,3.75,BE,9.1,-0.5879120879120878,2023-01-16,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 APLAB,2012-09-05,2015-01-29,31.0,BE,49.8,-0.3775100401606425,2015-01-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 AQUA,2012-09-03,2013-12-09,1.4,EQ,15.9,-0.9119496855345912,2013-12-10,zero (-100%),NSE list: Delisting - Liquidation,False
-ARCOTECH,2014-04-16,2021-08-30,2.2,BZ,3.05,-0.2786885245901638,2021-08-31,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
 ARROWTEX,2012-09-03,2020-02-05,9.0,BE,20.15,-0.5533498759305211,2020-02-06,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 ARSSINFRA,2012-09-03,2025-09-03,54.27,BE,60.33,-0.10044753853804067,2025-09-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 ARVINDF-RE,2020-06-29,2020-07-13,38.15,BE,67.65,-0.4360679970436069,2020-07-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
@@ -518,6 +517,7 @@ PRATIBHA,2012-09-03,2019-06-17,0.95,BZ,3.95,-0.759493670886076,2019-06-18,zero (
 PRAXIS-RE,2021-09-21,2021-09-30,15.0,BE,26.85,-0.44134078212290506,2021-10-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 PRAXIS-RE1,2023-06-06,2023-06-09,0.9,BE,1.6,-0.4375,2023-06-12,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 PRAXIS-RE2,2025-08-07,2025-08-12,0.15,BE,0.39,-0.6153846153846154,2025-08-13,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
+PRAXIS-RE3,2026-11-27,2026-11-30,0.03,BE,0.03,0.0,2026-12-01,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 PRESSMN,2012-09-04,2023-09-21,266.45,BE,266.45,0.0,2023-09-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 PRICOL,2012-09-03,2016-12-02,91.3,EQ,128.8,-0.2911490683229815,2016-12-05,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 PRICOL-RE,2020-12-03,2020-12-11,14.55,BE,18.1,-0.19613259668508287,2020-12-14,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
@@ -681,7 +681,6 @@ SYNDIBANK,2012-09-03,2020-03-19,15.15,EQ,45.2,-0.6648230088495575,2020-03-20,sol
 TAKSHEEL,2012-09-03,2013-09-16,3.85,BE,15.55,-0.752411575562701,2013-09-17,zero (-100%),NSE list: Compulsory Delisting,False
 TALWALKARS,2012-09-03,2021-03-22,1.45,BZ,4.7,-0.6914893617021276,2021-03-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
 TALWGYM,2018-06-29,2021-03-22,1.05,BZ,2.75,-0.6181818181818182,2021-03-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
-TANFACIND,2012-09-03,2014-12-26,14.2,EQ,18.35,-0.22615803814713908,2014-12-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 TANTIACONS,2012-09-03,2023-07-20,17.95,BZ,17.95,0.0,2023-07-21,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
 TARAJEWELS,2012-12-06,2019-09-03,0.5,BZ,6.2,-0.9193548387096774,2019-09-04,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
 TATACOFFEE,2012-09-03,2024-01-12,344.8,EQ,344.8,0.0,2024-01-15,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),True
@@ -763,7 +762,6 @@ VKSPL,2012-09-03,2018-04-02,0.05,BZ,0.1,-0.5,2018-04-03,zero (-100%),NSE list: C
 VLIFE-RE,2021-05-27,2021-06-04,1.05,BE,1.75,-0.4,2021-06-07,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 VLIFE-RE1,2021-11-10,2021-11-18,0.5,BE,1.1,-0.5454545454545454,2021-11-22,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 VTXIND,2012-09-03,2015-01-28,3.55,BE,7.35,-0.5170068027210885,2015-01-29,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
-WARDINMOBI,2026-08-17,2026-11-20,3.13,BZ,6.32,-0.504746835443038,2026-11-23,zero (-100%),"last traded in BZ series (non-compliant, suspended)",False
 WELENTRP,2014-07-11,2015-06-03,469.35,EQ,525.5,-0.10685061845861077,2015-06-04,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 WELGLOB,2012-09-03,2012-12-24,58.1,BE,64.2,-0.0950155763239876,2012-12-26,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
 WILLAMAGOR,2012-09-03,2026-10-29,20.83,EQ,33.9,-0.38554572271386434,2026-10-30,sold at last price,stopped trading from normal series (merger/takeover/delisting offer),False
