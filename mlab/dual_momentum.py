@@ -121,8 +121,11 @@ class DMResult:
 
 
 def backtest(prices: pd.DataFrame, cfg: DMConfig, start: str | None = None,
-             end: str | None = None, capital: float = 200000.0) -> DMResult:
-    """prices: daily values, one column per asset, including the SAFE column (cash_index)."""
+             end: str | None = None, capital: float = 200000.0, chooser=None) -> DMResult:
+    """prices: daily values, one column per asset, including the SAFE column (cash_index).
+    chooser: optional function (prices_so_far, signal_day, cfg) -> (weights, scores). Default is
+    Dual Momentum's `choose`; mlab/aaa.py passes Adaptive Asset Allocation's instead."""
+    chooser = chooser or choose
     prices = prices.sort_index().ffill()
     idx = prices.index
     cols = list(prices.columns)
@@ -165,7 +168,7 @@ def backtest(prices: pd.DataFrame, cfg: DMConfig, start: str | None = None,
             hold *= (1 + rets[d])
         if d in exec_at:
             t = exec_at[d]
-            target, sc = choose(prices.iloc[:d], t, cfg)   # only data up to the signal day
+            target, sc = chooser(prices.iloc[:d], t, cfg)   # only data up to the signal day
             traded = 0.0
             if target != current:
                 total = hold.sum() + cash

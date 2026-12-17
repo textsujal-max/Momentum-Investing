@@ -1,0 +1,326 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.ma { --gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.ma h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
+.ma h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.ma h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+.ma p { margin: 0 0 var(--cds-gap-sm); line-height: 1.5; }
+.ma .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ma .lead { font-size: var(--cds-font-size-body); max-width: 70em; }
+.ma section { margin: var(--cds-gap-xl) 0 0; scroll-margin-top: 12px; }
+.ma .card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+.ma .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: var(--gap); }
+.ma .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: var(--gap); }
+.ma .chart { position: relative; width: 100%; min-height: 260px; }
+.ma .chart.tall { min-height: 360px; }
+.ma .chart.short { min-height: 180px; }
+.ma .chart svg { display: block; width: 100%; overflow: visible; }
+.ma .chart text { fill: var(--cds-text-secondary); font-size: 11px; font-family: var(--font-anthropic-sans); }
+.ma .chart .axis path, .ma .chart .axis line { stroke: var(--cds-chart-axis); }
+.ma .chart .gridline line { stroke: var(--cds-chart-grid); }
+.ma .chart .gridline path { display: none; }
+.ma .tip { position: absolute; pointer-events: none; z-index: 5; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: 12px; line-height: 1.45; white-space: nowrap; color: var(--color-fg); }
+.ma .tip .t { color: var(--cds-text-secondary); margin-bottom: 2px; }
+.ma .tip .sw { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 5px; }
+.ma .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: var(--cds-gap-sm) 0; }
+.ma .chip { border: 1px solid var(--color-border-line); background: transparent; color: var(--color-fg-muted); border-radius: 999px; padding: 4px 10px; font: inherit; font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.ma .chip .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--color-border-line); }
+.ma .chip.on { color: var(--color-fg); border-color: var(--color-fg-muted); }
+.ma .chipgroup { font-size: 11px; color: var(--color-fg-muted); align-self: center; margin-right: 2px; text-transform: uppercase; letter-spacing: .04em; }
+.ma .nav { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; margin: var(--cds-gap-sm) 0 0; }
+.ma .nav a { color: var(--color-fg-muted); text-decoration: none; }
+.ma .nav a:hover { color: var(--color-fg); }
+.ma .tablewrap { overflow-x: auto; }
+.ma table { border-collapse: collapse; width: 100%; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.ma th, .ma td { padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); text-align: right; white-space: nowrap; }
+.ma th:first-child, .ma td:first-child { text-align: left; position: sticky; left: 0; background: var(--color-panel); }
+.ma th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); cursor: default; vertical-align: bottom; }
+.ma th.sortable { cursor: pointer; }
+.ma td.heat { color: #111; }
+.ma .good { color: var(--color-ok); }
+.ma .bad { color: var(--color-bad); }
+.ma .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--color-border-line); color: var(--color-fg-muted); }
+.ma .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-sm); }
+.ma .kpi .v { font-family: var(--font-anthropic-serif); font-size: 26px; font-variant-numeric: tabular-nums; }
+.ma .kpi .l { font-size: 12px; color: var(--color-fg-muted); }
+.ma .controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; margin-bottom: var(--cds-gap-sm); font-size: 13px; }
+.ma .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--color-fg-muted); margin-bottom: 6px; }
+.ma .legend span.sw { display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; }
+.ma details { margin-top: var(--cds-gap-xl); }
+.ma details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+.ma dl { display: grid; grid-template-columns: minmax(120px, 220px) 1fr; gap: 6px 16px; font-size: 13px; }
+.ma dt { font-weight: var(--cds-font-weight-medium); }
+.ma dd { margin: 0; color: var(--color-fg-muted); }
+.ma ul.rules { margin: 0; padding-left: 1.1em; font-size: 13px; line-height: 1.5; }
+.ma .regimecards .card h3 .tag { margin-left: 6px; }
+@media print { .ma .chips, .ma .nav, .ma .controls select { display: none; } .ma section { break-before: page; } }
+</style>
+
+<div class="ma" id="top">
+  <h1 id="title">Which strategy earns more for a little more risk? Seven Indian strategies vs the Nifty, 2014 to 2026</h1>
+  <p class="lead" id="takeaway">
+    Starting with ₹2 lakh in January 2014, <b data-draw="lead-best-name">—</b> grew fastest at
+    <b data-draw="lead-best-cagr" data-source="metrics" data-field="CAGR">—</b> a year after trading costs, against
+    <b data-source="metrics" data-field="CAGR" data-where="key=N500" data-draw="lead-bm-cagr">—</b> for the Nifty 500 TRI.
+    The best return per unit of risk came from <b data-draw="lead-sharpe-name">—</b>
+    (Sharpe <b data-draw="lead-sharpe" data-source="metrics" data-field="Sharpe">—</b>, worst fall
+    <b data-draw="lead-sharpe-dd" data-source="metrics" data-field="MaxDD">—</b> vs
+    <b data-source="metrics" data-field="MaxDD" data-where="key=N500" data-draw="lead-bm-dd">—</b> for the index).
+  </p>
+  <p class="muted">Backtest only, not advice. Stock strategies use the Nifty 500 as it really was on each date, including companies that later went bust or delisted. All numbers are after trading costs and before your income tax unless a column says after tax. ETF strategies use real NSE ETFs. Benchmarks are price indices plus an assumed dividend yield (approximate TRI).</p>
+
+  <div class="chips" id="picker" aria-label="Choose what to compare">
+    <span class="chipgroup">Strategies</span>
+    <button class="chip" data-k="A"><span class="dot"></span>A. Stock momentum</button>
+    <button class="chip" data-k="B"><span class="dot"></span>B. Momentum + trend filter</button>
+    <button class="chip" data-k="C"><span class="dot"></span>C. Momentum + low vol</button>
+    <button class="chip" data-k="D"><span class="dot"></span>D. ETF dual momentum</button>
+    <button class="chip" data-k="E"><span class="dot"></span>E. Adaptive asset allocation</button>
+    <button class="chip" data-k="F"><span class="dot"></span>F. Factor rotation</button>
+    <button class="chip" data-k="G"><span class="dot"></span>G. Core-satellite B+E</button>
+    <span class="chipgroup">Benchmarks</span>
+    <button class="chip" data-k="N500"><span class="dot"></span>Nifty 500 TRI</button>
+    <button class="chip" data-k="N50"><span class="dot"></span>Nifty 50 TRI</button>
+    <span class="chipgroup">Building blocks</span>
+    <button class="chip" data-k="MOM30"><span class="dot"></span>Momentum 30</button>
+    <button class="chip" data-k="LV30"><span class="dot"></span>Low-vol 30</button>
+    <button class="chip" data-k="EW500"><span class="dot"></span>Equal-weight N500</button>
+    <button class="chip" data-k="GOLD"><span class="dot"></span>GOLDBEES</button>
+    <button class="chip" data-k="MON100"><span class="dot"></span>MON100</button>
+  </div>
+  <nav class="nav" aria-label="Sections">
+    <a href="#s-scorecard">Scorecard</a><a href="#s-growth">Growth and falls</a><a href="#s-rolling">Rolling returns</a>
+    <a href="#s-h2h">Head to head</a><a href="#s-regimes">Bull, bear, sideways</a><a href="#s-corr">Diversification</a>
+    <a href="#s-holdings">What it holds</a><a href="#s-robust">Robustness</a><a href="#s-rules">Strategy rules</a>
+  </nav>
+
+  <section id="s-scorecard">
+    <h2>Scorecard: return against risk</h2>
+    <p class="muted">Higher and further left is better. Bubble size is the worst fall from a peak. Pick what to show with the buttons above.</p>
+    <div class="card" id="rr-card" data-embeddable>
+      <h3>Yearly return vs volatility, 2014 to 2026</h3>
+      <div class="chart tall" data-draw="rr" data-source="metrics" role="img" aria-label="Bubble chart of yearly return against volatility for each strategy"></div>
+    </div>
+    <div class="card" id="metrics-card" style="margin-top: var(--gap)" data-embeddable>
+      <h3>All the numbers</h3>
+      <p class="muted">Click a column to sort. Hover a heading for what it means.</p>
+      <div class="tablewrap">
+        <table id="metrics-table" data-source="metrics" data-row-key="key">
+          <thead><tr>
+            <th data-field="name" data-sort="name" class="sortable">Strategy</th>
+            <th data-field="CAGR" data-sort="CAGR" class="sortable" title="Compound yearly growth after costs, before your tax">CAGR</th>
+            <th data-field="AfterTaxCAGR" data-sort="AfterTaxCAGR" class="sortable" title="CAGR after STCG 20% / LTCG 12.5% paid each year">After tax</th>
+            <th data-field="Volatility" data-sort="Volatility" class="sortable" title="How much monthly returns swing, as a yearly figure">Volatility</th>
+            <th data-field="Sharpe" data-sort="Sharpe" class="sortable" title="Return above the liquid-fund rate per unit of volatility">Sharpe</th>
+            <th data-field="Sortino" data-sort="Sortino" class="sortable" title="Like Sharpe but only counts downside swings">Sortino</th>
+            <th data-field="Calmar" data-sort="Calmar" class="sortable" title="CAGR divided by the worst fall">Calmar</th>
+            <th data-field="MaxDD" data-sort="MaxDD" class="sortable" title="Worst fall from a previous peak">Max fall</th>
+            <th data-field="LongestUnderwaterDays" data-sort="LongestUnderwaterDays" class="sortable" title="Longest time (calendar days) below a previous peak">Days under water</th>
+            <th data-field="Roll3Avg" data-sort="Roll3Avg" class="sortable" title="Average of every 3-year CAGR window">3Y rolling avg</th>
+            <th data-field="Roll3Min" data-sort="Roll3Min" class="sortable" title="Worst 3-year CAGR window">Worst 3Y</th>
+            <th data-field="Pct3yBeatBM" data-sort="Pct3yBeatBM" class="sortable" title="Share of 3-year windows that beat the Nifty 500 TRI">3Y beats index</th>
+            <th data-field="Beta" data-sort="Beta" class="sortable" title="How much it moves when the Nifty 500 moves 1%">Beta</th>
+            <th data-field="Alpha" data-sort="Alpha" class="sortable" title="Yearly return not explained by beta (Jensen's alpha)">Alpha</th>
+            <th data-field="UpCapture" data-sort="UpCapture" class="sortable" title="Share of the index's gain captured in up months">Up capture</th>
+            <th data-field="DownCapture" data-sort="DownCapture" class="sortable" title="Share of the index's loss suffered in down months (lower is better)">Down capture</th>
+            <th data-field="VaR95" data-sort="VaR95" class="sortable" title="One trading day in twenty is worse than this">Daily VaR 95%</th>
+            <th data-field="TstatVsBM" data-sort="TstatVsBM" class="sortable" title="Newey-West t-statistic of the monthly gap to the Nifty 500 TRI; above 2 means unlikely to be luck">t-stat vs index</th>
+          </tr></thead>
+          <tbody data-draw="metrics-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-growth">
+    <h2>Growth of ₹2 lakh and every fall along the way</h2>
+    <div class="card" id="nav-card" data-embeddable>
+      <h3>Value of ₹2 lakh (log scale)</h3>
+      <div class="legend" data-draw="nav-legend"></div>
+      <div class="chart tall" data-draw="nav" data-source="nav" role="img" aria-label="Line chart of portfolio value over time on a log scale"></div>
+    </div>
+    <div class="card" id="dd-card" style="margin-top: var(--gap)" data-embeddable>
+      <h3>Drawdown: how far below its last peak</h3>
+      <div class="chart" data-draw="dd" data-source="drawdown" role="img" aria-label="Underwater chart of falls from previous peaks"></div>
+    </div>
+    <div class="card" id="vol-card" style="margin-top: var(--gap)" data-embeddable>
+      <h3>1-year rolling volatility</h3>
+      <div class="chart short" data-draw="vol" data-source="vol1y" role="img" aria-label="Line chart of one-year rolling volatility"></div>
+    </div>
+  </section>
+
+  <section id="s-rolling">
+    <h2>Rolling returns: what an investor who started any month actually got</h2>
+    <p class="muted">Each box spans the middle half of all 3, 5 and 7-year CAGR windows; whiskers show the best and worst; the line is the median.</p>
+    <div class="grid2">
+      <div class="card" id="box-card" data-embeddable>
+        <h3>Distribution of rolling CAGR</h3>
+        <div class="chart tall" data-draw="box" data-source="rolling_dist" role="img" aria-label="Box plots of 3, 5 and 7 year rolling CAGR"></div>
+      </div>
+      <div class="card" id="roll3-card" data-embeddable>
+        <h3>3-year rolling CAGR over time</h3>
+        <div class="chart tall" data-draw="roll3" data-source="rolling3y" role="img" aria-label="Line chart of 3 year rolling CAGR"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-h2h">
+    <h2>Head to head</h2>
+    <div class="controls">
+      <label>Compare <select class="dash-select" id="h2h-a" aria-label="First series">
+        <option value="A">A. Stock momentum</option><option value="B">B. Momentum + trend filter</option><option value="C">C. Momentum + low vol</option>
+        <option value="D">D. ETF dual momentum</option><option value="E">E. Adaptive asset allocation</option><option value="F">F. Factor rotation</option>
+        <option value="G" selected>G. Core-satellite B+E</option><option value="N500">Nifty 500 TRI</option><option value="N50">Nifty 50 TRI</option>
+        <option value="MOM30">Momentum 30</option><option value="LV30">Low-vol 30</option><option value="EW500">Equal-weight N500</option><option value="GOLD">GOLDBEES</option><option value="MON100">MON100</option>
+      </select></label>
+      <label>with <select class="dash-select" id="h2h-b" aria-label="Second series">
+        <option value="A">A. Stock momentum</option><option value="B">B. Momentum + trend filter</option><option value="C">C. Momentum + low vol</option>
+        <option value="D">D. ETF dual momentum</option><option value="E">E. Adaptive asset allocation</option><option value="F">F. Factor rotation</option>
+        <option value="G">G. Core-satellite B+E</option><option value="N500" selected>Nifty 500 TRI</option><option value="N50">Nifty 50 TRI</option>
+        <option value="MOM30">Momentum 30</option><option value="LV30">Low-vol 30</option><option value="EW500">Equal-weight N500</option><option value="GOLD">GOLDBEES</option><option value="MON100">MON100</option>
+      </select></label>
+    </div>
+    <div class="grid2">
+      <div class="card" id="h2h-metrics-card">
+        <h3>Side by side</h3>
+        <div class="tablewrap"><table id="h2h-table"><thead><tr><th>Measure</th><th data-draw="h2h-a-name">—</th><th data-draw="h2h-b-name">—</th></tr></thead><tbody data-draw="h2h-body"></tbody></table></div>
+      </div>
+      <div class="card" id="h2h-years-card">
+        <h3>Calendar-year returns</h3>
+        <div class="chart tall" data-draw="h2h-years" data-source="yearly" role="img" aria-label="Paired bars of yearly returns"></div>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top: var(--gap)">
+      <div class="card" id="h2h-heat-a-card">
+        <h3>Monthly returns: <span data-draw="h2h-a-name2">—</span></h3>
+        <div class="chart" data-draw="heat-a" data-source="monthly" role="img" aria-label="Heatmap of monthly returns"></div>
+      </div>
+      <div class="card" id="h2h-heat-b-card">
+        <h3>Monthly returns: <span data-draw="h2h-b-name2">—</span></h3>
+        <div class="chart" data-draw="heat-b" data-source="monthly" role="img" aria-label="Heatmap of monthly returns"></div>
+      </div>
+    </div>
+    <div class="card" id="h2h-hist-card" style="margin-top: var(--gap)">
+      <h3>How monthly returns are spread</h3>
+      <div class="chart short" data-draw="h2h-hist" data-source="monthly" role="img" aria-label="Overlaid histograms of monthly returns"></div>
+    </div>
+  </section>
+
+  <section id="s-regimes">
+    <h2>Bull, bear and sideways markets</h2>
+    <p class="lead">Two views. First, real market episodes: what each strategy returned from the start to the end of each rally or fall. Second, the trend signal an investor could see at each month-start (Nifty 500 above or below its rising or falling 200-day average) and what came next.</p>
+    <div class="card" id="episodes-card" data-embeddable>
+      <h3>Return over each market episode</h3>
+      <div class="tablewrap"><table id="episodes-table"><thead data-draw="ep-head"></thead><tbody data-draw="ep-body"></tbody></table></div>
+    </div>
+    <div class="card" id="regime-card" style="margin-top: var(--gap)" data-embeddable>
+      <h3>Yearly return in the month after each trend signal</h3>
+      <p class="muted">"Bear" months often came right before a rebound, so a slow trend filter gives up part of the recovery. That is the price of its smaller falls.</p>
+      <div class="tablewrap"><table id="regime-table"><thead data-draw="rg-head"></thead><tbody data-draw="rg-body"></tbody></table></div>
+    </div>
+    <div class="grid3 regimecards" style="margin-top: var(--gap)">
+      <div class="card" id="bull-card"><h3>Bull market <span class="tag">index above a rising 200-day average</span></h3>
+        <ul class="rules">
+          <li>Stock momentum (A, B, C) stays fully invested in the 15 to 30 strongest stocks and swaps a few each month.</li>
+          <li>Dual momentum (D) holds the two strongest of Nifty, Nasdaq and gold over 12 months.</li>
+          <li>AAA (E) and factor rotation (F) hold the strongest assets of the last 6 months, more money in the calmer ones.</li>
+          <li>Expect: momentum leads, allocation strategies lag slightly because part of the money sits in calmer assets.</li>
+        </ul></div>
+      <div class="card" id="sideways-card"><h3>Sideways market <span class="tag">no clear trend</span></h3>
+        <ul class="rules">
+          <li>Leaders change often, so stock momentum trades more and pays more costs.</li>
+          <li>Allocation strategies may switch between equity, gold and US stocks.</li>
+          <li>Expect: the worst stretch for momentum (2015, 2018, 2022, 2025). The buffer rule (keep a stock while it ranks in the top 30) cuts needless trades.</li>
+        </ul></div>
+      <div class="card" id="bear-card"><h3>Bear market <span class="tag">index below a falling 200-day average</span></h3>
+        <ul class="rules">
+          <li>Trigger B: Nifty 50 closes a month below its 200-day average, so the strategy sells down to half invested and parks the rest in a liquid fund.</li>
+          <li>Trigger D, E, F: an asset that did not beat the liquid fund over its lookback loses its slot to the liquid fund, so a broad fall moves money to cash and gold automatically.</li>
+          <li>Back in: the same tests turn positive at a later month-end; there is no discretion.</li>
+          <li>Expect: smaller falls, but a late return when the market snaps back (COVID 2020).</li>
+        </ul></div>
+    </div>
+  </section>
+
+  <section id="s-corr">
+    <h2>Diversification: which strategies move together</h2>
+    <p class="muted">Correlation of monthly returns. Near 1 means they rise and fall together; near 0 or below means mixing them lowers the swings.</p>
+    <div class="card" id="corr-card" data-embeddable>
+      <div class="chart tall" data-draw="corr" data-source="correlation" role="img" aria-label="Correlation matrix heatmap"></div>
+    </div>
+  </section>
+
+  <section id="s-holdings">
+    <h2>What the allocation strategies held</h2>
+    <div class="controls"><label>Strategy <select class="dash-select" id="tl-pick" aria-label="Allocation strategy">
+      <option value="E" selected>E. Adaptive asset allocation</option><option value="D">D. ETF dual momentum</option><option value="F">F. Factor rotation</option>
+    </select></label></div>
+    <div class="card" id="timeline-card" data-embeddable>
+      <h3>Holding timeline</h3>
+      <div class="chart" data-draw="timeline" data-source="timeline" role="img" aria-label="Timeline of which assets were held when"></div>
+    </div>
+    <div class="grid2" style="margin-top: var(--gap)">
+      <div class="card" id="holdsum-card">
+        <h3>Time spent in each asset</h3>
+        <div class="tablewrap"><table id="holdsum-table"><thead><tr><th>Asset</th><th>Times bought</th><th>Days held</th><th>Share of period</th></tr></thead><tbody data-draw="holdsum"></tbody></table></div>
+      </div>
+      <div class="card" id="signal-card">
+        <h3>Latest signal (<span data-draw="sig-date">—</span>)</h3>
+        <p class="muted">Momentum score of each asset at the last month-end. Held assets are the ones the rules pick for this month.</p>
+        <div class="tablewrap"><table id="signal-table" data-source="signals"><thead><tr><th>Asset</th><th>Momentum score</th><th>Held now</th></tr></thead><tbody data-draw="signals"></tbody></table></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s-robust">
+    <h2>Robustness: does it still work if you change the settings or the years?</h2>
+    <div class="grid2">
+      <div class="card" id="grid-card" data-embeddable>
+        <h3>Stock momentum with other settings</h3>
+        <p class="muted">CAGR (worst fall) for each number of stocks, rebalance frequency and trend rule. A strategy you can trust stays good across the whole table, not in one cell.</p>
+        <div class="tablewrap"><table id="grid-table" data-source="sensitivity"><thead><tr><th>Stocks</th><th>Monthly</th><th>Monthly + half cash</th><th>Quarterly</th><th>Quarterly + half cash</th></tr></thead><tbody data-draw="grid"></tbody></table></div>
+      </div>
+      <div class="card" id="split-card" data-embeddable>
+        <h3>First half vs second half</h3>
+        <p class="muted">CAGR in 2014 to 2019 and 2020 to 2026. A big gap means the result leans on one era.</p>
+        <div class="chart" data-draw="split" data-source="metrics" role="img" aria-label="Dot plot of CAGR in two periods"></div>
+      </div>
+    </div>
+    <div class="card" id="tax-card" style="margin-top: var(--gap)" data-embeddable>
+      <h3>What tax and trading take away</h3>
+      <p class="muted">Before vs after Indian capital-gains tax (STCG 20%, LTCG 12.5% above ₹1.25 lakh, paid every year). Frequent trading turns gains into short-term gains.</p>
+      <div class="chart short" data-draw="tax" data-source="metrics" role="img" aria-label="Bars of CAGR before and after tax"></div>
+    </div>
+  </section>
+
+  <section id="s-rules">
+    <h2>The strategies in plain words</h2>
+    <div class="grid3">
+      <div class="card"><h3>A. Stock momentum</h3><ul class="rules"><li>Universe: Nifty 500 as it was that month.</li><li>Score: average rank of 12-month and 6-month return (skipping the last month), each divided by 1-year volatility.</li><li>Hold the top 15, equal weight; keep a stock while it ranks in the top 30.</li><li>Monthly, trade the next day.</li></ul></div>
+      <div class="card"><h3>B. Momentum + trend filter</h3><ul class="rules"><li>Same as A.</li><li>When the Nifty 50 is below its 200-day average at month-end, hold only half; the rest earns the liquid-fund rate.</li></ul></div>
+      <div class="card"><h3>C. Momentum + low volatility</h3><ul class="rules"><li>Same universe; score = average of the momentum rank and the low-volatility rank.</li><li>30 stocks, equal weight, monthly.</li></ul></div>
+      <div class="card"><h3>D. ETF dual momentum</h3><ul class="rules"><li>NIFTYBEES, MON100 (Nasdaq 100), GOLDBEES.</li><li>Hold the best 2 on 12-month return; each must beat the liquid fund or its half goes to the liquid fund.</li><li>Monthly.</li></ul></div>
+      <div class="card"><h3>E. Adaptive asset allocation</h3><ul class="rules"><li>NIFTYBEES, JUNIORBEES, Midcap 50, BANKBEES, MON100, GOLDBEES.</li><li>Best 3 on 6-month return that beat the liquid fund.</li><li>Weights by 1 ÷ 60-day volatility (calmer asset, more money). Monthly.</li></ul></div>
+      <div class="card"><h3>F. Factor rotation</h3><ul class="rules"><li>Building blocks: Momentum 30, Low-vol 30, Equal-weight Nifty 500 (each built from the point-in-time Nifty 500), MON100, GOLDBEES.</li><li>Best 2 on 6 months that beat cash, inverse-volatility weights. Monthly.</li></ul></div>
+      <div class="card"><h3>G. Core-satellite</h3><ul class="rules"><li>50% in B and 50% in E, reset to 50/50 every month.</li><li>Mixes a return engine with a diversifier.</li></ul></div>
+    </div>
+  </section>
+
+  <details id="method">
+    <summary>Method, costs and limits</summary>
+    <dl>
+      <dt>Period</dt><dd>1 January 2014 to 16 December 2026, ₹2 lakh start. Signals use month-end closing prices only; trades happen at the next day's close.</dd>
+      <dt>Survivorship</dt><dd>Stock strategies use NSE's daily price files (bhavcopy) and the Nifty 500 rebuilt for every month from NSE's index-change notices. 130 former members that stopped trading are kept: mergers sold at the last price, suspensions and bankruptcies written to zero.</dd>
+      <dt>Costs</dt><dd>Stocks: Zerodha delivery charges, STT, stamp duty, exchange fees and 0.15% slippage each side. ETFs: 0.10% each side. Factor rotation: 0.25% each side on top of the building blocks' own costs.</dd>
+      <dt>Tax</dt><dd>Main numbers are before your income tax, as funds report. The After tax column pays STCG 20% and LTCG 12.5% (above ₹1.25 lakh) each year.</dd>
+      <dt>Benchmarks</dt><dd>Nifty 50 and Nifty 500 price index from Yahoo Finance plus 1.3% a year dividends (approximate TRI). The real NIFTYBEES ETF returned 12.6% a year over the same period.</dd>
+      <dt>Known gaps</dt><dd>No dividends on individual stocks (worth about 1 point a year). ASM/GSM surveillance lists and pledge data have no history, so they are not applied. Midcap ETF before 2019 is the Nifty Midcap 50 index minus a 0.2% fee. Liquid fund = yearly 91-day T-bill yield minus 0.2%.</dd>
+      <dt>Statistics</dt><dd>Sharpe and Sortino use monthly returns over the liquid-fund rate. The t-stat uses Newey-West errors on non-overlapping monthly returns, so it is not inflated the way overlapping rolling windows would make it.</dd>
+    </dl>
+  </details>
+</div>
+
+<script src="core.js"></script>
+<script src="charts.js"></script>
+<script src="tables.js"></script>
