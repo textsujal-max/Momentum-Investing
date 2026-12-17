@@ -103,9 +103,10 @@ def inr(x: float, decimals: int = 0) -> str:
 
 
 def lakh(x: float) -> str:
+    """Short Indian amount for cards: 2172000 -> ₹21.7 L; 1.2 crore -> ₹1.20 Cr."""
     if abs(x) >= 1e7:
-        return f"₹{x / 1e7:.2f} crore"
-    return f"₹{x / 1e5:.2f} lakh"
+        return f"₹{x / 1e7:.2f} Cr"
+    return f"₹{x / 1e5:.1f} L"
 
 
 def pct(x, d: int = 1, sign: bool = False) -> str:
@@ -308,7 +309,7 @@ def growth_chart(lines: dict, labels: pd.Series | None = None, log: bool = True,
                                                + name + "</extra>"))
     if labels is not None:
         fig.update_layout(shapes=regime_shapes(labels))
-    fig.update_yaxes(type="log" if log else "linear", tickprefix="₹")
+    fig.update_yaxes(type="log" if log else "linear", tickprefix="₹", tickformat=",.0f")
     fig.update_layout(height=height, margin=dict(l=10, r=10, t=30, b=10), legend=dict(orientation="h", y=1.08),
                       hovermode="x unified")
     return fig

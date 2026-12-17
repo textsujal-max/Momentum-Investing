@@ -42,7 +42,7 @@ with right:
         return fmt(m[key] - base[key]) + " vs default"
 
     c = st.columns(5)
-    c[0].metric("Final value", ui.lakh(m["final"]), delta(("final"), lambda x: ui.lakh(x)), help="After costs and tax.")
+    c[0].metric("Final value (L = lakh)", ui.lakh(m["final"]), delta(("final"), lambda x: ui.lakh(x)), help="After costs and tax.")
     c[1].metric("Yearly return after tax (CAGR)", ui.pct(m["cagr_tax"]), delta("cagr_tax", lambda x: ui.pct(x, sign=True)),
                 help="Compound annual growth of what you keep, after Zerodha charges and capital-gains tax.")
     c[2].metric("Worst fall (drawdown)", ui.pct(m["max_dd"]), delta("max_dd", lambda x: ui.pct(x, sign=True)),
