@@ -5,6 +5,8 @@ Everything here is read-only and safe to cache for the life of the server.
 """
 from __future__ import annotations
 
+import json
+
 from dataclasses import dataclass, field
 from functools import cached_property
 from pathlib import Path
@@ -46,6 +48,8 @@ class MarketData:
     cash_rates: dict             # year -> 91-day T-bill %
     version: str = "unknown"
     industry: dict = field(default_factory=dict)
+    universes: pd.DataFrame | None = None   # date, symbol, index_name: other stock lists (Nifty 50, 100 ...)
+    universe_from: dict = field(default_factory=dict)  # index_name -> first month the list is trusted
 
     # ----------------------------------------------------------- loading
     @classmethod
@@ -73,11 +77,15 @@ class MarketData:
         if f.exists():
             t = pd.read_csv(f)
             ind = dict(zip(t.symbol, t.industry))
+        uni, ufrom = None, {}
+        if (folder / "universe_members.parquet").exists():
+            uni = pd.read_parquet(folder / "universe_members.parquet")
+            ufrom = json.loads((folder / "universe_from.json").read_text())
         for df in (adj, close, opn, val, ser, etf, idx):
             df.index = pd.DatetimeIndex(df.index).as_unit("ns")
         return cls(adj=adj, close=close, open=opn, value=val, series=ser, members=mem, stops=stops, etf=etf,
                    etf_info=info, index=idx, cash_rates=dict(zip(cr.year, cr.tbill_91d_pct)),
-                   version=data_version(folder), industry=ind)
+                   version=data_version(folder), industry=ind, universes=uni, universe_from=ufrom)
 
     # ----------------------------------------------------------- derived (computed once per data version)
     @property
@@ -153,14 +161,27 @@ class MarketData:
     def pos(self) -> dict:
         return {d: i for i, d in enumerate(self.dates)}
 
-    @cached_property
-    def _member_snaps(self):
-        snaps = {pd.Timestamp(d): frozenset(g.symbol) for d, g in self.members.groupby("date")}
-        return snaps, pd.DatetimeIndex(sorted(snaps))
+    def _snaps(self, universe: str = "NIFTY500"):
+        """Month-end member snapshots of one stock list, built once and kept."""
+        cache = self.__dict__.setdefault("_snap_cache", {})
+        if universe not in cache:
+            if universe == "NIFTY500":
+                tab = self.members
+            elif self.universes is not None and universe in set(self.universes.index_name):
+                tab = self.universes[self.universes.index_name == universe]
+            else:
+                raise KeyError(f"Stock list {universe} is not in this data snapshot")
+            snaps = {pd.Timestamp(d): frozenset(g.symbol) for d, g in tab.groupby("date")}
+            cache[universe] = (snaps, pd.DatetimeIndex(sorted(snaps)))
+        return cache[universe]
 
-    def members_on(self, t) -> frozenset:
-        """Index members in force on t (the latest snapshot dated on or before t)."""
-        snaps, ds = self._member_snaps
+    @property
+    def _member_snaps(self):
+        return self._snaps("NIFTY500")
+
+    def members_on(self, t, universe: str = "NIFTY500") -> frozenset:
+        """Members of a stock list in force on t (the latest snapshot dated on or before t)."""
+        snaps, ds = self._snaps(universe)
         k = ds.searchsorted(pd.Timestamp(t), side="right") - 1
         return snaps[ds[max(k, 0)]]
 

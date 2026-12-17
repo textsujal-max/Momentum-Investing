@@ -34,7 +34,7 @@ def signal_days(dates: pd.DatetimeIndex, freq: str = "monthly", anchor: str = "f
 def eligible(md: MarketData, i: int, cfg: RunConfig) -> np.ndarray:
     """Column numbers of stocks that may be bought on signal row i (filters BEFORE ranking)."""
     t = md.dates[i]
-    mem = md.members_on(t)
+    mem = md.members_on(t, "NIFTY500" if cfg.legacy else cfg.universe)
     cols = np.array(sorted(md.col[s] for s in mem if s in md.col), dtype=int)
     if len(cols) == 0:
         return cols
@@ -100,7 +100,7 @@ def _legacy_scores(md, i, cfg, kind, lowvol_w):
     """Exactly the research engine (pitbt.engine.PITData.scores): ranks taken across all EQ members
     and only then filtered. Kept to reproduce the dashboard numbers."""
     t = md.dates[i]
-    mem = md.members_on(t)
+    mem = md.members_on(t, "NIFTY500" if cfg.legacy else cfg.universe)
     cols = np.array(sorted(md.col[s] for s in mem if s in md.col), dtype=int)
     cols = cols[md.series_np[i, cols] == 0]
     names = _sym(md, cols)

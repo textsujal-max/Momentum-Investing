@@ -18,6 +18,16 @@ STRATEGIES = {
     "G": "Core-satellite (B + E)",
 }
 STOCK = ("A", "B", "C")
+# Stock lists a stock strategy may pick from (point-in-time: the list as it was on each date).
+UNIVERSES = {
+    "NIFTY500": "Nifty 500",
+    "NIFTY50": "Nifty 50",
+    "NIFTYNEXT50": "Nifty Next 50",
+    "NIFTY100": "Nifty 100",
+    "NIFTY200": "Nifty 200",
+    "MIDCAP150": "Nifty Midcap 150",
+    "SMALLCAP250": "Nifty Smallcap 250",
+}
 ETF = ("D", "E", "F")
 ONE_LINERS = {
     "A": "15 Nifty 500 stocks with the strongest steady rise over 6 and 12 months; monthly.",
@@ -57,6 +67,7 @@ class RunConfig:
     capital: float = 200_000.0
     benchmark: str = "Nifty 500 TRI (approx)"
     # Stock selection (A, B, C)
+    universe: str = "NIFTY500"          # which stock list to pick from (see UNIVERSES)
     min_price: float = 20.0
     max_price: float = 0.0              # 0 = none
     min_traded_value_cr: float = 0.0    # 6-month median traded value, Rs crore
@@ -66,7 +77,7 @@ class RunConfig:
     buffer: float = 2.0
     weighting: str = "equal"            # equal | inverse_vol | score_capped
     reweight: str = "off"               # off | trim | full
-    expensive_rule: str = "leave_cash"  # leave_cash | next_stock
+    expensive_rule: str = "spread"      # spread | leave_cash | next_stock
     min_trade_rs: float = 2000.0
     min_trade_pct: float = 0.01
     # Rebalancing
@@ -102,7 +113,7 @@ class RunConfig:
     slippage_etf: float = 0.0005
     costs: bool = True
     tax: bool = True
-    slab: float = 0.30
+    slab: float = 0.15
     tax_cash_interest: bool = True
     cash_fixed_rate: float | None = None
     # Reproduce the 16 Dec 2026 research numbers (old charges, calendar-year tax, flat 6% cash ...)
@@ -136,10 +147,20 @@ class RunConfig:
         out.update({f"controls.{k}": v for k, v in d1["controls"].items() if d0["controls"].get(k) != v})
         return out
 
-    def validate(self, first_date=None, last_date=None) -> list[str]:
+    def validate(self, first_date=None, last_date=None, universe_from: dict | None = None) -> list[str]:
         import pandas as pd
         errs = []
         s = pd.Timestamp(self.start); e = pd.Timestamp(self.end) if self.end else (last_date or s)
+        uses_stocks = self.strategy in STOCK or (self.strategy == "G" and (self.core in STOCK or self.satellite in STOCK))
+        if self.universe not in UNIVERSES:
+            errs.append(f"Unknown stock list {self.universe}.")
+        elif uses_stocks and self.universe != "NIFTY500":
+            frm = (universe_from or {}).get(self.universe)
+            if frm is None and universe_from is not None:
+                errs.append(f"The {UNIVERSES[self.universe]} list is not in this data snapshot.")
+            elif frm is not None and s < pd.Timestamp(frm):
+                errs.append(f"The {UNIVERSES[self.universe]} list is only checked from {pd.Timestamp(frm).date()}; "
+                            f"pick a later start date.")
         if first_date is not None and s < pd.Timestamp(first_date) + pd.DateOffset(months=13):
             errs.append(f"Start date must be at least 13 months after data begins "
                         f"({(pd.Timestamp(first_date) + pd.DateOffset(months=13)).date()}).")

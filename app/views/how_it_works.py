@@ -20,7 +20,7 @@ The app pretends to be a Zerodha account with ₹2 lakh and replays every tradin
 4. On the **last trading day of the financial year** (31 March) the year's capital-gains tax is paid from cash.
 5. On a **signal day** (last trading day of the month) the strategy looks only at prices up to that close and decides what to hold tomorrow.
 
-Nothing from the future is ever used (no look-ahead), and the stock list on each date is the **Nifty 500 as it was then** (no survivorship bias).
+Nothing from the future is ever used (no look-ahead), and the stock list on each date is the **Nifty 500 as it was then** (no survivorship bias). You can also pick from Nifty 50, Next 50, 100, 200, Midcap 150 or Smallcap 250, each as it was on that date (rebuilt from NSE press releases; Midcap 150 and Smallcap 250 from Oct 2016; before 2021 up to 3% of names may differ).\n\n**If one share costs more than a slot** (for example a ₹1 lakh share when each slot is ₹13,000), the default is to spread that slot's money over the stocks you hold, so nothing sits idle. You can instead leave it in cash or take the next affordable stock.
 """)
 
 with st.expander("Momentum and volatility formulas"):
@@ -56,7 +56,7 @@ with st.expander("Tax (resident individual)"):
 * Gains are grouped by **financial year** (1 April to 31 March).
 * **Shares and equity ETFs**, long term after 12 months. Sold before 23 Jul 2024: short-term 15%, long-term 10% above ₹1 lakh (long-term gains were tax-free before 1 Apr 2018). Sold from 23 Jul 2024: short-term 20%, long-term 12.5% above ₹1.25 lakh.
 * **Gold and international ETFs**: short term at your slab; long term (12 months from 23 Jul 2024, 36 months before) at 12.5% (20% before; indexation ignored).
-* **Liquid-fund interest**: taxed at your slab each year.
+* **Liquid-fund interest**: taxed at your slab each year. Default slab: **15%** (change it under Costs and tax).
 * **Set-off**: a short-term loss can reduce short- or long-term gains; a **long-term loss can only reduce long-term gains**. Unused losses carry forward for 8 years.
 * 4% cess is added. Surcharge is ignored. Shares bought before 1 Feb 2018 use the 31 Jan 2018 price rule.
 * Simplifications: gold ETFs bought between Apr 2023 and Jul 2024 had special rules (not modelled); liquid-fund interest is taxed yearly rather than on redemption.

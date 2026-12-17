@@ -1,14 +1,14 @@
 {
  "A": {
   "after_costs": {
-   "cagr": 0.22694,
-   "max_dd": -0.388,
-   "trades": 1373
+   "cagr": 0.22784,
+   "max_dd": -0.38872,
+   "trades": 1388
   },
   "after_tax": {
-   "cagr": 0.20217,
-   "max_dd": -0.39814,
-   "trades": 1386
+   "cagr": 0.20346,
+   "max_dd": -0.39903,
+   "trades": 1402
   },
   "legacy": {
    "cagr": 0.22196,
@@ -19,14 +19,14 @@
  },
  "B": {
   "after_costs": {
-   "cagr": 0.21846,
-   "max_dd": -0.29126,
-   "trades": 1538
+   "cagr": 0.22025,
+   "max_dd": -0.29579,
+   "trades": 1553
   },
   "after_tax": {
-   "cagr": 0.19469,
-   "max_dd": -0.31278,
-   "trades": 1540
+   "cagr": 0.19476,
+   "max_dd": -0.31214,
+   "trades": 1555
   },
   "legacy": {
    "cagr": 0.203,
@@ -37,14 +37,14 @@
  },
  "C": {
   "after_costs": {
-   "cagr": 0.18556,
-   "max_dd": -0.28206,
-   "trades": 1993
+   "cagr": 0.18816,
+   "max_dd": -0.2998,
+   "trades": 2054
   },
   "after_tax": {
-   "cagr": 0.16599,
-   "max_dd": -0.28428,
-   "trades": 2001
+   "cagr": 0.17242,
+   "max_dd": -0.30115,
+   "trades": 2067
   },
   "legacy": {
    "cagr": 0.18565,
@@ -60,8 +60,8 @@
    "trades": 69
   },
   "after_tax": {
-   "cagr": 0.11081,
-   "max_dd": -0.275,
+   "cagr": 0.11842,
+   "max_dd": -0.27354,
    "trades": 73
   }
  },
@@ -72,33 +72,33 @@
    "trades": 325
   },
   "after_tax": {
-   "cagr": 0.13974,
-   "max_dd": -0.2901,
-   "trades": 332
+   "cagr": 0.14643,
+   "max_dd": -0.28429,
+   "trades": 331
   }
  },
  "F": {
   "after_costs": {
-   "cagr": 0.19861,
-   "max_dd": -0.31432,
-   "trades": 269
+   "cagr": 0.19918,
+   "max_dd": -0.3192,
+   "trades": 262
   },
   "after_tax": {
-   "cagr": 0.16726,
-   "max_dd": -0.31432,
-   "trades": 281
+   "cagr": 0.17669,
+   "max_dd": -0.3192,
+   "trades": 273
   }
  },
  "G": {
   "after_costs": {
-   "cagr": 0.19553,
-   "max_dd": -0.25329,
-   "trades": 2310
+   "cagr": 0.19493,
+   "max_dd": -0.25435,
+   "trades": 2351
   },
   "after_tax": {
-   "cagr": 0.1691,
-   "max_dd": -0.27854,
-   "trades": 2269
+   "cagr": 0.17138,
+   "max_dd": -0.27406,
+   "trades": 2351
   }
  }
 }

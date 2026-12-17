@@ -420,6 +420,7 @@ class Book:
             queue += [c for c in order.get("reserve", []) if c not in self.units and c not in queue]
         bought = 0
         need = len(new)
+        unaffordable = []
         for c in queue:
             if bought >= need and c not in new:
                 break
@@ -433,6 +434,10 @@ class Book:
             if spent:
                 room -= spent
                 bought += 1
+            elif c in new:
+                unaffordable.append(c)                    # one share costs more than the slot
+        if self.cfg.expensive_rule == "spread" and unaffordable:
+            room -= self._spread(i, [c for c in target if c in self.units], room, mt)
         if f > self.last_f + 1e-9 or self.cfg.reweight == "full":
             for c in target:
                 if c in self.units and c not in new:
@@ -445,6 +450,20 @@ class Book:
             if gap >= mt:
                 self.buy(i, c, min(gap, self.cash), "SLEEVE")
         self.last_f = f
+
+    def _spread(self, i, holders, room, mt) -> float:
+        """Expensive-share rule "spread": the money of a slot whose single share is too dear is shared
+        equally among the stocks we hold (best-ranked first). Each top-up must be at least the minimum
+        trade size, so a small amount goes to fewer stocks instead of many crumbs. Returns money spent."""
+        money = min(room, self.cash)
+        if not holders or money < mt:
+            return 0.0
+        k = max(1, min(len(holders), int(money // max(mt, 1.0))))
+        each = money / k
+        spent = 0.0
+        for c in holders[:k]:
+            spent += self.buy(i, c, min(each, self.cash), "TOPUP")
+        return spent
 
     def _execute_weights(self, i, order):
         """ETF / sleeve strategies (6.5): an asset is traded only when its TARGET weight moved by at
@@ -779,7 +798,8 @@ def run(cfg: RunConfig, md: MarketData, _score_kind: str = "momentum", _sleeves:
             sub = default_config(sid).with_(start=cfg.start, end=cfg.end, costs=cfg.costs, tax=cfg.tax, slab=cfg.slab,
                                             legacy=cfg.legacy, execution=cfg.execution,
                                             slippage_stock=cfg.slippage_stock, slippage_etf=cfg.slippage_etf,
-                                            tax_cash_interest=cfg.tax_cash_interest, cash_fixed_rate=cfg.cash_fixed_rate)
+                                            tax_cash_interest=cfg.tax_cash_interest, cash_fixed_rate=cfg.cash_fixed_rate,
+                                            universe=cfg.universe, expensive_rule=cfg.expensive_rule)
             sctx = Context(sub, md)
             if sid == "F" and sleeves is None:
                 sleeves = sleeve_navs(md, sub)

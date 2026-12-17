@@ -1,0 +1,81 @@
+file,sec,side,symbol,name,eff,n_eff
+ind_prs01092022.txt,nifty50,OUT,SHREECEM,Shree Cement Ltd.,"September 30, 2022",1
+ind_prs01092022.txt,nifty50,IN,ADANIENT,Adani Enterprises Ltd.,"September 30, 2022",1
+ind_prs02072020_1.txt,nifty50,OUT,VEDL,Vedanta Ltd.,"July 31, 2020",2
+ind_prs02072020_1.txt,nifty50,IN,HDFCLIFE,HDFC Life Insurance Company Ltd.,"July 31, 2020",2
+ind_prs04072023.txt,nifty50,OUT,HDFC,Housing Development Finance Corporation Ltd.,"July 13, 2023",1
+ind_prs04072023.txt,nifty50,IN,LTIM,LTIMindtree Ltd.,"July 13, 2023",1
+ind_prs10082026.txt,nifty50,OUT,WIPRO,Wipro Ltd.,"September 30, 2026",1
+ind_prs10082026.txt,nifty50,IN,BSE,BSE Ltd.,"September 30, 2026",1
+ind_prs12082015.txt,cnxnifty,OUT,NMDC,NMDC Ltd.,"September 28, 2015",1
+ind_prs12082015.txt,cnxnifty,IN,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,"September 28, 2015",1
+ind_prs16022017.txt,nifty50,OUT,BHEL,Bharat Heavy Electricals Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty50,OUT,IDEA,Idea Cellular Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty50,IN,IBULHSGFIN,Indiabulls Housing Finance Ltd.,"March 31, 2017",1
+ind_prs16022017.txt,nifty50,IN,IOC,Indian Oil Corporation Ltd.,"March 31, 2017",1
+ind_prs16032020.txt,nifty50,OUT,YESBANK,Yes Bank Ltd.,"March 19, 2020",1
+ind_prs16032020.txt,nifty50,IN,SHREECEM,Shree Cement Ltd.,"March 19, 2020",1
+ind_prs20022015.txt,cnxnifty,OUT,DLF,DLF Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnxnifty,OUT,JINDALSTEL,Jindal Steel & Power Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnxnifty,IN,IDEA,Idea Cellular Ltd.,"March 27, 2015",1
+ind_prs20022015.txt,cnxnifty,IN,YESBANK,Yes Bank Ltd.,"March 27, 2015",1
+ind_prs20082014.txt,cnxnifty,OUT,MCDOWELL-N,United Spirits Ltd.,"September 19, 2014",1
+ind_prs20082014.txt,cnxnifty,IN,ZEEL,Zee Entertainment Enterprises Ltd.,"September 19, 2014",1
+ind_prs20082020.txt,nifty50,OUT,INFRATEL,Bharti Infratel Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty50,OUT,ZEEL,Zee Entertainment Enterprises Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty50,IN,DIVISLAB,Divi's Laboratories Ltd.,"September 25, 2020",1
+ind_prs20082020.txt,nifty50,IN,SBILIFE,SBI Life Insurance Company Ltd.,"September 25, 2020",1
+ind_prs21022018.txt,nifty50,OUT,AMBUJACEM,Ambuja Cements Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty50,OUT,AUROPHARMA,Aurobindo Pharma Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty50,OUT,BOSCHLTD,Bosch Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty50,IN,BAJAJFINSV,Bajaj Finserv Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty50,IN,GRASIM,Grasim Industries Ltd.,"April 02, 2018",1
+ind_prs21022018.txt,nifty50,IN,TITAN,Titan Company Ltd.,"April 02, 2018",1
+ind_prs21022025.txt,nifty50,OUT,BPCL,Bharat Petroleum Corporation Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty50,OUT,BRITANNIA,Britannia Industries Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty50,IN,JIOFIN,Jio Financial Services Ltd.,"March 28, 2025",1
+ind_prs21022025.txt,nifty50,IN,ZOMATO,Zomato Ltd.,"March 28, 2025",1
+ind_prs22022016_2.txt,nifty50,OUT,CAIRN,Cairn India Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,OUT,PNB,Punjab National Bank,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,OUT,VEDL,Vedanta Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,IN,AUROPHARMA,Aurobindo Pharma Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,IN,INFRATEL,Bharti Infratel Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,IN,EICHERMOT,Eicher Motors Ltd.,"April 1, 2016",1
+ind_prs22022016_2.txt,nifty50,IN,TATAMTRDVR,Tata Motors Ltd. (DVR) *,"April 1, 2016",1
+ind_prs22082025.txt,nifty50,OUT,HEROMOTOCO,Hero MotoCorp Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty50,OUT,INDUSINDBK,IndusInd Bank Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty50,IN,INDIGO,InterGlobe Aviation Ltd.,"September 30, 2025",1
+ind_prs22082025.txt,nifty50,IN,MAXHEALTH,Max Healthcare Institute Ltd.,"September 30, 2025",1
+ind_prs23022021.txt,nifty50,OUT,GAIL,GAIL (India) Ltd.,"March 31, 2021",1
+ind_prs23022021.txt,nifty50,IN,TATACONSUM,Tata Consumer Products Ltd.,"March 31, 2021",1
+ind_prs23082024.txt,nifty50,OUT,DIVISLAB,Divi's Laboratories Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty50,OUT,LTIM,LTIMindtree Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty50,IN,BEL,Bharat Electronics Ltd.,"September 30, 2024",1
+ind_prs23082024.txt,nifty50,IN,TRENT,Trent Ltd.,"September 30, 2024",1
+ind_prs24022022_1.txt,nifty50,OUT,IOC,Indian Oil Corporation Ltd.,"March 31, 2022",1
+ind_prs24022022_1.txt,nifty50,IN,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,"March 31, 2022",1
+ind_prs25022019.txt,nifty50,OUT,HINDPETRO,Hindustan Petroleum Corporation Ltd.,"March 29, 2019",1
+ind_prs25022019.txt,nifty50,IN,BRITANNIA,Britannia Industries Ltd.,"March 29, 2019",1
+ind_prs27022014.txt,cnxnifty,OUT,JPASSOCIAT,Jaiprakash Associates Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnxnifty,OUT,RANBAXY,Ranbaxy Laboratories Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnxnifty,IN,TECHM,Tech Mahindra Ltd.,"March 28, 2014",1
+ind_prs27022014.txt,cnxnifty,IN,MCDOWELL-N,United Spirits Ltd.,"March 28, 2014",1
+ind_prs27042017.txt,nifty50,OUT,GRASIM,Grasim Industries Ltd.,"May 26, 2017",1
+ind_prs27042017.txt,nifty50,IN,VEDL,Vedanta Ltd.,"May 26, 2017",1
+ind_prs27082013.txt,cnxnifty,OUT,RELINFRA,Reliance Infrastructure Ltd.,"September 27, 2013",1
+ind_prs27082013.txt,cnxnifty,IN,WIPRO,Wipro Ltd.,"September 27, 2013",1
+ind_prs28022024.txt,nifty50,OUT,UPL,UPL Ltd.,"March 28, 2024",1
+ind_prs28022024.txt,nifty50,IN,SHRIRAMFIN,Shriram Finance Ltd.,"March 28, 2024",1
+ind_prs28082017.txt,nifty50,OUT,ACC,ACC Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,OUT,BANKBARODA,Bank of Baroda,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,OUT,TATAPOWER,Tata Power Co. Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,OUT,TATAMTRDVR,Tata Motors Ltd DVR,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,IN,BAJFINANCE,Bajaj Finance Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,IN,HINDPETRO,Hindustan Petroleum Corporation Ltd.,"September 29, 2017",1
+ind_prs28082017.txt,nifty50,IN,UPL,UPL Ltd.,"September 29, 2017",1
+ind_prs28082018.txt,nifty50,OUT,LUPIN,Lupin Ltd.,"September 28, 2018",1
+ind_prs28082018.txt,nifty50,IN,JSWSTEEL,JSW Steel Ltd.,"September 28, 2018",1
+ind_prs28082019.txt,nifty50,OUT,IBULHSGFIN,Indiabulls Housing Finance Ltd.,"September 27, 2019",1
+ind_prs28082019.txt,nifty50,IN,NESTLEIND,Nestle India Ltd.,"September 27, 2019",1
+ind_prs29042015.txt,cnxnifty,OUT,IDFC,IDFC Ltd.,"May 29, 2015",1
+ind_prs29042015.txt,cnxnifty,IN,BOSCHLTD,Bosch Ltd.,"May 29, 2015",1

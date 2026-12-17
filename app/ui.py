@@ -17,7 +17,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from core import api, engine, metrics as M          # noqa: E402
-from core.config import (ETF, ONE_LINERS, STOCK, STRATEGIES, Controls, RunConfig,  # noqa: E402
+from core.config import (ETF, ONE_LINERS, STOCK, STRATEGIES, UNIVERSES, Controls, RunConfig,  # noqa: E402
                          default_config)
 from core.data import MarketData                     # noqa: E402
 
@@ -158,6 +158,15 @@ def settings_form(sid: str, md: MarketData, prefix: str = "bt") -> RunConfig | N
         kw = {}
         if sid in STOCK:
             with st.expander("Stock selection"):
+                uopts = ["NIFTY500"] + [u for u in UNIVERSES if u in md.universe_from]
+                ulabel = {u: UNIVERSES[u] + ("" if u == "NIFTY500" else f" (from {md.universe_from[u][:7]})")
+                          for u in uopts}
+                kw["universe"] = st.selectbox("Stock list to pick from", uopts,
+                                              uopts.index(c.universe) if c.universe in uopts else 0,
+                                              format_func=ulabel.get,
+                                              help="The list as it was on each date (point in time). Lists other "
+                                                   "than Nifty 500 are rebuilt from NSE press releases; before 2021 "
+                                                   "up to 3% of names may differ.")
                 kw["top_n"] = st.slider("Number of stocks (N)", 5, 50, c.top_n, help="Slot size = invested money ÷ N.")
                 kw["buffer"] = st.slider("Buffer (keep while rank ≤ N × this)", 1.0, 3.0, float(c.buffer), 0.1,
                                          help="1.0 = no buffer. Bigger = fewer trades.")
@@ -179,9 +188,10 @@ def settings_form(sid: str, md: MarketData, prefix: str = "bt") -> RunConfig | N
                 kw["reweight"] = st.selectbox("Reweight kept holdings", ropts, ropts.index(c.reweight),
                                               format_func={"off": "Off (winners can grow)", "trim": "Trim winners above 1.5 × slot",
                                                            "full": "Full reweight every rebalance"}.get)
-                kw["expensive_rule"] = st.selectbox("If one share costs more than a slot", ["leave_cash", "next_stock"],
-                                                    ["leave_cash", "next_stock"].index(c.expensive_rule),
-                                                    format_func={"leave_cash": "Leave that slot in cash",
+                kw["expensive_rule"] = st.selectbox("If one share costs more than a slot", ["spread", "leave_cash", "next_stock"],
+                                                    ["spread", "leave_cash", "next_stock"].index(c.expensive_rule),
+                                                    format_func={"spread": "Spread that money over my other stocks",
+                                                                 "leave_cash": "Leave that slot in cash",
                                                                  "next_stock": "Take the next affordable stock"}.get)
         if sid in ETF:
             with st.expander("ETF selection"):
@@ -278,7 +288,7 @@ def settings_form(sid: str, md: MarketData, prefix: str = "bt") -> RunConfig | N
     cfg = c.with_(start=str(start), end=None if pd.Timestamp(end) >= last else str(end), capital=float(capital),
                   benchmark=bench, **kw)
     if go_:
-        errs = cfg.validate(first, last)
+        errs = cfg.validate(first, last, md.universe_from)
         if errs:
             for e in errs:
                 st.error(e)

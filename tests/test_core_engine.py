@@ -202,3 +202,59 @@ def test_live_signal_equals_backtest_target_on_a_past_date(md_small):
     full = engine.run(cfg_small(end=str(md_small.dates[490].date())), md_small)
     same_day = [s for s in full.signals if s["date"] == past]
     assert same_day and list(sig["target"].symbol) == same_day[0]["target"]
+
+
+# ------------------------------------------------------------------ expensive-share rule
+def _expensive_market():
+    """S00 is the strongest stock but one share costs about Rs 1 lakh, more than a 5-stock slot of Rs 40,000."""
+    rng = np.random.default_rng(3)
+    n, k = 700, 12
+    drift = np.linspace(0.0002, 0.0012, k)[::-1]           # S00 strongest, S11 weakest
+    r = rng.normal(drift, 0.01, (n, k))
+    px = 100 * np.exp(np.cumsum(r, axis=0))
+    px[:, 0] *= 1000
+    return make_md(n_days=n, n_stocks=k, prices=px)
+
+
+def test_expensive_share_rules():
+    md = _expensive_market()
+    out = {}
+    for rule in ("leave_cash", "spread", "next_stock"):
+        r = engine.run(cfg_small(tax=False, costs=False, expensive_rule=rule), md)
+        assert "S00" not in set(r.trades.symbol)                    # never affordable
+        out[rule] = r.invested.iloc[300:].mean()          # share of money in stocks
+    assert out["leave_cash"] < 0.93                                 # part of the time one slot sits in cash
+    assert out["spread"] > 0.98                                     # that money went to the other stocks
+    assert out["next_stock"] > 0.98
+    r = engine.run(cfg_small(tax=False, costs=False, expensive_rule="spread"), md)
+    held = r.final_holdings
+    assert len(held) == 4                                           # spread does not add a sixth name
+
+
+def test_default_rule_is_spread_and_slab_is_15():
+    from core.config import RunConfig
+    assert RunConfig().expensive_rule == "spread"
+    assert RunConfig().slab == 0.15
+
+
+# ------------------------------------------------------------------ stock universe choice
+def test_universe_choice_limits_the_stocks_bought():
+    md = make_md(n_stocks=30)
+    d = md.dates
+    me = pd.Series(d, index=d).groupby(d.to_period("M")).last()
+    small = [f"S{j:02d}" for j in range(10)]                       # a made-up 10-stock "index"
+    md.universes = pd.DataFrame([(t, s, "NIFTY50") for t in [d[0]] + list(me.values) for s in small],
+                                columns=["date", "symbol", "index_name"])
+    md.universe_from = {"NIFTY50": str(d[0].date())}
+    r = engine.run(cfg_small(tax=False, universe="NIFTY50"), md)
+    assert set(r.trades.symbol) <= set(small)
+    r_all = engine.run(cfg_small(tax=False), md)
+    assert not set(r_all.trades.symbol) <= set(small)
+
+
+def test_universe_start_date_is_checked():
+    c = cfg_small(universe="MIDCAP150", start="2015-01-01")
+    errs = c.validate(universe_from={"MIDCAP150": "2016-10-31"})
+    assert any("Midcap 150" in e for e in errs)
+    assert not cfg_small(universe="MIDCAP150", start="2017-01-01", end="2021-01-01").validate(
+        universe_from={"MIDCAP150": "2016-10-31"})
