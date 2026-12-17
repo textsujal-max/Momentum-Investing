@@ -271,14 +271,21 @@ class Book:
         return val + ch
 
     def raise_cash(self, i: int, amount: float, why: str = "RAISE") -> float:
-        """Sell holdings pro rata to raise `amount` rupees (tax bills, core-satellite reset)."""
-        hv = self.holdings_value(i)
-        if amount <= 0 or hv <= 0:
-            return 0.0
-        frac = min(1.0, amount / hv * 1.01)
+        """Raise `amount` rupees (tax bill, core-satellite reset) by selling from the largest
+        holdings first, so few positions are touched (each sale costs a Rs 15.34 DP charge)."""
         got = 0.0
-        for c in sorted(self.units):
-            got += self.sell(i, c, self.units[c] * frac, why)
+        a = self.P.adj_ff[i]
+        for _ in range(len(self.units) + 1):
+            need = amount - got
+            if need <= 0.5:
+                break
+            live = [c for c in self.units if self.can_trade(i, c)]
+            if not live:
+                break
+            c = max(live, key=lambda c: self.units[c] * a[c])
+            val = self.units[c] * a[c]
+            want = (need + 20) * 1.01 + (self.P.ratio[i, c] * a[c] if not self.P.fractional[c] else 0)
+            got += self.sell(i, c, None if want >= val else want / a[c], why)
         return got
 
     def invest_pro_rata(self, i: int, amount: float, why: str = "TOPUP"):
@@ -418,8 +425,9 @@ class Book:
                 break
             if not self.can_trade(i, c):
                 continue
-            amt = min(slots.get(c, slots.get("_default", 0.0)), room, self.cash)
-            if amt < mt:
+            slot = slots.get(c, slots.get("_default", 0.0))
+            amt = min(slot, room, self.cash)
+            if amt <= 0 or amt < min(mt, 0.5 * slot):      # opening a position: only skip crumbs
                 continue
             spent = self.buy(i, c, amt)
             if spent:
@@ -457,7 +465,7 @@ class Book:
             have = self.units.get(c, 0.0) * a[c] / V
             if (have == 0 and tw > 0) or tw - have >= thr - 1e-9:
                 amt = min((tw - have) * V, self.cash)
-                if amt >= mt:
+                if amt >= (min(mt, 0.5 * tw * V) if have == 0 else mt):
                     self.buy(i, c, amt)
 
     def daily_checks(self, i: int):
@@ -584,7 +592,7 @@ class StockStrategy(Strategy):
         risky_f = f * (1 - sleeve)
         col = self.P.col
         tcols = [col[s] for s in target]
-        slots = self._slots(i, target, tcols, risky_f, n)       # fractions of value; rupees at execution
+        slots = self._slots(i, target, tcols, risky_f, n, ranked)       # fractions of value; rupees at execution
         reserve = [col[s] for s in ranked.index[:3 * n] if s not in target]
         slots["_default"] = risky_f / n
         fixed = {}
@@ -597,7 +605,7 @@ class StockStrategy(Strategy):
         return {"type": "rebalance", "target": tcols, "f": risky_f, "slots": slots, "fixed": fixed,
                 "reserve": reserve}
 
-    def _slots(self, i, target, tcols, invest_value, n) -> dict:
+    def _slots(self, i, target, tcols, invest_value, n, ranked=None) -> dict:
         w = self.cfg.weighting
         if w == "equal" or self.cfg.legacy or not target:
             return {c: invest_value / n for c in tcols}
@@ -605,11 +613,28 @@ class StockStrategy(Strategy):
             v = np.array([self.md.vol_np[i, self.md.col[s]] for s in target])
             inv = np.where(v > 0, 1 / v, np.nan); inv = np.nan_to_num(inv, nan=np.nanmean(inv))
             ww = inv / inv.sum() * len(target) / n
-        else:   # score weighted, 10% cap
-            ranks = np.arange(len(target), 0, -1, dtype=float)
-            ww = ranks / ranks.sum() * len(target) / n
-            ww = np.minimum(ww, 0.10)
+        else:   # weighted by rank (best gets most), no stock above 10%: excess spread to the rest
+            pos = {s_: k for k, s_ in enumerate(ranked.index)} if ranked is not None else {}
+            order_ = sorted(target, key=lambda s_: pos.get(s_, 10 ** 6))
+            pts = {s_: float(len(target) - k) for k, s_ in enumerate(order_)}
+            ww = capped_weights(np.array([pts[s_] for s_ in target]), len(target) / n, 0.10)
         return {c: invest_value * x for c, x in zip(tcols, ww)}
+
+
+def capped_weights(raw: np.ndarray, total: float, cap: float) -> np.ndarray:
+    """Weights proportional to `raw`, summing to `total`, none above `cap` (water-filling)."""
+    w = raw / raw.sum() * total
+    for _ in range(len(w)):
+        over = w > cap + 1e-12
+        if not over.any():
+            break
+        excess = (w[over] - cap).sum()
+        w[over] = cap
+        free = ~over & (w < cap)
+        if not free.any():
+            break
+        w[free] += excess * raw[free] / raw[free].sum()
+    return w
 
 
 class WeightStrategy(Strategy):
